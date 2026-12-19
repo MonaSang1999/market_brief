@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Brief for Mona</title>
+<style>
+:root {
+  --bg: #ffffff;
+  --bg-soft: #f8f9fa;
+  --text: #1a1a1a;
+  --text-soft: #555;
+  --text-light: #888;
+  --border: #e5e5e5;
+  --border-strong: #ccc;
+  --accent: #1a1a1a;
+  --cat-capital: #8B7355;
+  --cat-stock: #B05050;
+  --cat-macro: #5B8B8B;
+  --cat-policy: #7B6B9B;
+  --r-china: #C4A0A0;
+  --r-asia: #8FB0B0;
+  --r-us: #A0B0CC;
+  --r-europe: #B0A4C4;
+  --r-tech: #6B8E9B;
+  --r-politics: #A89B8C;
+  --up: #D4380D;
+  --down: #00875A;
+  --tab-active: #1a1a1a;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "PingFang SC", "Noto Sans SC", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== HEADER ===== */
+.header {
+  border-bottom: 1px solid var(--border);
+  padding: 28px 48px 18px;
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 100;
+}
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.header-title {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+.header-date {
+  font-size: 15px;
+  color: var(--text-soft);
+  margin-top: 2px;
+}
+.lang-btn {
+  background: none;
+  border: 1.5px solid var(--border-strong);
+  padding: 8px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+  color: var(--text);
+  transition: all 0.2s;
+  font-family: inherit;
+  font-weight: 500;
+}
+.lang-btn:hover { border-color: var(--accent); background: var(--bg-soft); }
+
+.header-headline {
+  font-size: 17px;
+  color: var(--text-soft);
+  line-height: 1.7;
+  font-style: italic;
+  margin-top: 8px;
+}
+
+/* ===== SOURCE BAR ===== */
+.source-bar {
+  padding: 14px 48px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+.source-label {
+  font-size: 12px;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-right: 4px;
+  font-weight: 600;
+}
+.source-tag {
+  font-size: 13px;
+  padding: 3px 10px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  color: var(--text-soft);
+  background: var(--bg);
+}
+.source-tag.highlight {
+  border-color: var(--accent);
+  color: var(--text);
+  font-weight: 600;
+}
+.source-tag .badge {
+  font-size: 10px;
+  background: var(--accent);
+  color: #fff;
+  padding: 1px 5px;
+  border-radius: 2px;
+  margin-left: 5px;
+  text-transform: uppercase;
+}
+.source-divider {
+  width: 1px;
+  height: 16px;
+  background: var(--border);
+  margin: 0 6px;
+}
+
+/* ===== TAB NAVIGATION ===== */
+.tab-nav {
+  display: flex;
+  padding: 0 48px;
+  border-bottom: 1px solid var(--border);
+  gap: 0;
+  overflow-x: auto;
+  background: var(--bg);
+  position: sticky;
+  top: 0;
+  z-index: 99;
+}
+.tab-btn {
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: 16px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  color: var(--text-soft);
+  transition: all 0.2s;
+  font-family: inherit;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.tab-btn:hover { color: var(--text); }
+.tab-btn.active {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+  font-weight: 700;
+}
+.tab-btn .tab-flag { font-size: 18px; }
+.tab-btn .tab-count {
+  font-size: 12px;
+  color: var(--text-light);
+  background: var(--bg-soft);
+  padding: 1px 6px;
+  border-radius: 3px;
+}
+.tab-btn.active .tab-count {
+  color: var(--accent);
+  background: rgba(0,0,0,0.06);
+}
+
+/* ===== MAIN CONTENT — THREE COLUMN LAYOUT ===== */
+.main {
+  padding: 32px 48px 80px;
+}
+
+/* Three-column grid for regions */
+.region-three-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 300px;
+  gap: 0;
+}
+.region-three-col > .region-column {
+  padding: 0 24px;
+  border-right: 1px solid var(--border);
+}
+.region-three-col > .region-column:first-child {
+  padding-left: 0;
+}
+.region-three-col > .region-column:nth-child(2) {
+  border-right: 1px solid var(--border);
+}
+.region-three-col > .region-column:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+/* Section headers */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--text);
+}
+.section-header .flag { font-size: 24px; }
+.section-header .title { font-size: 22px; font-weight: 700; }
+.section-header .accent-line {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+.section-header[data-region="china"] { border-bottom-color: var(--r-china); }
+.section-header[data-region="asia"] { border-bottom-color: var(--r-asia); }
+.section-header[data-region="us"] { border-bottom-color: var(--r-us); }
+.section-header[data-region="europe"] { border-bottom-color: var(--r-europe); }
+.section-header[data-region="tech"] { border-bottom-color: var(--r-tech); }
+.section-header[data-region="politics"] { border-bottom-color: var(--r-politics); }
+
+/* Column headers */
+.column-header {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 16px;
+  padding-left: 12px;
+  border-left: 4px solid var(--border-strong);
+}
+.column-header[data-col="markets"] { border-left-color: var(--cat-capital); }
+.column-header[data-col="macro-policy"] { border-left-color: var(--cat-macro); }
+
+/* Sub-section headers */
+.subsection-header {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-soft);
+  margin-top: 32px;
+  margin-bottom: 16px;
+  padding-left: 12px;
+  border-left: 4px solid var(--border-strong);
+}
+.subsection-header[data-sub="tech_companies"] { border-left-color: var(--r-tech); }
+.subsection-header[data-sub="market_commentary"] { border-left-color: var(--cat-capital); }
+.subsection-header[data-sub="china_us"] { border-left-color: var(--r-politics); }
+.subsection-header[data-sub="geopolitics"] { border-left-color: var(--r-politics); }
+.subsection-header[data-sub="intl_orgs"] { border-left-color: var(--r-politics); }
+.subsection-header[data-sub="political_risk"] { border-left-color: var(--r-politics); }
+.subsection-header[data-sub="forex"] { border-left-color: var(--cat-macro); }
+
+/* News cards */
+.news-card {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+}
+.news-card:hover { background: var(--bg-soft); }
+.news-card:last-child { border-bottom: none; }
+
+.news-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.cat-tag {
+  font-size: 12px;
+  padding: 2px 9px;
+  border-radius: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  font-weight: 600;
+}
+.cat-tag[data-cat="capital_market"] { background: rgba(139,115,85,0.12); color: var(--cat-capital); }
+.cat-tag[data-cat="stock"] { background: rgba(176,80,80,0.12); color: var(--cat-stock); }
+.cat-tag[data-cat="macro"] { background: rgba(91,139,139,0.12); color: var(--cat-macro); }
+.cat-tag[data-cat="policy"] { background: rgba(123,107,155,0.12); color: var(--cat-policy); }
+
+.source-name {
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.news-text {
+  font-size: 17px;
+  line-height: 1.9;
+  color: var(--text);
+}
+.news-text .seg {
+  border-bottom: 1px dashed var(--text-light);
+  cursor: pointer;
+  transition: all 0.15s;
+  padding-bottom: 1px;
+}
+.news-text .seg:hover {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+}
+.news-text .seg.active {
+  border-bottom-style: solid;
+  border-bottom-color: var(--accent);
+  font-weight: 600;
+}
+
+/* Analysis panel */
+.analysis-panel {
+  display: none;
+  margin: 14px 0 8px;
+  padding: 18px 22px;
+  background: var(--bg-soft);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 4px 4px 0;
+}
+.analysis-panel.show { display: block; }
+.analysis-item { margin-bottom: 16px; }
+.analysis-item:last-child { margin-bottom: 0; }
+.analysis-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-light);
+  margin-bottom: 5px;
+}
+.analysis-text {
+  font-size: 15px;
+  color: var(--text);
+  line-height: 1.8;
+}
+
+/* Investment advice */
+.investment-advice {
+  margin: 12px 0 4px;
+  padding: 16px 20px;
+  background: #faf8f3;
+  border: 1px solid #e8e4d8;
+  border-radius: 4px;
+}
+.advice-label {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8B7355;
+  margin-bottom: 8px;
+}
+.advice-text {
+  font-size: 15px;
+  color: var(--text);
+  line-height: 1.8;
+}
+
+/* ===== INDEX CHARTS (Right Column) ===== */
+.index-panel {
+  padding: 0 0 0 24px;
+  border-left: 1px solid var(--border);
+}
+.index-panel-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 16px;
+  padding-left: 12px;
+  border-left: 4px solid var(--accent);
+}
+.index-group {
+  margin-bottom: 24px;
+}
+.index-group-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.index-card {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin-bottom: 8px;
+  transition: all 0.15s;
+  cursor: default;
+}
+.index-card:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-soft);
+}
+.index-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+.index-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+.index-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+.index-change {
+  font-size: 13px;
+  font-weight: 600;
+}
+.index-change.up { color: var(--up); }
+.index-change.down { color: var(--down); }
+.index-sparkline {
+  width: 100%;
+  height: 36px;
+  margin-top: 4px;
+}
+
+/* Links section */
+.links-grid { display: grid; grid-template-columns: 1fr; gap: 0; }
+.link-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.15s;
+}
+.link-card:hover { background: var(--bg-soft); }
+.link-card:last-child { border-bottom: none; }
+.link-info { flex: 1; }
+.link-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: var(--text);
+}
+.link-desc {
+  font-size: 14px;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+.link-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  color: var(--text-soft);
+  margin-left: 8px;
+  vertical-align: middle;
+}
+.link-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 20px;
+  flex-shrink: 0;
+}
+.link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  padding: 7px 18px;
+  border: 1.5px solid var(--accent);
+  border-radius: 4px;
+  color: var(--text);
+  text-decoration: none;
+  transition: all 0.15s;
+  font-family: inherit;
+  white-space: nowrap;
+  font-weight: 500;
+}
+.link-btn:hover { background: var(--accent); color: #fff; }
+.link-btn.download { background: var(--accent); color: #fff; }
+.link-btn.download:hover { opacity: 0.85; }
+
+/* Weekly outlook */
+.weekly-outlook {
+  margin-top: 48px;
+  padding: 28px;
+  background: var(--bg-soft);
+  border-radius: 4px;
+}
+.outlook-title { font-size: 20px; font-weight: 700; margin-bottom: 5px; }
+.outlook-label {
+  font-size: 12px;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 18px;
+}
+.outlook-para {
+  font-size: 16px;
+  color: var(--text);
+  line-height: 1.8;
+  margin-bottom: 14px;
+  padding-left: 18px;
+  border-left: 2px solid var(--border-strong);
+}
+.outlook-para:last-child { margin-bottom: 0; }
+
+/* ===== VIEW CARDS (Macro / Industry Watch) ===== */
+.views-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 28px;
+}
+.view-card {
+  padding: 22px 24px;
+  background: var(--bg-soft);
+  border-radius: 4px;
+  border-top: 3px solid var(--cat-macro);
+  transition: all 0.15s;
+}
+.view-card:hover { background: #f1f3f4; }
+.view-card[data-source-type="industry"] { border-top-color: var(--cat-capital); }
+.view-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.theme-tag {
+  font-size: 12px;
+  padding: 2px 9px;
+  border-radius: 3px;
+  font-weight: 600;
+  background: rgba(91,139,139,0.12);
+  color: var(--cat-macro);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.view-card[data-source-type="industry"] .theme-tag {
+  background: rgba(139,115,85,0.12);
+  color: var(--cat-capital);
+}
+.view-title {
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  color: var(--text);
+}
+.view-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text);
+}
+.view-implication {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border-strong);
+}
+.implication-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8B7355;
+  margin-bottom: 5px;
+}
+.view-implication .view-implication-text {
+  font-size: 14px;
+  color: var(--text-soft);
+  line-height: 1.75;
+}
+
+/* Hidden */
+.hidden { display: none !important; }
+
+/* Two-column for tech/politics sections */
+.dual-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+.dual-col > div {
+  padding: 0 24px;
+  border-right: 1px solid var(--border);
+}
+.dual-col > div:first-child { padding-left: 0; }
+.dual-col > div:last-child { border-right: none; padding-right: 0; }
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .region-three-col { grid-template-columns: 1fr 1fr; }
+  .region-three-col .index-panel { grid-column: 1 / -1; border-left: none; border-top: 1px solid var(--border); padding: 24px 0 0 0; margin-top: 24px; }
+  .region-three-col .index-panel .index-panel-inner { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+}
+@media (max-width: 900px) {
+  .header { padding: 20px 20px 14px; }
+  .header-title { font-size: 22px; }
+  .source-bar { padding: 10px 20px; }
+  .tab-nav { padding: 0 20px; }
+  .tab-btn { padding: 12px 16px; font-size: 14px; }
+  .main { padding: 24px 20px 60px; }
+  .region-three-col { grid-template-columns: 1fr; }
+  .region-three-col > .region-column { padding: 0; border-right: none; border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 24px; }
+  .region-three-col .index-panel { border-left: none; padding: 0; }
+  .region-three-col .index-panel .index-panel-inner { grid-template-columns: 1fr 1fr; }
+  .dual-col { grid-template-columns: 1fr; }
+  .views-grid { grid-template-columns: 1fr; }
+  .dual-col > div { padding: 0; border-right: none; border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 24px; }
+  .news-text { font-size: 15px; }
+  .link-card { flex-direction: column; gap: 12px; }
+  .link-actions { margin-left: 0; }
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.news-card, .link-card, .index-card { animation: fadeIn 0.3s ease-out; }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="header-top">
+    <div>
+      <div class="header-title">Market Brief for Mona</div>
+      <div class="header-date" id="pageDate"></div>
+    </div>
+    <button class="lang-btn" id="langBtn" onclick="toggleLang()">English</button>
+  </div>
+  <div class="header-headline" id="pageHeadline"></div>
+</div>
+
+<!-- Source bar -->
+<div class="source-bar" id="sourceBar"></div>
+
+<!-- Tab navigation -->
+<div class="tab-nav" id="tabNav"></div>
+
+<!-- Main content -->
+<div class="main" id="mainContent"></div>
+
+<script src="data.js"></script>
+<script>
+let currentLang = 'zh';
+let activeTab = 'china';
+
+const CAT_LABELS = {
+  capital_market: { en: 'Capital Markets', zh: '资本市场' },
+  stock: { en: 'Equities', zh: 'A股/股市' },
+  macro: { en: 'Macro', zh: '宏观' },
+  policy: { en: 'Policy', zh: '政策' }
+};
+
+const TAB_CONFIG = [
+  { key: 'china', label: { en: 'China', zh: '中国' }, flag: '🇨🇳', type: 'region' },
+  { key: 'asia', label: { en: 'Asia-Pacific', zh: '亚太' }, flag: '🌏', type: 'region' },
+  { key: 'us', label: { en: 'North America', zh: '北美' }, flag: '🇺🇸', type: 'region' },
+  { key: 'europe', label: { en: 'Europe', zh: '欧洲' }, flag: '🇪🇺', type: 'region' },
+  { key: 'tech_ai', label: { en: 'Tech & AI', zh: '科技AI' }, flag: '💻', type: 'tech' },
+  { key: 'intl_politics', label: { en: 'Intl Politics', zh: '国际政治' }, flag: '🌐', type: 'politics' },
+  { key: 'macro_views', label: { en: 'Macro Watch', zh: '宏观观察' }, flag: '📊', type: 'views' },
+  { key: 'industry_views', label: { en: 'Industry Watch', zh: '行业观察' }, flag: '🏭', type: 'views' },
+  { key: 'links', label: { en: 'Research Links', zh: '研究链接' }, flag: '🔗', type: 'links' }
+];
+
+function t(field) {
+  if (!field) return '';
+  if (typeof field === 'string') return field;
+  return field[currentLang] || field.en || field.zh || '';
+}
+
+function toggleLang() {
+  currentLang = currentLang === 'zh' ? 'en' : 'zh';
+  document.getElementById('langBtn').textContent = currentLang === 'zh' ? 'English' : '中文';
+  document.documentElement.lang = currentLang === 'zh' ? 'zh' : 'en';
+  render();
+}
+
+function render() {
+  renderHeader();
+  renderSources();
+  renderTabNav();
+  renderMain();
+}
+
+function renderHeader() {
+  document.getElementById('pageDate').textContent = t(BRIEF_DATA.date);
+  document.getElementById('pageHeadline').textContent = t(BRIEF_DATA.headline);
+}
+
+function renderSources() {
+  const bar = document.getElementById('sourceBar');
+  let html = '';
+
+  html += '<span class="source-label">' + (currentLang === 'zh' ? '国际源' : 'International') + '</span>';
+  BRIEF_DATA.sources.international.forEach(s => {
+    html += `<span class="source-tag ${s.highlight ? 'highlight' : ''}">${currentLang === 'zh' ? s.zh : s.name}`;
+    if (s.tag) html += `<span class="badge">${s.tag}</span>`;
+    html += '</span>';
+  });
+
+  html += '<div class="source-divider"></div>';
+  html += '<span class="source-label">' + (currentLang === 'zh' ? '国内源' : 'Domestic') + '</span>';
+  BRIEF_DATA.sources.domestic.forEach(s => {
+    html += `<span class="source-tag">${currentLang === 'zh' ? s.name : s.en}</span>`;
+  });
+
+  bar.innerHTML = html;
+}
+
+function renderTabNav() {
+  const nav = document.getElementById('tabNav');
+  let html = '';
+
+  TAB_CONFIG.forEach(tab => {
+    let count = 0;
+    if (tab.type === 'region') {
+      count = (BRIEF_DATA.regions[tab.key]?.news || []).length;
+    } else if (tab.type === 'tech') {
+      const tech = BRIEF_DATA.tech_ai;
+      if (tech?.sections) {
+        Object.values(tech.sections).forEach(s => count += (s.news || []).length);
+      } else {
+        Object.keys(tech || {}).forEach(k => { if (k !== 'name' && k !== 'icon' && Array.isArray(tech[k])) count += tech[k].length; });
+      }
+    } else if (tab.type === 'politics') {
+      const pol = BRIEF_DATA.intl_politics;
+      if (pol?.sections) {
+        Object.values(pol.sections).forEach(s => count += (s.news || []).length);
+      } else {
+        Object.keys(pol || {}).forEach(k => { if (k !== 'name' && k !== 'icon' && Array.isArray(pol[k])) count += pol[k].length; });
+      }
+    } else if (tab.type === 'views') {
+      const d = BRIEF_DATA[tab.key];
+      count = (d?.items || []).length;
+    } else if (tab.type === 'links') {
+      const links = BRIEF_DATA.links;
+      count = Array.isArray(links) ? links.length : (links?.items?.length || 0);
+    }
+
+    html += `<button class="tab-btn ${activeTab === tab.key ? 'active' : ''}" onclick="setTab('${tab.key}')">`;
+    html += `<span class="tab-flag">${tab.flag}</span>`;
+    html += `<span>${t(tab.label)}</span>`;
+    if (count > 0) html += `<span class="tab-count">${count}</span>`;
+    html += '</button>';
+  });
+
+  nav.innerHTML = html;
+}
+
+function setTab(tabKey) {
+  activeTab = tabKey;
+  renderTabNav();
+  renderMain();
+  window.scrollTo({ top: document.querySelector('.tab-nav').offsetTop - 1, behavior: 'smooth' });
+}
+
+function renderMain() {
+  const main = document.getElementById('mainContent');
+  let html = '';
+
+  const tab = TAB_CONFIG.find(t => t.key === activeTab);
+  if (!tab) return;
+
+  if (tab.type === 'region') {
+    const region = BRIEF_DATA.regions[tab.key];
+    if (region) html += renderRegionSection(tab.key, region);
+  } else if (tab.type === 'tech') {
+    html += renderTechAISection();
+  } else if (tab.type === 'politics') {
+    html += renderPoliticsSection();
+  } else if (tab.type === 'views') {
+    html += renderViewsSection(BRIEF_DATA[tab.key]);
+  } else if (tab.type === 'links') {
+    html += renderLinksSection();
+  }
+
+  // Weekly outlook at bottom
+  html += renderWeeklyOutlook();
+
+  main.innerHTML = html;
+}
+
+function renderRegionSection(rKey, region) {
+  let html = '';
+
+  html += `<div class="section-header" data-region="${rKey}">`;
+  html += `<span class="flag">${region.flag}</span>`;
+  html += `<span class="title">${t(region.name)}</span>`;
+  html += `<div class="accent-line"></div>`;
+  html += `</div>`;
+
+  // Split news into two columns
+  const marketNews = region.news.filter(n => n.category === 'capital_market' || n.category === 'stock');
+  const macroNews = region.news.filter(n => n.category === 'macro' || n.category === 'policy');
+
+  // Three-column layout: markets | macro-policy | indices
+  html += '<div class="region-three-col">';
+
+  // Left column: Capital Markets + Equities
+  html += '<div class="region-column">';
+  html += `<div class="column-header" data-col="markets">${currentLang === 'zh' ? '资本市场 & 股市' : 'Capital Markets & Equities'}</div>`;
+  if (marketNews.length > 0) {
+    marketNews.forEach(n => html += renderNewsCard(n));
+  } else {
+    html += `<div style="color:var(--text-light);padding:20px 0;">${currentLang === 'zh' ? '暂无内容' : 'No content'}</div>`;
+  }
+  html += '</div>';
+
+  // Center column: Macro + Policy
+  html += '<div class="region-column">';
+  html += `<div class="column-header" data-col="macro-policy">${currentLang === 'zh' ? '宏观 & 政策' : 'Macro & Policy'}</div>`;
+  if (macroNews.length > 0) {
+    macroNews.forEach(n => html += renderNewsCard(n));
+  } else {
+    html += `<div style="color:var(--text-light);padding:20px 0;">${currentLang === 'zh' ? '暂无内容' : 'No content'}</div>`;
+  }
+  html += '</div>';
+
+  // Right column: Index charts
+  html += renderIndexColumn(rKey);
+
+  html += '</div>'; // close region-three-col
+
+  return html;
+}
+
+function renderIndexColumn(rKey) {
+  const indices = BRIEF_DATA.indices;
+  if (!indices) return '<div class="region-column index-panel"></div>';
+
+  // Map region keys to index groups
+  const indexMap = {
+    china: ['china', 'japan', 'korea'],
+    asia: ['japan', 'korea', 'china'],
+    us: ['us'],
+    europe: ['europe']
+  };
+
+  const groups = indexMap[rKey] || [];
+  const groupLabels = {
+    china: { en: 'China', zh: '中国', flag: '🇨🇳' },
+    us: { en: 'United States', zh: '美国', flag: '🇺🇸' },
+    japan: { en: 'Japan', zh: '日本', flag: '🇯🇵' },
+    korea: { en: 'Korea', zh: '韩国', flag: '🇰🇷' },
+    europe: { en: 'Europe', zh: '欧洲', flag: '🇪🇺' }
+  };
+
+  let html = '<div class="region-column index-panel">';
+  html += `<div class="index-panel-title">${currentLang === 'zh' ? '主要指数' : 'Key Indices'}</div>`;
+  html += '<div class="index-panel-inner">';
+
+  groups.forEach(gKey => {
+    const groupData = indices[gKey];
+    if (!groupData || groupData.length === 0) return;
+
+    html += '<div class="index-group">';
+    const gl = groupLabels[gKey];
+    html += `<div class="index-group-label"><span>${gl.flag}</span> ${currentLang === 'zh' ? gl.zh : gl.en}</div>`;
+
+    groupData.forEach(idx => {
+      const isUp = idx.up;
+      const changeColor = isUp ? 'up' : 'down';
+      const arrow = isUp ? '▲' : '▼';
+
+      html += '<div class="index-card">';
+      html += '<div class="index-card-top">';
+      html += `<div class="index-name">${t(idx.name)}</div>`;
+      html += `<div class="index-value">${idx.value}</div>`;
+      html += '</div>';
+      html += `<div class="index-change ${changeColor}">${arrow} ${idx.change}</div>`;
+      html += renderSparkline(idx.points, isUp);
+      html += '</div>';
+    });
+
+    html += '</div>';
+  });
+
+  html += '</div>';
+  html += '</div>';
+
+  return html;
+}
+
+function renderSparkline(points, isUp) {
+  if (!points || points.length < 2) return '';
+  const w = 100;
+  const h = 36;
+  const pad = 2;
+  const min = Math.min(...points);
+  const max = Math.max(...points);
+  const range = max - min || 1;
+  const stepX = (w - pad * 2) / (points.length - 1);
+
+  const coords = points.map((p, i) => {
+    const x = pad + i * stepX;
+    const y = h - pad - ((p - min) / range) * (h - pad * 2);
+    return `${x.toFixed(1)},${y.toFixed(1)}`;
+  });
+
+  const linePath = 'M ' + coords.join(' L ');
+  const areaPath = linePath + ` L ${w - pad},${h - pad} L ${pad},${h - pad} Z`;
+  const color = isUp ? '#D4380D' : '#00875A';
+  const fillColor = isUp ? 'rgba(212,56,13,0.08)' : 'rgba(0,135,90,0.08)';
+
+  return `<svg class="index-sparkline" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
+    <path d="${areaPath}" fill="${fillColor}" stroke="none"/>
+    <path d="${linePath}" fill="none" stroke="${color}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </svg>`;
+}
+
+function renderTechAISection() {
+  let html = '';
+  const tech = BRIEF_DATA.tech_ai;
+  if (!tech) return '';
+
+  // Normalize structure
+  let sections = {};
+  if (tech.sections) {
+    sections = tech.sections;
+  } else {
+    const techNames = {
+      tech_companies: { en: 'Tech Companies', zh: '科技公司动态' },
+      market_commentary: { en: 'Market Commentary', zh: '市场评论' }
+    };
+    Object.keys(techNames).forEach(key => {
+      if (Array.isArray(tech[key])) {
+        sections[key] = { name: techNames[key], news: tech[key] };
+      }
+    });
+  }
+
+  html += `<div class="section-header" data-region="tech">`;
+  html += `<span class="flag">${tech.icon || '💻'}</span>`;
+  html += `<span class="title">${t(tech.name) || (currentLang === 'zh' ? '科技与AI' : 'Technology & AI')}</span>`;
+  html += `<div class="accent-line"></div>`;
+  html += `</div>`;
+
+  const sectionEntries = Object.entries(sections);
+  const half = Math.ceil(sectionEntries.length / 2);
+
+  html += '<div class="dual-col">';
+  html += '<div>';
+  sectionEntries.slice(0, half).forEach(([sKey, section]) => {
+    html += `<div class="subsection-header" data-sub="${sKey}">${t(section.name)}</div>`;
+    (section.news || []).forEach(n => html += renderNewsCard(n));
+  });
+  html += '</div>';
+  html += '<div>';
+  sectionEntries.slice(half).forEach(([sKey, section]) => {
+    html += `<div class="subsection-header" data-sub="${sKey}">${t(section.name)}</div>`;
+    (section.news || []).forEach(n => html += renderNewsCard(n));
+  });
+  html += '</div>';
+  html += '</div>';
+
+  return html;
+}
+
+function renderPoliticsSection() {
+  let html = '';
+  const pol = BRIEF_DATA.intl_politics;
+  if (!pol) return '';
+
+  // Normalize structure
+  let sections = {};
+  if (pol.sections) {
+    sections = pol.sections;
+  } else {
+    const polNames = {
+      china_us: { en: 'China-US Relations', zh: '中美关系' },
+      geopolitics: { en: 'Geopolitical Conflicts', zh: '地缘冲突' },
+      intl_orgs: { en: 'International Organizations', zh: '国际组织' },
+      political_risk: { en: 'Political Risk', zh: '政治风险' },
+      forex: { en: 'Forex Markets', zh: '外汇市场' }
+    };
+    Object.keys(polNames).forEach(key => {
+      if (Array.isArray(pol[key])) {
+        sections[key] = { name: polNames[key], news: pol[key] };
+      }
+    });
+  }
+
+  html += `<div class="section-header" data-region="politics">`;
+  html += `<span class="flag">${pol.icon || '🌐'}</span>`;
+  html += `<span class="title">${t(pol.name) || (currentLang === 'zh' ? '国际政治' : 'International Politics')}</span>`;
+  html += `<div class="accent-line"></div>`;
+  html += `</div>`;
+
+  const sectionEntries = Object.entries(sections);
+  const half = Math.ceil(sectionEntries.length / 2);
+
+  html += '<div class="dual-col">';
+  html += '<div>';
+  sectionEntries.slice(0, half).forEach(([sKey, section]) => {
+    html += `<div class="subsection-header" data-sub="${sKey}">${t(section.name)}</div>`;
+    (section.news || []).forEach(n => html += renderNewsCard(n));
+  });
+  html += '</div>';
+  html += '<div>';
+  sectionEntries.slice(half).forEach(([sKey, section]) => {
+    html += `<div class="subsection-header" data-sub="${sKey}">${t(section.name)}</div>`;
+    (section.news || []).forEach(n => html += renderNewsCard(n));
+  });
+  html += '</div>';
+  html += '</div>';
+
+  return html;
+}
+
+function renderNewsCard(news) {
+  let html = '<div class="news-card">';
+
+  // Meta
+  html += '<div class="news-meta">';
+  if (news.category) {
+    html += `<span class="cat-tag" data-cat="${news.category}">${t(CAT_LABELS[news.category])}</span>`;
+  }
+  if (news.source) {
+    html += `<span class="source-name">${news.source}</span>`;
+  }
+  html += '</div>';
+
+  // Text with segments
+  html += '<div class="news-text">';
+  (news.parts || []).forEach((part, idx) => {
+    if (part.type === 'seg') {
+      const segId = `${news.id}_seg${idx}`;
+      html += `<span class="seg" id="${segId}" onclick="toggleAnalysis('${segId}', '${news.id}')">${t(part.text)}</span>`;
+    } else {
+      html += `<span>${t(part.text)}</span>`;
+    }
+  });
+  html += '</div>';
+
+  // Analysis panels (hidden by default)
+  html += '<div class="analysis-panel" id="analysis_' + news.id + '">';
+  (news.parts || []).forEach((part, idx) => {
+    if (part.type === 'seg') {
+      html += '<div class="analysis-item">';
+      html += `<div class="analysis-label">${currentLang === 'zh' ? '关键短语' : 'Key Phrase'}</div>`;
+      html += `<div class="analysis-text" style="font-weight:600;margin-bottom:12px;">${t(part.text)}</div>`;
+      html += `<div class="analysis-label">${currentLang === 'zh' ? '意味着什么' : 'What It Means'}</div>`;
+      html += `<div class="analysis-text" style="margin-bottom:12px;">${t(part.what_it_means)}</div>`;
+      html += `<div class="analysis-label">${currentLang === 'zh' ? '为什么发生' : 'Why It Happened'}</div>`;
+      html += `<div class="analysis-text" style="margin-bottom:12px;">${t(part.why_it_happened)}</div>`;
+      html += `<div class="analysis-label">${currentLang === 'zh' ? '接下来会怎样' : 'Where It Leads'}</div>`;
+      html += `<div class="analysis-text">${t(part.where_it_leads)}</div>`;
+      html += '</div>';
+      if (idx < (news.parts || []).length - 1) html += '<hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">';
+    }
+  });
+  html += '</div>';
+
+  // Investment advice
+  if (news.investment_advice) {
+    html += '<div class="investment-advice">';
+    html += `<div class="advice-label">📊 ${currentLang === 'zh' ? '投资建议 / 组合优化' : 'Investment Advice / Portfolio Optimization'}</div>`;
+    html += `<div class="advice-text">${t(news.investment_advice)}</div>`;
+    html += '</div>';
+  }
+
+  html += '</div>';
+  return html;
+}
+
+function toggleAnalysis(segId, newsId) {
+  const seg = document.getElementById(segId);
+  const panel = document.getElementById('analysis_' + newsId);
+
+  if (!panel) return;
+
+  const isShowing = panel.classList.contains('show');
+
+  // Close all panels in the same card
+  const card = seg.closest('.news-card');
+  card.querySelectorAll('.analysis-panel').forEach(p => p.classList.remove('show'));
+  card.querySelectorAll('.seg').forEach(s => s.classList.remove('active'));
+
+  if (!isShowing) {
+    panel.classList.add('show');
+    seg.classList.add('active');
+  }
+}
+
+function renderLinksSection() {
+  let html = '';
+  let links = BRIEF_DATA.links;
+
+  // Handle both array and object formats
+  let linkItems = [];
+  let linkName = { en: 'Research Links', zh: '研究链接' };
+  let linkIcon = '🔗';
+
+  if (Array.isArray(links)) {
+    linkItems = links.map(item => ({
+      name: item.title || item.name || { en: '', zh: '' },
+      description: item.desc || item.description || { en: '', zh: '' },
+      url: item.link || item.url || '#',
+      tag: item.institution || item.tag || '',
+      has_pdf: item.has_pdf || false,
+      pdf_url: item.pdf_url || item.link || item.url || '#'
+    }));
+  } else {
+    linkName = links.name || linkName;
+    linkIcon = links.icon || linkIcon;
+    linkItems = links.items || [];
+  }
+
+  html += `<div class="section-header" data-region="tech">`;
+  html += `<span class="flag">${linkIcon}</span>`;
+  html += `<span class="title">${t(linkName)}</span>`;
+  html += `<div class="accent-line"></div>`;
+  html += `</div>`;
+
+  html += '<div class="links-grid">';
+  linkItems.forEach(item => {
+    const itemName = item.name || { en: '', zh: '' };
+    const itemDesc = item.description || item.desc || { en: '', zh: '' };
+    const itemUrl = item.url || item.link || '#';
+    const itemTag = item.tag || item.institution || '';
+    const hasPdf = item.has_pdf || false;
+    const pdfUrl = item.pdf_url || itemUrl;
+
+    html += '<div class="link-card">';
+    html += '<div class="link-info">';
+    html += `<div class="link-name">${t(itemName)}${itemTag ? '<span class="link-tag">' + itemTag + '</span>' : ''}</div>`;
+    html += `<div class="link-desc">${t(itemDesc)}</div>`;
+    html += '</div>';
+    html += '<div class="link-actions">';
+    if (hasPdf) {
+      html += `<a class="link-btn download" href="${pdfUrl}" target="_blank" rel="noopener">📥 ${currentLang === 'zh' ? '下载PDF' : 'Download PDF'}</a>`;
+    }
+    html += `<a class="link-btn" href="${itemUrl}" target="_blank" rel="noopener">${currentLang === 'zh' ? '访问' : 'Visit'} →</a>`;
+    html += '</div>';
+    html += '</div>';
+  });
+  html += '</div>';
+
+  return html;
+}
+
+function renderViewsSection(data) {
+  if (!data || !data.items) return '';
+  let html = '';
+
+  html += `<div class="section-header" data-region="politics">`;
+  html += `<span class="flag">${data.icon || '📊'}</span>`;
+  html += `<span class="title">${t(data.name)}</span>`;
+  html += `<div class="accent-line"></div>`;
+  html += `</div>`;
+
+  html += '<div class="views-grid">';
+  data.items.forEach(item => {
+    const isIndustry = item.id && item.id.startsWith('iv');
+    html += `<div class="view-card" data-source-type="${isIndustry ? 'industry' : 'macro'}">`;
+    html += '<div class="view-meta">';
+    if (item.theme) html += `<span class="theme-tag">${t(item.theme)}</span>`;
+    if (item.source) html += `<span class="source-name">${item.source}</span>`;
+    html += '</div>';
+    if (item.title) html += `<div class="view-title">${t(item.title)}</div>`;
+    if (item.view) html += `<div class="view-text">${t(item.view)}</div>`;
+    if (item.implication) {
+      html += '<div class="view-implication">';
+      html += `<div class="implication-label">💡 ${currentLang === 'zh' ? '对投资的启示' : 'Investment Implication'}</div>`;
+      html += `<div class="view-implication-text">${t(item.implication)}</div>`;
+      html += '</div>';
+    }
+    html += '</div>';
+  });
+  html += '</div>';
+  return html;
+}
+
+function renderWeeklyOutlook() {
+  const wo = BRIEF_DATA.weekly_outlook;
+  if (!wo) return '';
+  let html = '<div class="weekly-outlook">';
+
+  // Title: use wo.title if exists, otherwise default
+  if (wo.title) {
+    html += `<div class="outlook-title">${t(wo.title)}</div>`;
+  } else {
+    html += `<div class="outlook-title">${currentLang === 'zh' ? '本周展望' : 'Week Ahead'}</div>`;
+  }
+
+  // Updated label
+  if (wo.updated_label) {
+    html += `<div class="outlook-label">${t(wo.updated_label)}</div>`;
+  } else {
+    html += `<div class="outlook-label">${currentLang === 'zh' ? '每周一更新' : 'Updates every Monday'}</div>`;
+  }
+
+  html += '<div>';
+  // Handle paragraphs that may have {id, text: {en, zh}} or {en, zh} structure
+  (wo.paragraphs || []).forEach(p => {
+    const paraText = p.text || p;
+    html += `<div class="outlook-para">${t(paraText)}</div>`;
+  });
+  html += '</div>';
+  html += '</div>';
+  return html;
+}
+
+// Init
+render();
+</script>
+
+</body>
+</html>
