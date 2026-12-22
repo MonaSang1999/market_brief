@@ -1,6 +1,6 @@
 const BRIEF_DATA = {
-  date: { en: "December 21, 2026", zh: "2026年12月21日" },
-  headline: { en: "Global central banks tighten in unison as AI shares rebound; Beijing pledges to stabilize equities", zh: "全球央行同步收紧，AI股强劲反弹；北京誓言稳市" },
+  date: { en: "December 22, 2026", zh: "2026年12月22日" },
+  headline: { en: "Risk appetite rebounds year-end as AI trades stabilize and global yields climb", zh: "年末风险偏好回暖：AI交易企稳，全球利率上行，跨年行情蓄势" },
   sources: {
     international: [
       { name: "Financial Times", zh: "金融时报", highlight: true },
@@ -27,408 +27,252 @@ const BRIEF_DATA = {
   },
   regions: {
     china: { name: { en: "China", zh: "中国" }, flag: "🇨🇳", news: [
-      {
-        id: "cn1", category: "capital_market", source: "财联社",
-        investment_advice: { en: "Overweight quality dividend and state-linked names as the policy put caps downside.", zh: "稳市政策托底，逢低配置优质红利与国央企标的。" },
-        parts: [
-          { type: "seg", text: { en: "Central financial and regulatory authorities pledged to deploy the national team and Central Huijin as a quasi-stabilization fund.", zh: "中央财办与证监会表态发挥国家队及中央汇金类平准基金作用，关键时刻果断出手。" }, what_it_means: { en: "An explicit policy put now backs the index around 3,600.", zh: "3600点上方形成明确政策底，指数下行空间受限。" }, why_it_happened: { en: "External AI-chain volatility and a year-end unlock peak raised pressure.", zh: "海外AI融资链波动叠加年末解禁高峰，监管层主动稳定预期。" }, where_it_leads: { en: "ETF inflows should keep a floor under large caps into 2027.", zh: "稳市ETF资金料持续托底大盘蓝筹至跨年。" } },
-          { type: "seg", text: { en: "Social Security Fund said it will act as long-term patient capital and optimize asset allocation.", zh: "社保基金会称将发挥长期资本、耐心资本功能，统筹优化资产布局。" }, what_it_means: { en: "Long-horizon money is being positioned to absorb short-term selling.", zh: "长线资金入场有助于对冲短期抛压。" }, why_it_happened: { en: "Authorities want to shift the investor base toward stable holdings.", zh: "管理层推动中长期资金长周期考核，改善投资者结构。" }, where_it_leads: { en: "Dividend and quality names stand to benefit first.", zh: "红利与优质资产有望率先受益。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "cn2", category: "capital_market", source: "证券时报",
-        investment_advice: { en: "Bank and insurer capital raises are dilutive near term but strengthen balance sheets; accumulate on weakness.", zh: "银行保险定增短期摊薄但夯实资本，回调可介入。" },
-        parts: [
-          { type: "seg", text: { en: "China approved a 300 billion yuan special treasury injection to recapitalize major state banks and insurers.", zh: "3000亿元特别国债获批注资国有大行及保险巨头，补充核心一级资本。" }, what_it_means: { en: "Stronger capital buffers raise lending capacity and risk resilience.", zh: "资本实力增强提升信贷投放与风险抵御能力。" }, why_it_happened: { en: "Regulators are using multiple channels to shore up financial institutions.", zh: "监管层多渠道补充金融机构资本，增强服务实体能力。" }, where_it_leads: { en: "Bank stocks may see a re-rating on improved confidence.", zh: "银行板块信心改善，估值有望修复。" } },
-          { type: "seg", text: { en: "Major state lenders and insurers won approval for private placements on the same day.", zh: "国有大行与保险巨头同日获批定增，引发市场对金融板块关注。" }, what_it_means: { en: "Coordinated recapitalization signals policy intent, not isolated action.", zh: "同步注资体现政策意图而非孤立事件。" }, why_it_happened: { en: "Banks face margin pressure and need capital amid slower growth.", zh: "息差承压与增长放缓下银行资本需求上升。" }, where_it_leads: { en: "Watch for further capital tools targeting smaller lenders.", zh: "后续或出台针对中小银行的补充资本工具。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "cn3", category: "capital_market", source: "华尔街见闻",
-        investment_advice: { en: "Favor ETF-heavy large caps; avoid chasing small-cap momentum into the unlock window.", zh: "偏向ETF权重蓝筹，解禁窗口勿追高小盘题材。" },
-        parts: [
-          { type: "seg", text: { en: "CSI 300 and STAR 50 ETFs saw heavy late-session volume as stabilization funds kept buying.", zh: "沪深300与科创50ETF尾盘显著放量，稳市资金持续入场托底。" }, what_it_means: { en: "Passive flows are the marginal buyer in a weak tape.", zh: "被动资金成为弱势市场中的边际买盘。" }, why_it_happened: { en: "Authorities leaned on ETFs to counter index-level selling.", zh: "监管层借助ETF工具对冲指数级抛压。" }, where_it_leads: { en: "ETF-driven support may persist into the new year.", zh: "ETF托底格局或延续至新年。" } },
-          { type: "seg", text: { en: "Margin balance slipped to about 2.23 trillion yuan while turnover stayed near 1.35 trillion.", zh: "两融余额回落至约2.23万亿元，成交额维持1.35万亿元附近。" }, what_it_means: { en: "Leveraged appetite is cooling even as state money steps in.", zh: "杠杆资金退潮，与国家队买入形成对冲。" }, why_it_happened: { en: "Investors turned cautious after a 13-session rebound.", zh: "连续13日反弹后投资者趋于谨慎。" }, where_it_leads: { en: "Range-bound trade with fast rotation is the base case.", zh: "震荡与快速轮动仍是基准情形。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "cn4", category: "stock", source: "财联社",
-        investment_advice: { en: "Telecom and AI application names lead; prefer those with verified earnings over pure themes.", zh: "通信与AI应用领涨，优选业绩兑现标的，回避纯题材。" },
-        parts: [
-          { type: "seg", text: { en: "Telecom stocks topped Shenwan sectors, gaining 2.69 percent on December 16.", zh: "12月16日通信板块涨2.69%，居申万一级行业首位。" }, what_it_means: { en: "Capital is rotating back into AI-linked infrastructure.", zh: "资金重新流向AI相关基础设施主线。" }, why_it_happened: { en: "Renewed AI optimism on global chips lifted domestic optical and network names.", zh: "全球芯片AI情绪回暖带动国内光通信与网络股。" }, where_it_leads: { en: "AI applications and domestic substitution remain the December theme.", zh: "AI应用与国产替代仍是12月主线。" } },
-          { type: "seg", text: { en: "Power equipment and utility stocks rallied, with several thermal power names hitting daily limits.", zh: "电力设备与公用事业走强，多只热电股涨停。" }, what_it_means: { en: "Defensive, cash-generative sectors are attracting cross-year flows.", zh: "防御型现金流板块吸引跨年配置资金。" }, why_it_happened: { en: "Stable dividends and policy support for the grid lifted the group.", zh: "稳定分红与电网政策支撑板块表现。" }, where_it_leads: { en: "Dividend-plus-theme barbell is gaining traction.", zh: "红利加主题的哑铃配置获认同。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "cn5", category: "stock", source: "界面新闻",
-        investment_advice: { en: "Fintech ETFs are momentum trades; size positions tightly given policy-driven spikes.", zh: "金融科技ETF为动量交易，政策驱动波动大，控制仓位。" },
-        parts: [
-          { type: "seg", text: { en: "Fintech-themed ETFs rallied broadly as November A-share new accounts rebounded to 2.01 million.", zh: "11月A股新开户回升至201万户，金融科技主题ETF集体走强。" }, what_it_means: { en: "Retail participation is recovering at the margin.", zh: "散户参与度边际回升。" }, why_it_happened: { en: "PBOC pledged better financing support for AI firms and their financial use.", zh: "央行提出完善AI企业融资支持及金融领域有序应用。" }, where_it_leads: { en: "Broker and financial IT names may see incremental flows.", zh: "券商与金融IT或迎增量资金。" } },
-          { type: "seg", text: { en: "Robot concept stocks were active, with several names hitting upper price limits.", zh: "机器人概念活跃，多只个股涨停。" }, what_it_means: { en: "Thematic risk appetite survives despite weak index action.", zh: "指数疲弱下题材风险偏好仍在。" }, why_it_happened: { en: "Policy backing for advanced manufacturing and AI hardware kept themes alive.", zh: "智能制造与AI硬件政策支撑题材热度。" }, where_it_leads: { en: "Expect high volatility and short holding cycles.", zh: "题材股波动高，持股周期料缩短。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "cn6", category: "stock", source: "证券时报",
-        investment_advice: { en: "Select quality exporters and state champions; avoid heavily indebted cyclical laggards.", zh: "优选优质出口龙头与国央企，回避高负债落后周期股。" },
-        parts: [
-          { type: "seg", text: { en: "Auto and construction machinery names rose as the market sought policy beneficiaries.", zh: "汽车与工程机械板块走强，资金寻找政策受益方向。" }, what_it_means: { en: "Cyclical leaders are being priced for a policy-assisted recovery.", zh: "周期龙头计入政策助力复苏预期。" }, why_it_happened: { en: "A more proactive 2027 fiscal stance lifted infrastructure and equipment demand hopes.", zh: "2027年积极财政定调提振基建与设备需求预期。" }, where_it_leads: { en: "Earnings verification will decide whether the rally holds.", zh: "业绩验证将决定涨势持续性。" } },
-          { type: "seg", text: { en: "Consumer and retail sectors lagged, with beauty care down nearly 3 percent.", zh: "消费零售板块落后，美容护理跌近3%。" }, what_it_means: { en: "Weak domestic demand keeps a lid on consumer multiples.", zh: "内需疲弱压制消费板块估值。" }, why_it_happened: { en: "Soft confidence and a rotation toward policy themes drained consumer flows.", zh: "信心偏弱与资金转向政策题材令消费承压。" }, where_it_leads: { en: "Consumers need a clear stimulus catalyst to re-rate.", zh: "消费股需明确刺激催化方能重估。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "cn7", category: "macro", source: "财联社",
-        parts: [
-          { type: "seg", text: { en: "The PBOC injected 900 billion yuan via reverse repos on December 15, a net withdrawal of 100 billion.", zh: "央行12月15日开展9000亿元逆回购，因到期实现净回笼1000亿元。" }, what_it_means: { en: "Liquidity management is precise, not indiscriminately loose.", zh: "流动性调控精准，并非大水漫灌。" }, why_it_happened: { en: "The central bank covered year-end cash needs while preventing idle capital.", zh: "央行既覆盖跨年备付又避免资金空转。" }, where_it_leads: { en: "Policy stays on a total-prudent, structurally targeted path.", zh: "政策延续总量审慎、结构发力路径。" } },
-          { type: "seg", text: { en: "The economy grew in a resilient but uneven way, with production stronger than domestic demand.", zh: "经济运行韧性与分化并存，生产强于内需。" }, what_it_means: { en: "Supply-side strength is not yet matched by consumption.", zh: "供给端强劲尚未传导至消费端。" }, why_it_happened: { en: "Property weakness and cautious households continue to weigh.", zh: "地产疲弱与居民谨慎仍形成拖累。" }, where_it_leads: { en: "More demand-side support is likely in 2027.", zh: "2027年料加码需求端支持。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "cn8", category: "macro", source: "财新网",
-        parts: [
-          { type: "seg", text: { en: "The Shanghai Composite held near 3,620 points, ending a choppy week roughly flat.", zh: "上证指数坚守3620点附近，震荡一周基本收平。" }, what_it_means: { en: "Index stability masks sharp sector rotation underneath.", zh: "指数平稳掩盖板块剧烈轮动。" }, why_it_happened: { en: "Stabilization buying offset profit-taking and weak turnover.", zh: "稳市买入抵消获利了结与成交低迷。" }, where_it_leads: { en: "A directional break still looks more likely to the upside.", zh: "方向性突破更可能向上。" } },
-          { type: "seg", text: { en: "Turnover contracted to about 1.35 trillion yuan as year-end caution deepened.", zh: "成交额缩量至约1.35万亿元，年末谨慎情绪升温。" }, what_it_means: { en: "Risk appetite is capped without a fresh catalyst.", zh: "缺乏新催化下风险偏好受限。" }, why_it_happened: { en: "Institutions are locking in gains ahead of the annual close.", zh: "机构年末锁定收益。" }, where_it_leads: { en: "Volume is the key signal to watch in early January.", zh: "成交量是1月初关键观察信号。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "cn9", category: "macro", source: "新华社",
-        parts: [
-          { type: "seg", text: { en: "Beijing signaled a more proactive and effective fiscal policy for 2027 after its annual economic meeting.", zh: "中央经济工作会议后，财政部明确2027年实施更加积极有效的财政政策。" }, what_it_means: { en: "Fiscal expansion will lead the 2027 policy mix.", zh: "财政扩张将主导2027年政策组合。" }, why_it_happened: { en: "Weak demand and deflationary pressure call for stronger support.", zh: "需求疲弱与通缩压力需要更强支持。" }, where_it_leads: { en: "Infrastructure and consumption are likely focus areas.", zh: "基建与消费或成发力重点。" } },
-          { type: "seg", text: { en: "The central government pledged to improve the market stabilization mechanism for the first time.", zh: "中央首次提出完善资本市场稳市机制。" }, what_it_means: { en: "Market stability is now an explicit policy objective.", zh: "稳市上升为明确政策目标。" }, why_it_happened: { en: "Officials want to shield the economy from external shocks.", zh: "管理层希望隔离外部冲击。" }, where_it_leads: { en: "Expect more structural market tools in 2027.", zh: "2027年料出台更多结构性稳市工具。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "cn10", category: "policy", source: "新华社",
-        parts: [
-          { type: "seg", text: { en: "Top financial and securities regulators mentioned the capital market three times in one week.", zh: "中央财办及证监会一周内三次点名资本市场。" }, what_it_means: { en: "Policy attention on equities is unusually high.", zh: "政策层对股市关注度罕见集中。" }, why_it_happened: { en: "The State Council held a dedicated session on capital markets.", zh: "国务院常务会议专题研究资本市场工作。" }, where_it_leads: { en: "Follow-through measures should arrive in coming weeks.", zh: "后续配套措施料陆续落地。" } },
-          { type: "seg", text: { en: "Regulators promised stronger counter-cyclical control over IPOs, refinancing and margin trading.", zh: "监管承诺加强IPO、再融资与两融的逆周期调节。" }, what_it_means: { en: "Supply-side tightening can support market prices.", zh: "供给端调控有助于支撑市场。" }, why_it_happened: { en: "Officials aim to balance financing with investor returns.", zh: "管理层平衡融资功能与投资者回报。" }, where_it_leads: { en: "A slower IPO pipeline is the likely first step.", zh: "IPO节奏放缓可能是第一步。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "cn11", category: "policy", source: "证券时报",
-        parts: [
-          { type: "seg", text: { en: "CSRC chair Wu Qing held a symposium with listed firms and brokers to gather policy input.", zh: "证监会主席吴清召开座谈会，听取上市公司与机构意见。" }, what_it_means: { en: "Regulators are signaling a consultative, stabilizing stance.", zh: "监管释放温和稳市姿态。" }, why_it_happened: { en: "Authorities want credible input before drafting 2027 market reforms.", zh: "管理层在制定明年改革前广泛听取意见。" }, where_it_leads: { en: "Reforms may target long-term capital and M&A rules.", zh: "改革或聚焦长期资金与并购重组。" } },
-          { type: "seg", text: { en: "The CSRC pledged to punish market rumors and improve disclosure and dividend rules.", zh: "证监会表态治理市场小作文，强化分红回购与信息披露。" }, what_it_means: { en: "Cleaner information should reduce sentiment-driven swings.", zh: "信息环境改善有助降低情绪波动。" }, why_it_happened: { en: "Rumors have repeatedly destabilized thin markets.", zh: "谣言多次扰动脆弱市场。" }, where_it_leads: { en: "Compliance and governance standards will tighten.", zh: "合规与治理标准将趋严。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "cn12", category: "policy", source: "财联社",
-        parts: [
-          { type: "seg", text: { en: "China proposed curbs on exports of 40 AI, biotech and solar technologies.", zh: "商务部就修订技术出口目录征求意见，涉AI、生物医药、光伏40项技术。" }, what_it_means: { en: "Strategic technologies are being protected more tightly.", zh: "战略技术保护力度加大。" }, why_it_happened: { en: "National security concerns rose amid tech rivalry with the US.", zh: "中美科技竞争加剧推升国家安全考量。" }, where_it_leads: { en: "Domestic leaders may gain a longer competitive moat.", zh: "国内龙头技术壁垒有望加固。" } },
-          { type: "seg", text: { en: "Open-sourced and published technologies would be excluded from the proposed controls.", zh: "已开源及论文发表的技术不纳入拟议管理范围。" }, what_it_means: { en: "The rule targets sensitive know-how, not open research.", zh: "规则针对敏感技术，非开放研究。" }, why_it_happened: { en: "Officials balanced security with innovation incentives.", zh: "管理层权衡安全与创新激励。" }, where_it_leads: { en: "Firms may speed patenting of core processes.", zh: "企业或加快核心技术专利化。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      }
+      { id: "cn1", category: "capital_market", source: "中证网", investment_advice: { en: "Overweight quality dividend names and low-float consumer leaders; wait for concrete stabilization-fund flows.", zh: "超配优质红利与低持仓消费龙头，等待平准资金实质承接再加重仓位。" }, parts: [
+        { type: "seg", text: { en: "The Central Economic Work Conference wrote "+"\u201c"+"improving capital-market stabilization mechanisms"+"\u201d"+" into its annual plan for the first time.", zh: "中央经济工作会议首次将「完善资本市场稳市机制」写入年度部署。" }, what_it_means: { en: "Market stability is now framed as financial security, not ad-hoc firefighting.", zh: "稳市从应急救火升格为金融安全制度安排，底部更可预期。" }, why_it_happened: { en: "The Shanghai Composite fell 8.6% in 2026 as the AI theme reversed; 250m retail accounts now track the index.", zh: "沪指年内跌8.56%，AI主线回落，2.5亿投资者账户使波动成社会议题。" }, where_it_leads: { en: "Expect normalizing tools: stabilization funds, long-money inflows and balanced financing.", zh: "平准工具、长钱入市与投融资平衡将转入常态化规则。" } },
+        { type: "seg", text: { en: "The PBOC pledged to back two market-support facilities and let Central Huijin act as a "+"\u201c"+"quasi-stabilization fund"+"\u201d"+" .", zh: "央行表态发挥两项货币政策工具，支持中央汇金发挥「类平准基金」功能。" }, what_it_means: { en: "Top-level design is moving to actual funding deployment, capping downside.", zh: "顶层设计向资金端落地，指数深度调整空间受限。" }, why_it_happened: { en: "Liquidity feedback had turned negative after overseas AI-asset de-risking hit domestic sentiment.", zh: "海外AI资产去风险冲击情绪，微观流动性负反馈一度恶化。" }, where_it_leads: { en: "Watch for sustained buying during volatility rather than one-off support.", zh: "关键看波动时能否形成持续资金承接，而非一次性托底。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "cn2", category: "capital_market", source: "上海证券报", investment_advice: { en: "Keep duration short in rates; the LPR hold supports bank margins but offers no new catalyst.", zh: "利率债维持短久期，LPR持稳利好银行息差但无新增催化。" }, parts: [
+        { type: "seg", text: { en: "December LPR held for a 19th straight month: one-year at 3.0%, five-year at 3.5%.", zh: "12月LPR连续19个月不变：1年期3.0%，5年期以上3.5%。" }, what_it_means: { en: "Policy rate has shifted to the 1.25% overnight reverse repo; banks lack incentive to cut.", zh: "政策利率已切换至1.25%隔夜逆回购，银行净息差1.41%缺乏下调动力。" }, why_it_happened: { en: "Aggregate financing costs are already low and net interest margins sit near record lows.", zh: "社会综合融资成本已处低位，商业银行净息差仅1.41%。" }, where_it_leads: { en: "Easing will come via fiscal and structural tools, not broad LPR cuts.", zh: "宽松更多依赖财政与结构性工具，而非全面降息。" } },
+        { type: "seg", text: { en: "The PBOC injected liquidity via 396bn yuan of overnight reverse repos at 1.25%.", zh: "央行开展3960亿元隔夜逆回购，利率1.25%，护航跨年资金面。" }, what_it_means: { en: "Year-end funding is being actively managed to prevent a cash squeeze.", zh: "跨年资金面被主动管理，防止流动性收紧。" }, why_it_happened: { en: "246bn yuan of prior operations matured and seasonal demand rose.", zh: "当日有2465亿元到期，叠加跨年季节性资金需求。" }, where_it_leads: { en: "Short-end rates should stay stable into the new year.", zh: "短端利率有望平稳跨年，资金面扰动可控。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "cn3", category: "capital_market", source: "央广网", investment_advice: { en: "Favor high-dividend utilities and banks as insurance capital rotates into OCI accounts.", zh: "险资OCI账户扩配，偏好高股息公用事业与银行。" }, parts: [
+        { type: "seg", text: { en: "Shanghai-listed firms disclosed over 740bn yuan of interim dividends, 638bn already paid.", zh: "沪市543家公司披露中期分红超7400亿元，已派发超6380亿元。" }, what_it_means: { en: "Cash returns are becoming a structural pillar of A-share valuation.", zh: "现金分红正成为A股估值的重要支撑。" }, why_it_happened: { en: "Regulators pushed market-value management and long-term fund entry.", zh: "监管强化市值管理与长期资金入市，引导回报投资者。" }, where_it_leads: { en: "Dividend low-volatility strategies should keep drawing insurance allocations.", zh: "红利低波策略有望持续吸引险资配置。" } },
+        { type: "seg", text: { en: "New fund issuance topped 1.1tn yuan in 2026, the second-highest on record.", zh: "年内新基金发行突破1.1万亿元，为公募史上次高。" }, what_it_means: { en: "Equity funds are the main driver, providing a steady inflow source.", zh: "权益类基金成发行主力，为市场提供增量资金。" }, why_it_happened: { en: "Product innovation and improving risk appetite drew retail money back.", zh: "产品创新与风险偏好修复带动居民资金回流。" }, where_it_leads: { en: "Passive and ETF products will keep expanding their market share.", zh: "被动与ETF产品占比将继续提升。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "cn4", category: "stock", source: "财联社", investment_advice: { en: "Participate selectively in software and AI applications; avoid chasing extended small-cap themes.", zh: "软件与AI应用选择性参与，勿追高已连涨的小盘题材。" }, parts: [
+        { type: "seg", text: { en: "The Shanghai Composite rose 0.12% to 3,624.26; Shenzhen gained 1.03% and ChiNext 1.15%.", zh: "上证指数涨0.12%报3624.26点，深成指涨1.03%，创业板涨1.15%。" }, what_it_means: { en: "Over 4,700 stocks advanced as growth styles reclaimed leadership from dividends.", zh: "超4700股上涨，成长风格接棒红利领涨。" }, why_it_happened: { en: "US tech rallies and easing overseas risk lifted domestic sentiment.", zh: "美股科技反弹与海外风险缓和提振A股风险偏好。" }, where_it_leads: { en: "A broad, if modest, year-end rally remains the base case.", zh: "年末温和普涨仍是基准情形，结构机会为主。" } },
+        { type: "seg", text: { en: "Software ETFs jumped 7.5% as quantum computing and cybersecurity themes surged.", zh: "软件ETF领涨7.54%，量子科技、网络安全板块爆发。" }, what_it_means: { en: "Policy plus industry catalysts are rotating money back into tech.", zh: "政策与产业双催化推动资金回流科技题材。" }, why_it_happened: { en: "The "+"\u201c"+"AI plus"+"\u201d"+" push and domestic substitution themes regained traction.", zh: "「人工智能+」行动与国产替代主题重新升温。" }, where_it_leads: { en: "Sustained gains require order and earnings delivery, not just narrative.", zh: "行情延续需订单与盈利兑现支撑，而非单纯叙事。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "cn5", category: "stock", source: "中国证券报", investment_advice: { en: "Use dividend pullbacks to add quality banks and utilities; barbell with select growth.", zh: "红利回调逢低加优质银行与公用事业，与精选成长构成哑铃。" }, parts: [
+        { type: "seg", text: { en: "Gold, bank and coal stocks led declines as capital rotated from defense to offense.", zh: "黄金、银行、煤炭板块领跌，资金由防御转向进攻。" }, what_it_means: { en: "A seesaw between high-dividend and growth styles is dominates trading.", zh: "红利与成长跷跷板效应主导结构轮动。" }, why_it_happened: { en: "Stronger dollar and lower bullion prices pressured precious-metal equities.", zh: "美元走强与金价回落压制贵金属股。" }, where_it_leads: { en: "Dividend assets offer better entry points after the pullback.", zh: "红利资产回调后配置价值改善。" } },
+        { type: "seg", text: { en: "The CSI 1000 climbed 2.10%, sharply outperforming the blue-chip CSI 300.", zh: "中证1000涨2.10%，显著跑赢沪深300。" }, what_it_means: { en: "Small caps are benefiting from improved breadth and retail participation.", zh: "小盘风格受益于市场广度改善与散户回流。" }, why_it_happened: { en: "Turnover rose 12.1bn yuan to 1.37tn yuan, with small-cap liquidity improving.", zh: "三市成交放量121亿至1.37万亿元，小盘流动性改善。" }, where_it_leads: { en: "Breadth-led rallies tend to be volatile; manage position sizing.", zh: "广度驱动的行情波动较大，需控制仓位。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "cn6", category: "stock", source: "证券时报", investment_advice: { en: "Avoid low-price distressed names; focus on solid-state battery supply chains with real orders.", zh: "规避低价绩差股，聚焦有真实订单的固态电池链。" }, parts: [
+        { type: "seg", text: { en: "A national solid-state battery safety standard began drafting with CATL and BYD attending.", zh: "固态锂电池安全国标启动编制，宁德时代、比亚迪参会。" }, what_it_means: { en: "Standardization clears the path for commercialization in 2027.", zh: "国标落地为2027年半固态电池量产扫清障碍。" }, why_it_happened: { en: "Policymakers want a technical edge in next-generation energy storage.", zh: "政策意在下一代储能技术上抢占标准话语权。" }, where_it_leads: { en: "Equipment and materials suppliers near testing stand to benefit first.", zh: "临近送审的设备与材料环节率先受益。" } },
+        { type: "seg", text: { en: "At least 10 stocks face forced delisting this year as low-price names stage last-ditch rallies.", zh: "年内至少10家公司触发交易类退市，低价股自救潮升温。" }, what_it_means: { en: "Regulatory tightening is repricing shell value at year-end.", zh: "监管趋严使壳价值在年末加速重估。" }, why_it_happened: { en: "Four *ST names breached thresholds in Q4 alone.", zh: "四季度已有*ST瑞茂等4家踩线。" }, where_it_leads: { en: "Distressed-stock speculation carries rising asymmetry to the downside.", zh: "绩差股博弈的下行风险明显放大。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "cn7", category: "macro", source: "新华社", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The World Bank raised its 2026 China growth forecast by 0.1 percentage point.", zh: "世界银行上调2026年中国经济增速预期0.1个百分点。" }, what_it_means: { en: "External institutions are recognizing resilience from high-tech investment and exports.", zh: "国际机构认可高科技投资与出口对经济的支撑。" }, why_it_happened: { en: "Third-quarter growth rebounded on strong exports and advanced manufacturing.", zh: "三季度出口与先进制造拉动增速回升。" }, where_it_leads: { en: "Upgrade risks for cyclical and export-facing equities.", zh: "顺周期与出口链存在预期上修空间。" } },
+        { type: "seg", text: { en: "More than ten localities unveiled nearly 1tn yuan of Q1 2027 local bond issuance plans.", zh: "十余地披露2027年一季度地方债发行计划，合计近1万亿元。" }, what_it_means: { en: "Fiscal front-loading is starting earlier to support investment.", zh: "财政前置发力提振一季度投资。" }, why_it_happened: { en: "Authorities want to stabilize growth at the start of the new year.", zh: "政策力求新年开局稳增长。" }, where_it_leads: { en: "Infrastructure and "+"\u201c"+"six networks"+"\u201d"+" projects should see faster fund deployment.", zh: "基建与「六张网」项目资金落地有望加快。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "cn8", category: "macro", source: "国家统计局", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "November exports grew 30.2% year-on-year; the trade surplus widened to $117.5bn.", zh: "11月出口同比增30.2%，贸易顺差扩大至1175.4亿美元。" }, what_it_means: { en: "External demand remains a key growth engine despite a softer global backdrop.", zh: "外需仍是增长关键引擎，顺差创高位。" }, why_it_happened: { en: "Front-loading before new EU hybrid-car quotas and AI-linked chip demand.", zh: "欧盟混动车配额生效前抢出口及AI芯片需求支撑。" }, where_it_leads: { en: "Export growth will likely moderate as front-loading fades in 2027.", zh: "抢出口效应消退后，2027年出口增速或回落。" } },
+        { type: "seg", text: { en: "Core CPI stayed subdued while producer prices remained weak, underscoring soft domestic demand.", zh: "核心CPI温和，工业生产者价格仍偏弱，内需修复偏慢。" }, what_it_means: { en: "Deflationary pressure keeps policy accommodative.", zh: "物价低迷使政策维持宽松取向。" }, why_it_happened: { en: "Property weakness and cautious household spending continue to weigh.", zh: "地产疲弱与居民消费谨慎持续拖累。" }, where_it_leads: { en: "Consumption-support measures are likely to expand.", zh: "促消费政策有望加码。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "cn9", category: "macro", source: "华尔街见闻", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The yuan's midpoint was set at 6.7083, down 23 pips but near a four-year high.", zh: "人民币中间价报6.7083，下调23点，但仍处四年多高位。" }, what_it_means: { en: "Currency strength is driven by settlement flows, not dollar weakness.", zh: "人民币走强由结汇力量驱动，而非美元走弱。" }, why_it_happened: { en: "A large trade surplus and improved corporate settlement意愿 supported the currency.", zh: "巨额顺差与企业结汇意愿改善支撑汇率。" }, where_it_leads: { en: "Two-way volatility may rise if the dollar stays elevated.", zh: "美元高位运行下，人民币双向波动或加大。" } },
+        { type: "seg", text: { en: "Gold fell 1.1% to $3,636 an ounce as the dollar and Treasury yields climbed.", zh: "金价跌1.1%至3636美元/盎司，美元与美债收益率上行。" }, what_it_means: { en: "Non-yielding assets are pressured by a higher real-rate regime.", zh: "实际利率抬升压制无息资产。" }, why_it_happened: { en: "A hawkish Fed repricing and an eight-week dollar rally.", zh: "美联储鹰派重定价与美元连涨八周。" }, where_it_leads: { en: "Physical-demand seasonality may cushion further downside.", zh: "岁末实物黄金需求或缓冲跌幅。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "cn10", category: "policy", source: "中证网", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The PBOC pledged to firmly defend stability in currency, bond, equity and FX markets.", zh: "央行强调坚定维护货币、债券、股票、外汇市场稳定运行。" }, what_it_means: { en: "Financial stability has moved to the center of macroeconomic governance.", zh: "金融稳定被置于宏观治理核心位置。" }, why_it_happened: { en: "The central bank is implementing the Central Economic Work Conference mandate.", zh: "央行落实中央经济工作会议部署。" }, where_it_leads: { en: "Expect a more predictable policy floor under risk assets.", zh: "风险资产的政策底部将更可预期。" } },
+        { type: "seg", text: { en: "Monetary policy stays "+"\u201c"+"appropriately loose"+"\u201d"+" with employment priority explicitly elevated.", zh: "货币政策延续「适度宽松」，就业优先被摆在突出位置。" }, what_it_means: { en: "Policy is target-driven rather than broad-based easing.", zh: "政策更重定向发力，而非全面宽松。" }, why_it_happened: { en: "Growth and job pressures require support without inflating leverage.", zh: "增长与就业压力需要支持，但须防止杠杆再起。" }, where_it_leads: { en: "Structural tools and fiscal coordination will do the heavy lifting.", zh: "结构性工具与财政协同将承担主要发力。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "cn11", category: "policy", source: "国家发改委", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "China will launch a first-sale pricing mechanism for new drugs from January 1.", zh: "我国建立新药首发价格形成机制，2027年1月1日起实施。" }, what_it_means: { en: "Pricing certainty improves the economics of innovative drug launches.", zh: "定价机制明确改善创新药上市经济性。" }, why_it_happened: { en: "Regulators aim to balance innovation incentives with affordability.", zh: "监管意在平衡创新激励与可负担性。" }, where_it_leads: { en: "Innovative pharma and CXO names could see valuation support.", zh: "创新药与CXO板块估值或获支撑。" } },
+        { type: "seg", text: { en: "Thirteen agencies issued guidance on the nuclear-technology application industry.", zh: "十三部门联合印发核技术应用产业发展指导意见。" }, what_it_means: { en: "Nuclear applications get a coordinated national push.", zh: "核技术应用获国家级协同推进。" }, why_it_happened: { en: "Authorities want to cultivate a strategic emerging sector.", zh: "政策意在培育战略性新兴产业。" }, where_it_leads: { en: "Medical and industrial isotope supply chains may gain.", zh: "医用与工业同位素产业链或受益。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "cn12", category: "policy", source: "财联社", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The NDRC held a roundtable with private firms, pledging to boost employment and confidence.", zh: "发改委召开民营企业座谈会，强调稳就业、稳企业、稳预期。" }, what_it_means: { en: "Private-sector sentiment is a policy priority for 2027.", zh: "民营经济信心成为2027年政策重点。" }, why_it_happened: { en: "Soft domestic demand requires stronger private investment.", zh: "内需偏弱需更强的民间投资支撑。" }, where_it_leads: { en: "Watch for concrete support measures around the two sessions.", zh: "关注两会前后具体支持政策落地。" } },
+        { type: "seg", text: { en: "The PBOC will issue 60bn yuan of central-bank bills in Hong Kong.", zh: "央行将在香港发行600亿元人民币央行票据。" }, what_it_means: { en: "Offshore yuan liquidity is being actively managed.", zh: "离岸人民币流动性被主动调节。" }, why_it_happened: { en: "Authorities want to stabilize offshore rate expectations.", zh: "意在稳定离岸汇率预期。" }, where_it_leads: { en: "CNH funding costs may rise modestly.", zh: "离岸人民币资金成本或小幅上行。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] }
     ] },
     asia: { name: { en: "Asia-Pacific", zh: "亚太" }, flag: "🌏", news: [
-      {
-        id: "as1", category: "capital_market", source: "彭博社",
-        parts: [
-          { type: "seg", text: { en: "Foreign investors dumped 5.7 trillion won of KOSPI shares in one week, pushing year-to-date net sales to a record 261.6 trillion.", zh: "外资一周净卖出5.7万亿韩元韩股，年内净卖出达创纪录的261.6万亿韩元。" }, what_it_means: { en: "Local equities remain structurally unwanted despite a rebound.", zh: "韩股反弹难改外资结构性减配。" }, why_it_happened: { en: "AI-chip jitters and a strengthening dollar drove de-risking.", zh: "AI芯片担忧与美元走强推动去风险。" }, where_it_leads: { en: "Won weakness and foreign outflows may persist.", zh: "韩元贬值与外资流出或延续。" } },
-          { type: "seg", text: { en: "Korean bonds told a different story, with foreigners net buying about 750 billion won of listed debt.", zh: "韩债表现分化，外资一周净买入约7500亿韩元上市债券。" }, what_it_means: { en: "Investors prefer fixed income over equities in Korea.", zh: "资金在韩国偏好固收而非股票。" }, why_it_happened: { en: "A three-year yield near an eight-month low offered carry appeal.", zh: "三年期收益率近八个月低位提供吸引力。" }, where_it_leads: { en: "Bond demand may outlast equity inflows.", zh: "债市需求或比股市更持久。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "as2", category: "capital_market", source: "路透社",
-        parts: [
-          { type: "seg", text: { en: "Hong Kong's Hang Seng rose 0.6 percent to around 22,000, escaping the week's regional selling.", zh: "恒生指数涨0.6%至约22000点，躲过区域抛售。" }, what_it_means: { en: "Hong Kong is stabilizing after a volatile stretch.", zh: "港股在剧烈波动后企稳。" }, why_it_happened: { en: "Mainland policy support and cheap valuations drew dip buyers.", zh: "内地政策支撑与低估值吸引抄底资金。" }, where_it_leads: { en: "A sustained recovery needs earnings and flow confirmation.", zh: "持续反弹需业绩与资金面确认。" } },
-          { type: "seg", text: { en: "Taiwan's TAIEX climbed 4.4 percent over the week, tracking the global AI rebound.", zh: "台湾加权指数周涨4.4%，跟随全球AI反弹。" }, what_it_means: { en: "Tech-heavy markets remain the highest-beta AI play.", zh: "科技权重市场仍是AI高贝塔标的。" }, why_it_happened: { en: "A strong US chip session lifted semiconductor supply chains.", zh: "美股芯片强势带动半导体供应链。" }, where_it_leads: { en: "Expect outsized swings in both directions.", zh: "料出现双向大幅波动。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "as3", category: "capital_market", source: "朝日新闻",
-        parts: [
-          { type: "seg", text: { en: "Japan's Nikkei gained 5.1 percent over the week, recapturing the 60,000 level on AI buying.", zh: "日经225周涨5.1%，在AI买盘下重返60000点。" }, what_it_means: { en: "Japanese equities shrugged off a historic rate hike.", zh: "日股消化了历史性加息影响。" }, why_it_happened: { en: "A robust tankan survey and cheap yen supported exporters.", zh: "短观调查稳健与日元偏低支撑出口股。" }, where_it_leads: { en: "Further BOJ moves are the main near-term risk.", zh: "日本央行进一步加息是主要短期风险。" } },
-          { type: "seg", text: { en: "Australia's S&P/ASX 200 added 0.7 percent to about 8,788, in step with global risk appetite.", zh: "澳洲ASX200涨0.7%至约8788点，跟随全球风险偏好。" }, what_it_means: { en: "Commodity-linked markets held up as oil and metals firmed.", zh: "油价与金属走强支撑资源相关市场。" }, why_it_happened: { en: "Higher commodity prices offset local rate worries.", zh: "商品价格上涨抵消本地利率担忧。" }, where_it_leads: { en: "Resource names stay the key driver.", zh: "资源股仍是核心驱动。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "as4", category: "stock", source: "MoneyDJ",
-        parts: [
-          { type: "seg", text: { en: "Nikkei heavyweights Advantest and SoftBank Group led the index back above 60,000.", zh: "权重股爱德万测试与软银领涨，带动日经重返60000点。" }, what_it_means: { en: "AI and semiconductor demand still drives Japan's index.", zh: "AI与半导体需求仍主导日股。" }, why_it_happened: { en: "A US chip rally and pre-positioning ahead of BOJ lifted the group.", zh: "美股芯片上涨与央行会前布局提振相关个股。" }, where_it_leads: { en: "Concentration risk remains high in the Nikkei.", zh: "日经指数集中度风险仍高。" } },
-          { type: "seg", text: { en: "Fast Retailing, Nintendo and Fanuc also advanced as buying broadened beyond chips.", zh: "迅销、任天堂与发那科同步上涨，买盘扩散至芯片之外。" }, what_it_means: { en: "The rally has begun to broaden across sectors.", zh: "涨势开始向更多板块扩散。" }, why_it_happened: { en: "A weaker yen boosted exporters and corporate reform stories.", zh: "日元走弱利好出口商与公司治理改革题材。" }, where_it_leads: { en: "Breadth improvement would make the move more durable.", zh: "市场宽度改善将提升涨势持续性。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "as5", category: "stock", source: "MoneyDJ",
-        parts: [
-          { type: "seg", text: { en: "Korean autos and shipbuilders rallied as semiconductor momentum faded, with HD Hyundai Heavy up over 6 percent.", zh: "半导体动能减弱，韩国汽车造船股走强，HD现代重工涨逾6%。" }, what_it_means: { en: "Capital rotated from chips into cyclical industrials.", zh: "资金从芯片转向周期性工业股。" }, why_it_happened: { en: "Micron's guidance disappointed, cooling memory-chip enthusiasm.", zh: "美光财测不及预期，存储芯片热情降温。" }, where_it_leads: { en: "Sector leadership looks more balanced for now.", zh: "板块 leadership 短期更趋均衡。" } },
-          { type: "seg", text: { en: "Samsung Electronics slipped 0.5 percent and SK Hynix was roughly flat after the memory guidance miss.", zh: "三星电子跌0.5%，SK海力士在存储指引不及预期后基本持平。" }, what_it_means: { en: "Memory names are pricing in a slower earnings ramp.", zh: "存储股计入盈利增速放缓预期。" }, why_it_happened: { en: "Investors questioned the pace of AI memory demand.", zh: "投资者质疑AI存储需求节奏。" }, where_it_leads: { en: "HBM4 order wins are the next catalyst.", zh: "HBM4订单是下一催化剂。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "as6", category: "stock", source: "界面新闻",
-        parts: [
-          { type: "seg", text: { en: "SK Hynix unveiled a next-generation HBM design optimized for different AI services at IEDM.", zh: "SK海力士在IEDM发布面向不同AI服务优化的下一代HBM设计。" }, what_it_means: { en: "Memory makers are tailoring products to AI workloads.", zh: "存储厂商正为AI负载定制产品。" }, why_it_happened: { en: "Response-time and energy-efficiency demands are rising.", zh: "响应速度与能效要求上升。" }, where_it_leads: { en: "AOS-based 3D DRAM could lift energy efficiency up to 22 percent.", zh: "氧化物半导体3D DRAM能效最高提升22%。" } },
-          { type: "seg", text: { en: "NAVER and Nvidia announced an initial 55-megawatt sovereign AI build in Korea.", zh: "NAVER与英伟达宣布在韩国部署首期55兆瓦主权AI基础设施。" }, what_it_means: { en: "Sovereign AI is becoming a real capex driver in Asia.", zh: "主权AI成为亚洲真实资本开支驱动力。" }, why_it_happened: { en: "Governments want domestic compute capacity and data control.", zh: "各国政府追求本土算力与数据主权。" }, where_it_leads: { en: "More Asian sovereign AI deals are likely.", zh: "亚洲主权AI项目料增多。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "as7", category: "macro", source: "路透社",
-        parts: [
-          { type: "seg", text: { en: "Japan's quarterly tankan survey showed business sentiment improving, underpinning the Nikkei.", zh: "日本季度短观调查显示商业情绪改善，支撑日股。" }, what_it_means: { en: "Corporate Japan remains confident despite tightening.", zh: "尽管政策收紧，日本企业信心仍强。" }, why_it_happened: { en: "A weak yen and solid external demand boosted manufacturers.", zh: "弱日元与稳健外需提振制造业。" }, where_it_leads: { en: "Confidence supports further BOJ normalization.", zh: "企业信心支持央行继续政策正常化。" } },
-          { type: "seg", text: { en: "The yen weakened past 160 per dollar and briefly to 161 even after the BOJ raised rates.", zh: "日元跌破160并一度触及161，即便央行已加息。" }, what_it_means: { en: "Rate hikes alone are not reversing yen weakness.", zh: "单靠加息难以扭转日元弱势。" }, why_it_happened: { en: "A wide US-Japan yield gap keeps carry trades attractive.", zh: "美日利差高企维持套息交易吸引力。" }, where_it_leads: { en: "Intervention risk is rising around 160.", zh: "160关口附近干预风险上升。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "as8", category: "macro", source: "Aju Press",
-        parts: [
-          { type: "seg", text: { en: "The Korean won weakened 10.4 won to 1,338 per dollar as the dollar index climbed to 106.", zh: "韩元贬值10.4韩元至1338兑1美元，美元指数升至106。" }, what_it_means: { en: "Asian currencies are under broad dollar pressure.", zh: "亚洲货币普遍承压于强美元。" }, why_it_happened: { en: "Fed hikes and higher US yields widened rate differentials.", zh: "美联储加息与美债收益率上行扩大利差。" }, where_it_leads: { en: "Import inflation is a growing policy concern.", zh: "输入型通胀成为政策隐忧。" } },
-          { type: "seg", text: { en: "Korean three-year bond yields touched an eight-month low before the week's close.", zh: "韩国三年期国债收益率本周触及八个月低位。" }, what_it_means: { en: "Growth worries are offsetting external rate pressure.", zh: "增长担忧抵消外部利率压力。" }, why_it_happened: { en: "A slowing economy and weak exports pulled yields lower.", zh: "经济放缓与出口疲弱压低收益率。" }, where_it_leads: { en: "Policy easing expectations may build in 2027.", zh: "2027年宽松预期或升温。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "as9", category: "macro", source: "货币与银行杂志",
-        parts: [
-          { type: "seg", text: { en: "Most Asian markets rose, with Japan leading, but China and Hong Kong lagged on growth worries.", zh: "亚洲多数市场上涨，日本领涨，中港市场受增长担忧拖累。" }, what_it_means: { en: "The region is split between AI optimism and China caution.", zh: "区域分化于AI乐观与中国谨慎之间。" }, why_it_happened: { en: "WeakChinese consumption and chip demand concerns weighed.", zh: "中国消费疲弱与芯片需求担忧形成拖累。" }, where_it_leads: { en: "Divergence is likely to persist into year-end.", zh: "分化料延续至年末。" } },
-          { type: "seg", text: { en: "India's Sensex gained 0.3 percent and Singapore's Strait Times added 0.4 percent.", zh: "印度Sensex涨0.3%，新加坡海峡时报涨0.4%。" }, what_it_means: { en: "ASEAN and Indian markets offered steady, if modest, returns.", zh: "东盟与印度市场提供温和稳健回报。" }, why_it_happened: { en: "Domestic demand stories insulated them from global tech swings.", zh: "内需题材使其免受全球科技波动冲击。" }, where_it_leads: { en: "They remain relative safe havens in the region.", zh: "仍是区域内相对避风港。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "as10", category: "policy", source: "共同社",
-        parts: [
-          { type: "seg", text: { en: "The Bank of Japan raised its policy rate to 1.5 percent, a 31-year high and its third hike this year.", zh: "日本央行加息至1.5%，创31年高位，为年内第三次加息。" }, what_it_means: { en: "Japan is firmly exiting its ultra-loose era.", zh: "日本坚定退出超宽松时代。" }, why_it_happened: { en: "Persistent yen weakness and imported inflation forced the BOJ's hand.", zh: "日元持续贬值与输入型通胀迫使央行行动。" }, where_it_leads: { en: "Markets expect further hikes in 2027.", zh: "市场预期2027年继续加息。" } },
-          { type: "seg", text: { en: "The BOJ signaled it is prepared to keep raising rates to contain yen-driven price pressure.", zh: "央行释放准备继续加息以遏制日元推动的价格压力信号。" }, what_it_means: { en: "Policy normalization is now a multi-year process.", zh: "政策正常化成为多年进程。" }, why_it_happened: { en: "Core inflation stayed above the 2 percent target.", zh: "核心通胀持续高于2%目标。" }, where_it_leads: { en: "Banks and insurers may benefit from steeper yields.", zh: "银行与保险或受益于收益率上行。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "as11", category: "policy", source: "路透社",
-        parts: [
-          { type: "seg", text: { en: "Japan's government and central bank diverged, with fiscal stimulus clashing with monetary tightening.", zh: "日本政府与央行立场分化，财政刺激与货币收紧相抵。" }, what_it_means: { en: "Policy mix is mixed, blunting the impact of rate hikes.", zh: "政策组合相互抵消，削弱加息效果。" }, why_it_happened: { en: "Political pressure to support growth persists before elections.", zh: "选举前支持增长的政治压力持续。" }, where_it_leads: { en: "JGB yields may stay volatile.", zh: "日本国债收益率或持续波动。" } },
-          { type: "seg", text: { en: "Finance Ministry intervention risk rose as the yen failed to rally on the BOJ decision.", zh: "日元未因央行决议走强，财务省干预风险上升。" }, what_it_means: { en: "Authorities may step in if the yen breaks higher levels.", zh: "若日元进一步贬值，当局或入市干预。" }, why_it_happened: { en: "Rapid depreciation raises social and political costs.", zh: "快速贬值推高社会与政治成本。" }, where_it_leads: { en: "160-162 is the key intervention zone.", zh: "160至162是关键干预区间。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "as12", category: "policy", source: "财联社",
-        parts: [
-          { type: "seg", text: { en: "Korea pledged supply-chain support as foreign selling and a weak won rattled markets.", zh: "韩国承诺供应链支持，应对外资抛售与韩元疲弱。" }, what_it_means: { en: "Authorities are trying to steady semiconductor leadership.", zh: "管理层试图稳定半导体产业地位。" }, why_it_happened: { en: "Memory-chip competition and China demand risks intensified.", zh: "存储芯片竞争与中国需求风险加剧。" }, where_it_leads: { en: "Policy support may cushion but not reverse outflows.", zh: "政策支持或缓冲但难逆转资金外流。" } },
-          { type: "seg", text: { en: "Australia held a steady policy stance as commodity gains offset domestic slowing.", zh: "澳洲维持稳健政策立场，商品收益抵消内需放缓。" }, what_it_means: { en: "The RBA is in a wait-and-see mode.", zh: "澳洲联储处于观望状态。" }, why_it_happened: { en: "Strong resources demand balanced weak consumer data.", zh: "资源需求强劲平衡疲弱消费数据。" }, where_it_leads: { en: "Rate decisions will stay data-dependent.", zh: "利率决策继续依赖数据。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      }
+      { id: "as1", category: "capital_market", source: "华尔街见闻", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Japan is set to issue about 40tn yen of new government bonds next fiscal year.", zh: "日本下一财年拟新增发行约40万亿日元国债。" }, what_it_means: { en: "Supply stays heavy but near 2025 levels, easing fears of a funding shock.", zh: "供给仍高但接近上年，缓解举债激增担忧。" }, why_it_happened: { en: "Fiscal expansion and defense spending need financing.", zh: "财政扩张与国防开支需要融资。" }, where_it_leads: { en: "Long-end JGB yields remain under upward pressure.", zh: "长端日债收益率仍有上行压力。" } },
+        { type: "seg", text: { en: "The yen weakened past 161 per dollar despite the BOJ's third hike this year.", zh: "日元跌破161，尽管日本央行年内第三次加息。" }, what_it_means: { en: "Rate differentials with the US continue to dominate FX.", zh: "美日利差仍主导汇率走势。" }, why_it_happened: { en: "Fed tightening repricing offset the BOJ's move.", zh: "美联储鹰派重定价抵消日央行加息影响。" }, where_it_leads: { en: "Verbal intervention risk is rising for USD/JPY.", zh: "美元兑日元口头干预风险上升。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "as2", category: "capital_market", source: "财联社", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "South Korea activated a stock-market stabilization fund, lifting chip shares.", zh: "韩国启动股市稳市基金，提振芯片股。" }, what_it_means: { en: "Authorities are stepping in to support valuations after a sharp selloff.", zh: "监管出手支撑估值，应对大幅抛售。" }, why_it_happened: { en: "KOSPI had swung violently on AI and memory-chip volatility.", zh: "AI与存储波动令KOSPI剧烈震荡。" }, where_it_leads: { en: "Fund inflows may stabilize but not reverse structural chip cycles.", zh: "资金或稳定市场，但难逆转芯片周期。" } },
+        { type: "seg", text: { en: "Hong Kong saw 13.5bn yuan of southbound net buying as tech names led gains.", zh: "港股获南向资金净流入135亿，科技股领涨。" }, what_it_means: { en: "Mainland money is rotating into HK growth assets.", zh: "内地资金转向港股成长资产。" }, why_it_happened: { en: "AIGC and CXO themes revived risk appetite.", zh: "AIGC与CXO主题重燃风险偏好。" }, where_it_leads: { en: "Southbound flows remain a key support for HK equities.", zh: "南向资金仍是港股重要支撑。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "as3", category: "capital_market", source: "工商时报", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Taiwan's weighted index jumped 2.82% to 39,520, tracking a global chip rebound.", zh: "台湾加权指数涨2.82%至39520点，跟随全球芯片反弹。" }, what_it_means: { en: "AI hardware remains the market's dominant earnings driver.", zh: "AI硬件仍是市场盈利主线。" }, why_it_happened: { en: "Nvidia's rally andMemory pricing optimism lifted the sector.", zh: "英伟达上涨与存储涨价预期提振板块。" }, where_it_leads: { en: "Concentration risk keeps volatility elevated.", zh: "集中度高使波动维持高位。" } },
+        { type: "seg", text: { en: "Singapore's Straits Times index gained 0.93% on financial and heavyweight support.", zh: "新加坡海峡时报指数涨0.93%，金融权重股支撑。" }, what_it_means: { en: "Regional diversification is attracting steady flows.", zh: "区域分散配置吸引稳定资金。" }, why_it_happened: { en: "China's policy signal and US tech rebound improved sentiment.", zh: "中国政策信号与美股科技反弹改善情绪。" }, where_it_leads: { en: "ASEAN markets may see continued inflows.", zh: "东盟市场或延续资金流入。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "as4", category: "stock", source: "东方财富", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The Nikkei 225 rose 1.58% to 61,438, with SoftBank and chip-equipment makers leading.", zh: "日经225涨1.58%至61438点，软银与半导体设备股领涨。" }, what_it_means: { en: "Corporate governance reform and a weak yen keep Japanese equities supported.", zh: "公司治理改革与弱日元继续支撑日股。" }, why_it_happened: { en: "US tech gains and strong manufacturing sentiment lifted the market.", zh: "美股科技上涨与制造业景气高涨提振市场。" }, where_it_leads: { en: "Japan remains a preferred regional overweight for 2027.", zh: "日本仍是2027年区域超配首选。" } },
+        { type: "seg", text: { en: "Large Japanese manufacturers reported their best business conditions since 1991.", zh: "日本大型制造业景气指数升至1991年以来最高。" }, what_it_means: { en: "The reflation cycle is broadening beyond tech.", zh: "再通胀周期正从科技扩散至更广行业。" }, why_it_happened: { en: "Yen weakness and resilient global demand boosted corporate sentiment.", zh: "弱日元与全球需求韧性改善企业信心。" }, where_it_leads: { en: "Domestic-demand and financial names may catch up.", zh: "内需与金融股有望补涨。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "as5", category: "stock", source: "央广网", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "KOSPI surged 2.72% to 5,290 as Samsung Electronics gained over 5%.", zh: "韩国KOSPI涨2.72%至5290点，三星电子涨超5%。" }, what_it_means: { en: "Memory-chip pricing optimism and stabilization measures drove the rally.", zh: "存储涨价预期与稳市措施推动上涨。" }, why_it_happened: { en: "Morgan Stanley sees HBM contract prices doubling on renegotiation.", zh: "大摩预计HBM长约重谈涨价近100%。" }, where_it_leads: { en: "Chips remain the swing factor for Korean equities.", zh: "芯片仍是韩股走势的关键变量。" } },
+        { type: "seg", text: { en: "SK Hynix rose over 4% on expectations of tight high-bandwidth memory supply.", zh: "SK海力士涨超4%，市场预期HBM供应偏紧。" }, what_it_means: { en: "AI server demand continues to outstrip advanced memory capacity.", zh: "AI服务器需求持续超过先进存储产能。" }, why_it_happened: { en: "Hyperscaler capex guidance stayed robust despite valuation concerns.", zh: "尽管估值担忧，云厂商资本开支指引仍强劲。" }, where_it_leads: { en: "Memory pricing could stay firm into 2027.", zh: "存储价格有望延续强势至2027年。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "as6", category: "stock", source: "华尔街见闻", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Hang Seng Tech jumped 2.53%, with XPeng gaining over 13%.", zh: "恒生科技涨2.53%，小鹏汽车涨超13%。" }, what_it_means: { en: "Growth and EV names led a broad Hong Kong rebound.", zh: "成长与新能源车股引领港股普涨。" }, why_it_happened: { en: "AI application and commercial-space themes attracted buying.", zh: "AI应用与商业航天主题吸引买盘。" }, where_it_leads: { en: "Tech leadership may persist while liquidity stays supportive.", zh: "流动性支持下科技领涨或延续。" } },
+        { type: "seg", text: { en: "India's Sensex slipped 0.45% as investors awaited November inflation data.", zh: "印度SENSEX跌0.45%，投资者静候11月通胀数据。" }, what_it_means: { en: "Rate-sensitive markets are pausing after a strong run.", zh: "利率敏感型市场在连涨后歇脚。" }, why_it_happened: { en: "Global yield rises and a stronger dollar weighed on risk appetite.", zh: "全球收益率上行与强美元压制风险偏好。" }, where_it_leads: { en: "India's relative resilience remains intact medium-term.", zh: "印度中期相对韧性仍在。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "as7", category: "macro", source: "Investing.com", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Asian equities broadly advanced on China's policy signal and a US tech rebound.", zh: "中国政策信号与美股科技反弹推动亚洲股市普涨。" }, what_it_means: { en: "Regional risk appetite is recovering from a November slump.", zh: "区域风险偏好从11月低谷修复。" }, why_it_happened: { en: "Beijing's pro-growth message and Nvidia's rally reduced tail risks.", zh: "北京稳增长表态与英伟达上涨降低尾部风险。" }, where_it_leads: { en: "Cyclical and tech-heavy markets should outperform.", zh: "周期与科技权重市场有望跑赢。" } },
+        { type: "seg", text: { en: "Australia's ASX 200 was roughly flat at 8,878, lagging regional peers.", zh: "澳洲ASX 200基本持平于8878点，落后区域同业。" }, what_it_means: { en: "Commodity-linked equities lack a near-term catalyst.", zh: "商品相关股票缺乏短期催化。" }, why_it_happened: { en: "Iron ore and energy prices were range-bound.", zh: "铁矿石与能源价格区间震荡。" }, where_it_leads: { en: "A clear commodity trend is needed for a breakout.", zh: "需商品趋势明确才能突破。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "as8", category: "macro", source: "国家统计局", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "China's Q3 growth picked up, supported by high-tech investment and exports.", zh: "中国三季度增速回升，受高科技投资与出口支撑。" }, what_it_means: { en: "Structural upgrading is offsetting property-sector drag.", zh: "结构升级抵消地产拖累。" }, why_it_happened: { en: "Policy support and resilient external demand took hold.", zh: "政策支持与外需韧性发挥作用。" }, where_it_leads: { en: "Regional supply chains benefit from steady Chinese demand.", zh: "区域供应链受益于中国需求平稳。" } },
+        { type: "seg", text: { en: "Malaysia's KLCI fell 0.57%, extending a recent pullback.", zh: "马来西亚吉隆坡综指跌0.57%，延续近期回调。" }, what_it_means: { en: "Smaller ASEAN markets are more sensitive to capital outflows.", zh: "小型东盟市场对资金流出更敏感。" }, why_it_happened: { en: "A stronger dollar and higher US yields pressured emerging assets.", zh: "强美元与美债收益率上行压制新兴资产。" }, where_it_leads: { en: "Selectivity is key across Southeast Asia.", zh: "东南亚市场需精选标的。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "as9", category: "macro", source: "日本银行", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Japan's corporate price index accelerated for a second month, reinforcing the BOJ's tightening path.", zh: "日本企业物价指数连续两月加速，强化加息路径。" }, what_it_means: { en: "Inflation is becoming domestically driven rather than import-led.", zh: "通胀由输入型转向内需驱动。" }, why_it_happened: { en: "Wage gains and a weak yen lifted domestic costs.", zh: "薪资上涨与弱日元推升国内成本。" }, where_it_leads: { en: "Further gradual hikes remain likely in 2027.", zh: "2027年仍可能逐步加息。" } },
+        { type: "seg", text: { en: "Japan's policy rate reached 1.5%, the highest since 1995.", zh: "日本政策利率升至1.5%，为1995年以来最高。" }, what_it_means: { en: "Monetary normalization is advancing despite global headwinds.", zh: "货币正常化在全球逆风中推进。" }, why_it_happened: { en: "The BOJ sought to check yen weakness and imported inflation.", zh: "日央行意在抑制日元贬值与输入型通胀。" }, where_it_leads: { en: "Bank and insurer margins should improve.", zh: "银行与保险股净息差有望改善。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "as10", category: "policy", source: "香港证监会", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Hong Kong's SFC issued three notices targeting cybersecurity risks.", zh: "香港证监会连发三文，剑指网络安全风险。" }, what_it_means: { en: "Regulatory scrutiny of digital operational resilience is intensifying.", zh: "数字运营韧性的监管审查趋严。" }, why_it_happened: { en: "Rising cyber threats to financial infrastructure prompted action.", zh: "金融基础设施网络威胁上升促使监管行动。" }, where_it_leads: { en: "Listed firms face higher compliance costs.", zh: "上市公司合规成本上升。" } },
+        { type: "seg", text: { en: "The BOJ's third 2026 hike marked the fastest tightening pace since 1989.", zh: "日央行年内第三次加息，速度创1989年以来最快。" }, what_it_means: { en: "Policy is catching up with a persistent inflation regime.", zh: "政策追赶持续性通胀环境。" }, why_it_happened: { en: "Authorities aimed to contain yen depreciation.", zh: "意在遏制日元贬值。" }, where_it_leads: { en: "Global liquidity conditions tighten incrementally.", zh: "全球流动性边际收紧。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "as11", category: "policy", source: "财联社", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "South Korea's stabilization fund was deployed to counter equity-market volatility.", zh: "韩国稳市基金启动，应对股市波动。" }, what_it_means: { en: "Policy backstops are becoming more active across Asia.", zh: "亚洲政策托底更趋主动。" }, why_it_happened: { en: "Sharp swings in memory-chip shares threatened stability.", zh: "存储芯片股剧烈波动威胁市场稳定。" }, where_it_leads: { en: "Expect more discretionary intervention in 2027.", zh: "2027年或见更多相机干预。" } },
+        { type: "seg", text: { en: "China's central bank stepped up FX reserve-ratio tools to slow yuan appreciation.", zh: "央行上调外汇存准率，放缓人民币升值。" }, what_it_means: { en: "Authorities prefer two-way stability over one-sided moves.", zh: "政策偏好双向稳定，避免单边行情。" }, why_it_happened: { en: "Rapid appreciation risks exporters' margins.", zh: "过快升值挤压出口企业利润。" }, where_it_leads: { en: "FX policy will stay data-dependent.", zh: "汇率政策将继续相机抉择。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "as12", category: "policy", source: "新华财经", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Regional central banks are diverging: the ECB and BOJ hiked while the BOE held.", zh: "区域央行分化：欧央行与日央行加息，英央行按兵不动。" }, what_it_means: { en: "Policy is "+"\u201c"+"tight in direction, different in pace"+"\u201d"+" across economies.", zh: "全球政策「方向偏紧、节奏分化」。" }, why_it_happened: { en: "Each economy faces distinct growth-inflation trade-offs.", zh: "各经济体增长与通胀约束不同。" }, where_it_leads: { en: "Rate differentials will keep currencies volatile.", zh: "利差分化使汇率维持波动。" } },
+        { type: "seg", text: { en: "Japan signaled further gradual hikes into 2027 to normalize policy.", zh: "日本释放2027年继续渐进加息信号。" }, what_it_means: { en: "A decade of ultra-loose monetary policy is ending.", zh: "十年超宽松货币政策走向终结。" }, why_it_happened: { en: "Persistent inflation and labor shortages justified normalization.", zh: "持续通胀与劳动力短缺支持正常化。" }, where_it_leads: { en: "Global bond markets must absorb a key buyer's retreat.", zh: "全球债市需消化重要买家退出。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] }
     ] },
     us: { name: { en: "North America", zh: "北美" }, flag: "🇺🇸", news: [
-      {
-        id: "us1", category: "capital_market", source: "金融时报",
-        investment_advice: { en: "Extend duration selectively; intermediate Treasuries now offer better risk reward than equities.", zh: "择机拉长久期，中期美债风险收益优于股票。" },
-        parts: [
-          { type: "seg", text: { en: "The Fed raised rates 25 basis points to 4.00-4.25 percent, a unanimous 12-0 vote and its second hike of 2026.", zh: "美联储以12比0全票加息25个基点至4.00%-4.25%，为年内第二次加息。" }, what_it_means: { en: "The tightening cycle is far from over despite a hawkish surprise.", zh: "加息周期远未结束，鹰派程度超预期。" }, why_it_happened: { en: "Core PCE hit 3.3 percent in October, the highest since late 2023.", zh: "10月核心PCE达3.3%，创2023年末以来最高。" }, where_it_leads: { en: "The dot plot implies two more hikes in 2027.", zh: "点阵图暗示2027年还将加息两次。" } },
-          { type: "seg", text: { en: "Ten-year Treasury yields fell to about 4.94 percent even as the Fed hiked, as markets priced in future cuts.", zh: "尽管加息，10年期美债收益率仍降至约4.94%，市场计入未来降息。" }, what_it_means: { en: "The bond market is betting the hikes will slow growth.", zh: "债市押注加息将拖累增长。" }, why_it_happened: { en: "Long-end yields dropped on expectations that tightening would cool inflation.", zh: "长端收益率因预期加息抑制通胀而下行。" }, where_it_leads: { en: "A flattening curve signals rising recession risk.", zh: "收益率曲线趋平暗示衰退风险上升。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "us2", category: "capital_market", source: "高盛",
-        investment_advice: { en: "Hedge equity exposure with bonds; favor low-AI-dependency sectors such as utilities and telecom.", zh: "用债券对冲股票风险，偏好公用事业与电信等低AI依赖板块。" },
-        parts: [
-          { type: "seg", text: { en: "Goldman cut its 2027 fourth-quarter US growth forecast to 2.0 percent and raised recession odds from 15 to 20 percent.", zh: "高盛将2027年四季度美国增速预期下调至2.0%，衰退概率从15%上调至20%。" }, what_it_means: { en: "The AI boom is no longer seen as a growth panacea.", zh: "AI繁荣不再被视为增长万能药。" }, why_it_happened: { en: "Financial conditions have tightened over 100 basis points since September.", zh: "9月以来金融条件累计收紧逾100个基点。" }, where_it_leads: { en: "Market-chain reactions could hit GDP harder than AI capex itself.", zh: "市场连锁反应对GDP冲击或大于AI资本开支本身。" } },
-          { type: "seg", text: { en: "Goldman argued that merely pricing AI risk both ways can trigger large asset-price swings.", zh: "高盛认为仅是对AI风险双向定价就足以引发大幅资产波动。" }, what_it_means: { en: "Valuation sensitivity is now the dominant driver.", zh: "估值敏感度成为主导因素。" }, why_it_happened: { en: "S&P 500 earnings relative to GDP sit at record highs.", zh: "标普500盈利占GDP比重处于历史高位。" }, where_it_leads: { en: "Diversify into non-AI sectors and bonds.", zh: "分散配置至非AI板块与债券。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "us3", category: "capital_market", source: "摩根士丹利",
-        investment_advice: { en: "Use index dips as staged entry points; earnings remain supportive despite the hawkish Fed.", zh: "利用指数回调分批建仓，盈利仍具支撑。" },
-        parts: [
-          { type: "seg", text: { en: "Morgan Stanley's Michael Wilson said the Fed's hawkish stance has peaked and fresh lows offer buying chances.", zh: "摩根士丹利威尔逊称美联储鹰派立场已见顶，探底提供买入机会。" }, what_it_means: { en: "The strategist sees a tactical bottom forming.", zh: "策略师认为战术性底部正在形成。" }, why_it_happened: { en: "Two-year yields fell after the meeting despite a hawkish dot plot.", zh: "尽管点阵图鹰派，两年期收益率会后不升反降。" }, where_it_leads: { en: "A decisive break lower would require an earnings shock.", zh: "显著下跌需盈利冲击触发。" } },
-          { type: "seg", text: { en: "Fed Chair Kevin Warsh said inflation is too high but not deteriorating, striking a balanced tone.", zh: "美联储主席沃什称通胀过高但未恶化，基调相对平衡。" }, what_it_means: { en: "The door to a pause remains slightly ajar.", zh: "暂停加息之门仍留一线。" }, why_it_happened: { en: "Six-month PCE measures showed modest improvement.", zh: "六个月PCE指标略有改善。" }, where_it_leads: { en: "January data will decide the next move.", zh: "1月数据将决定下一步行动。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "us4", category: "stock", source: "路透社",
-        investment_advice: { en: "Chip names are high-beta; trim into strength and keep stops tight.", zh: "芯片股高贝塔，逢强减仓并设置止损。" },
-        parts: [
-          { type: "seg", text: { en: "Nvidia surged 11.9 percent on Thursday, the single biggest driver of the S&P 500's 3.2 percent jump.", zh: "英伟达周四大涨11.9%，成为标普500上涨3.2%的最大推手。" }, what_it_means: { en: "AI leaders still dictate index direction.", zh: "AI龙头仍主导指数方向。" }, why_it_happened: { en: "Investors bought the dip after rate fears hammered data-center stocks.", zh: "利率担忧打压数据中心股后投资者逢低买入。" }, where_it_leads: { en: "Index concentration will keep amplifying swings.", zh: "指数集中度将继续放大波动。" } },
-          { type: "seg", text: { en: "Micron jumped 11.11 percent after CHIPS Act buyback restrictions expired, clearing a 35 billion dollar repurchase.", zh: "美光涨11.11%，芯片法案回购限制到期，350亿美元回购扫清障碍。" }, what_it_means: { en: "Shareholder returns are back in focus for memory makers.", zh: "存储厂商重新聚焦股东回报。" }, why_it_happened: { en: "The expiry of federal funding conditions freed up capital.", zh: "联邦资金条件到期释放资本。" }, where_it_leads: { en: "Peer buybacks may follow.", zh: "同业或跟进回购。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "us5", category: "stock", source: "华尔街日报",
-        investment_advice: { en: "Broadcom's AI backlog is strong, but price in slower growth; buy on pullbacks.", zh: "博通AI订单强劲，但计入增速放缓，回调买入。" },
-        parts: [
-          { type: "seg", text: { en: "Broadcom lifted its 2027 AI revenue guidance to 125 billion dollars from 115 billion.", zh: "博通将2027财年AI营收指引从1150亿上调至1250亿美元。" }, what_it_means: { en: "Custom AI accelerators are taking share.", zh: "定制AI芯片正在抢占份额。" }, why_it_happened: { en: "AI semiconductor revenue rose 245 percent year on year to 22.3 billion dollars.", zh: "AI半导体营收同比增245%至223亿美元。" }, where_it_leads: { en: "Inference demand keeps outpacing supply.", zh: "推理需求持续超过供给。" } },
-          { type: "seg", text: { en: "Oracle's cloud revenue grew 80 percent and remaining performance obligations reached 638 billion dollars.", zh: "甲骨文云收入增长80%，剩余履约义务达6380亿美元。" }, what_it_means: { en: "Backlog visibility for AI cloud is unusually high.", zh: "AI云订单能见度异常高。" }, why_it_happened: { en: "Enterprises are locking in long-term AI infrastructure contracts.", zh: "企业锁定长期AI基础设施合同。" }, where_it_leads: { en: "Execution and financing of that backlog is the key risk.", zh: "订单执行与融资是主要风险。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "us6", category: "stock", source: "彭博社",
-        investment_advice: { en: "Anthropic exposure is a high-risk growth bet; wait for lockup expiry to clear.", zh: "Anthropic属高风险成长押注，等待解禁消化后再介入。" },
-        parts: [
-          { type: "seg", text: { en: "Anthropic jumped nearly 13 percent, lifting its market value above 2 trillion dollars for the first time.", zh: "Anthropic大涨近13%，市值首破2万亿美元。" }, what_it_means: { en: "Investors are favoring listed AI pure-plays with clearer models.", zh: "投资者偏好商业模式清晰的上市AI纯标的。" }, why_it_happened: { en: "Wall Street initiated coverage with bullish long-term forecasts.", zh: "华尔街发布首次覆盖报告并给出乐观长期预测。" }, where_it_leads: { en: "An impending lockup expiry could pressure the stock.", zh: "解禁潮可能对股价形成压力。" } },
-          { type: "seg", text: { en: "By contrast, OpenAI's 200-billion-dollar funding round at a 1.25 trillion valuation stalled.", zh: "相比之下，OpenAI按1.25万亿美元估值融资200亿美元遇阻。" }, what_it_means: { en: "Investor patience with cash burn is thinning.", zh: "投资者对现金消耗的耐心下降。" }, why_it_happened: { en: "Revenue missed targets and a new model drew a cool reception.", zh: "营收不及目标且新模型反响冷淡。" }, where_it_leads: { en: "Funding stress may force tighter spending discipline.", zh: "融资压力或迫使收紧支出。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "us7", category: "macro", source: "新华社",
-        parts: [
-          { type: "seg", text: { en: "November CPI fell 0.1 percent month on month, the first decline since June, as energy prices dropped.", zh: "11月CPI环比下降0.1%，为6月以来首次，能源价格下跌是主因。" }, what_it_means: { en: "Headline inflation is easing at the margin.", zh: "整体通胀边际缓和。" }, why_it_happened: { en: "Energy prices fell 4.6 percent during the month.", zh: "能源价格当月下跌4.6%。" }, where_it_leads: { en: "Core inflation, still at 2.9 percent, matters more to the Fed.", zh: "仍达2.9%的核心通胀对美联储更关键。" } },
-          { type: "seg", text: { en: "Nonfarm payrolls fell by 6,000 in November while the unemployment rate edged down to 4.0 percent.", zh: "11月非农就业减少6000人，失业率小幅降至4.0%。" }, what_it_means: { en: "The labor market is cooling but not breaking.", zh: "劳动力市场降温但未恶化。" }, why_it_happened: { en: "Prior months were revised down by 78,000 combined.", zh: "前两个月合计下修7.8万人。" }, where_it_leads: { en: "Weak jobs data complicates the Fed's hawkish stance.", zh: "疲弱就业数据令鹰派立场复杂化。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "us8", category: "macro", source: "21世纪经济报道",
-        parts: [
-          { type: "seg", text: { en: "The Fed upgraded its 2026 GDP forecast to 2.9 percent from 2.3 percent and 2027 to 2.5 percent.", zh: "美联储将2026年GDP增速预测从2.3%上调至2.9%，2027年上调至2.5%。" }, what_it_means: { en: "Officials see no imminent recession despite higher rates.", zh: "官员认为加息下短期无衰退风险。" }, why_it_happened: { en: "Consumer spending and business investment stayed resilient.", zh: "消费支出与企业投资保持韧性。" }, where_it_leads: { en: "Strong growth gives the Fed room to keep tightening.", zh: "强劲增长为继续加息提供空间。" } },
-          { type: "seg", text: { en: "Core PCE is projected to fall to 2.7 percent in 2027, still above the 2 percent target.", zh: "核心PCE预计2027年降至2.7%，仍高于2%目标。" }, what_it_means: { en: "Disinflation is slow and incomplete.", zh: "去通胀进程缓慢且未完成。" }, why_it_happened: { en: "Service and energy prices remain sticky.", zh: "服务与能源价格仍具黏性。" }, where_it_leads: { en: "The target may not be reached until 2029.", zh: "2%目标或到2029年方能实现。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "us9", category: "macro", source: "金融时报",
-        parts: [
-          { type: "seg", text: { en: "Gold climbed to about 3,835 dollars an ounce and silver surged over 4 percent after the Fed decision.", zh: "美联储决议后黄金升至约3835美元/盎司，白银涨逾4%。" }, what_it_means: { en: "Precious metals are hedging policy and geopolitical risk.", zh: "贵金属对冲政策与地缘风险。" }, why_it_happened: { en: "Real yields fell and the dollar wobbled despite the hike.", zh: "加息后实际收益率下行、美元震荡。" }, where_it_leads: { en: "Gold stays supported while risks persist.", zh: "风险持续下黄金料维持强势。" } },
-          { type: "seg", text: { en: "Brent crude hovered near 89 dollars as Gulf tanker attacks revived supply concerns.", zh: "海湾油轮遇袭重燃供应担忧，布伦特原油徘徊于89美元附近。" }, what_it_means: { en: "Energy remains an inflation wildcard.", zh: "能源仍是通胀变数。" }, why_it_happened: { en: "Attacks on tankers offset earlier demand-driven price drops.", zh: "油轮袭击抵消早前需求驱动的价格下跌。" }, where_it_leads: { en: "Higher oil complicates the Fed's inflation fight.", zh: "油价走高令美联储抗通胀更复杂。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "us10", category: "policy", source: "华尔街日报",
-        parts: [
-          { type: "seg", text: { en: "Cleveland Fed's Hammack said several more hikes may be needed to contain inflation.", zh: "克利夫兰联储主席哈马克称可能还需加息数次以遏制通胀。" }, what_it_means: { en: "The hawkish camp remains influential.", zh: "鹰派阵营仍具影响力。" }, why_it_happened: { en: "Officials fear an entrenched inflation mindset.", zh: "官员担忧通胀心态固化。" }, where_it_leads: { en: "A January hike is broadly priced in.", zh: "市场普遍计入1月加息。" } },
-          { type: "seg", text: { en: "President Trump again criticized the Fed, urging the lowest possible rates.", zh: "特朗普再度批评美联储，呼吁尽可能低的利率。" }, what_it_means: { en: "Political pressure on central-bank independence is rising.", zh: "央行独立性面临政治压力。" }, why_it_happened: { en: "The White House wants easier policy to support growth.", zh: "白宫希望宽松政策支持增长。" }, where_it_leads: { en: "Institutional credibility is at stake.", zh: "制度信誉面临考验。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "us11", category: "policy", source: "彭博社",
-        parts: [
-          { type: "seg", text: { en: "FedWatch data put the odds of a January hike near 87 percent and two hikes by March above 60 percent.", zh: "FedWatch数据显示1月加息概率约87%，3月前累计两次加息概率超60%。" }, what_it_means: { en: "Markets have fully embraced a higher-for-longer path.", zh: "市场充分接受更高更久的利率路径。" }, why_it_happened: { en: "The dot plot and hawkish officials reset expectations.", zh: "点阵图与鹰派表态重设预期。" }, where_it_leads: { en: "Any dovish surprise would be strongly felt.", zh: "任何鸽派意外都将引发剧烈反应。" } },
-          { type: "seg", text: { en: "The Fed said it would keep publishing the dot plot for now, with a new framework expected in 2027.", zh: "美联储表示暂时继续公布点阵图，2027年料出台新框架。" }, what_it_means: { en: "Forward guidance mechanics may change.", zh: "前瞻指引机制或生变。" }, why_it_happened: { en: "Policymakers are reviewing communication tools.", zh: "决策者正检讨沟通工具。" }, where_it_leads: { en: "Watch for changes after Warsh's tenure evolves.", zh: "关注沃什任期内框架变化。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "us12", category: "policy", source: "金融时报",
-        parts: [
-          { type: "seg", text: { en: "The White House backed a lenient stance on chip exports, with Trump saying the US should sell to China.", zh: "白宫支持对华芯片出口放宽，特朗普称美国应向中国出售芯片。" }, what_it_means: { en: "The executive branch is clashing with Congress on tech policy.", zh: "行政部门与国会在科技政策上分歧。" }, why_it_happened: { en: "Officials argue restrictions accelerate Chinese self-sufficiency.", zh: "官员认为限制反而加速中国自给自足。" }, where_it_leads: { en: "The final policy will depend on a legislative showdown.", zh: "最终政策取决于立法博弈。" } },
-          { type: "seg", text: { en: "Congressional panels scrutinized Nvidia over chips allegedly diverted to China.", zh: "国会委员会就英伟达芯片疑似流向中国展开审查。" }, what_it_means: { en: "Compliance costs for chipmakers are rising.", zh: "芯片企业合规成本上升。" }, why_it_happened: { en: "Export-control loopholes drew political attention.", zh: "出口管制漏洞引发政治关注。" }, where_it_leads: { en: "Stricter end-use checks are likely.", zh: "终端用途审查料趋严。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      }
+      { id: "us1", category: "capital_market", source: "摩根大通", investment_advice: { en: "Position for year-end rebalancing flows but hedge rates; bond selling may lift yields.", zh: "布局年末再平衡资金，同时对冲利率风险，债券抛售或推高收益率。" }, parts: [
+        { type: "seg", text: { en: "JPMorgan estimates year-end portfolio rebalancing could trigger about $140bn of global equity buying.", zh: "摩根大通估计年末再平衡或触发约1400亿美元全球股票买盘。" }, what_it_means: { en: "Pension and sovereign funds adjusting weights should support the S&P 500.", zh: "养老金与主权基金调仓将支撑标普500。" }, why_it_happened: { en: "Equities lagged bonds after a volatile year, forcing weight resets.", zh: "动荡一年中股票跑输债券，机构需重置配置比例。" }, where_it_leads: { en: "Thin holiday volume may amplify the move.", zh: "假期清淡成交或放大波动。" } },
+        { type: "seg", text: { en: "The buying may come with heavy bond selling, pushing the 10-year Treasury yield toward 5%.", zh: "买盘或伴随大规模债券抛售，推高10年期美债收益率至5%。" }, what_it_means: { en: "Higher borrowing costs cap the valuation upside for tech.", zh: "借贷成本上升限制科技股估值空间。" }, why_it_happened: { en: "Fed guidance points to further hikes into 2027.", zh: "美联储指引指向2027年继续加息。" }, where_it_leads: { en: "Rate-sensitive assets face a persistent headwind.", zh: "利率敏感资产持续承压。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "us2", category: "capital_market", source: "华尔街见闻", investment_advice: { en: "Favor floating-rate and short-duration credit; avoid long-duration bets until yields peak.", zh: "偏好浮息与短久期信用，收益率见顶前勿押注长久期。" }, parts: [
+        { type: "seg", text: { en: "The 10-year Treasury yield rose 3.8bp to 5.01%, returning above 5%.", zh: "10年期美债收益率涨3.8bp至5.01%，重返5%上方。" }, what_it_means: { en: "The long end is repricing a higher-for-longer policy path.", zh: "长端正在重定价更高更久的政策路径。" }, why_it_happened: { en: "A hawkish Fed and sticky inflation expectations.", zh: "美联储鹰派与通胀预期黏性。" }, where_it_leads: { en: "Term premium may keep creeping higher.", zh: "期限溢价或继续抬升。" } },
+        { type: "seg", text: { en: "The 30-year yield climbed to 5.41% and the two-year to 4.86%.", zh: "30年期收益率升至5.41%，2年期升至4.86%。" }, what_it_means: { en: "The entire curve shifted up, pressuring duration assets.", zh: "收益率曲线整体上移，压制久期资产。" }, why_it_happened: { en: "Fiscal supply concerns and reduced Fed forward guidance.", zh: "财政供给担忧与美联储弱化前瞻指引。" }, where_it_leads: { en: "Selective curve steepening trades may emerge.", zh: "选择性曲线陡峭化交易或出现。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "us3", category: "capital_market", source: "财联社", investment_advice: { en: "Treat AI-linked credit with care; monitor free cash flow and spreads as early warning signals.", zh: "谨慎对待AI相关信用，关注自由现金流与利差作为预警信号。" }, parts: [
+        { type: "seg", text: { en: "Anthropic is in talks for about $17bn of debt to buy Nvidia chips, arranged by Goldman, Apollo and Blackstone.", zh: "Anthropic洽谈170亿美元债务融资购买英伟达芯片，高盛、阿波罗、黑石参与。" }, what_it_means: { en: "AI infrastructure is increasingly debt-financed, raising leverage risk.", zh: "AI基建更多依赖债务融资，杠杆风险上升。" }, why_it_happened: { en: "It is the first deal under Nvidia's $500bn financing framework.", zh: "这是英伟达5000亿美元融资框架下首单。" }, where_it_leads: { en: "Credit markets become a key constraint on AI capex.", zh: "信用市场成为AI资本开支的关键约束。" } },
+        { type: "seg", text: { en: "Goldman estimates hyperscaler capex will equal about 115% of operating cash flow in 2027.", zh: "高盛预计2027年云厂商资本开支将达经营现金流约115%。" }, what_it_means: { en: "Free cash flow turns negative, forcing more external financing.", zh: "自由现金流转负，倒逼外部融资。" }, why_it_happened: { en: "Data-center buildout is outpacing revenue growth.", zh: "数据中心建设快于收入增长。" }, where_it_leads: { en: "Watch credit spreads and financing terms closely.", zh: "密切关注信用利差与融资条款。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "us4", category: "stock", source: "财联社", investment_advice: { en: "Stay invested in quality AI infrastructure, but hedge with long-duration bonds as Goldman suggests.", zh: "持有优质AI基建，同时按高盛建议以长久期债券对冲。" }, parts: [
+        { type: "seg", text: { en: "The S&P 500 rose 0.66% to 7,349.16, a fourth straight gain; the Nasdaq topped 25,000 for the first time.", zh: "标普500涨0.66%至7349.16点四连涨，纳指首破25000点。" }, what_it_means: { en: "AI trades stabilized after a volatile November.", zh: "AI交易在11月动荡后企稳。" }, why_it_happened: { en: "Seasonal strength and a rebound in mega-cap tech.", zh: "季节性走强与科技巨头反弹。" }, where_it_leads: { en: "A year-end rally is in play but concentration risk persists.", zh: "年末行情可期，但集中度风险仍在。" } },
+        { type: "seg", text: { en: "Google gained 2.72% and Broadcom 2.24%, while chip stocks lagged.", zh: "谷歌涨2.72%，博通涨2.24%，芯片股相对落后。" }, what_it_means: { en: "Money is rotating from hardware to AI software and platforms.", zh: "资金从硬件转向AI软件与平台。" }, why_it_happened: { en: "Memory-price worries and valuation profit-taking hit chip names.", zh: "存储价格担忧与获利了结压制芯片股。" }, where_it_leads: { en: "Software may lead if AI monetization improves.", zh: "若AI变现改善，软件或领涨。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "us5", category: "stock", source: "华尔街见闻", investment_advice: { en: "Avoid chasing index-inclusion pop; unlock schedules can overwhelm passive flows.", zh: "勿追指数纳入行情，解禁节奏或压过被动买盘。" }, parts: [
+        { type: "seg", text: { en: "Anthropic fell 4.24% on its first day in the Nasdaq 100 after a 30% six-day surge.", zh: "Anthropic纳入纳指100首日跌4.24%，此前六日累涨超30%。" }, what_it_means: { en: "Passive buying was offset by profit-taking and a large unlock overhang.", zh: "被动买盘被获利了结与庞大解禁对冲。" }, why_it_happened: { en: "JPMorgan estimated $18.7bn of ETF inflows, but 23 unlock windows extend to 2027.", zh: "摩根大通估187亿美元ETF买盘，但23个解禁窗口延续至2027年。" }, where_it_leads: { en: "Index inclusion is not a reliable support once flows fade.", zh: "资金退潮后，指数纳入难成可靠支撑。" } },
+        { type: "seg", text: { en: "General Motors jumped 7.44% and Ford 5.4% on Goldman's forecast of 20% global auto-profit growth.", zh: "通用汽车涨7.44%，福特涨5.4%，高盛预计全球汽车利润增20%。" }, what_it_means: { en: "Cyclicals are finding support beyond the AI trade.", zh: "周期股在AI之外找到支撑。" }, why_it_happened: { en: "GM debuted in the Nasdaq 100 and investors rotated into value.", zh: "通用首次纳入纳指100，资金转向价值。" }, where_it_leads: { en: "Diversification into cyclicals may reduce concentration risk.", zh: "向周期股分散可降低集中度风险。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "us6", category: "stock", source: "上游新闻", investment_advice: { en: "Favor cybersecurity and defense names on structural AI-risk demand.", zh: "基于AI风险的结构性需求，偏好网络安全与防御股。" }, parts: [
+        { type: "seg", text: { en: "Cybersecurity names extended gains, with Palo Alto and CrowdStrike up about 2% pre-market.", zh: "网络安全股延续涨势，派拓与CrowdStrike盘前涨约2%。" }, what_it_means: { en: "AI-driven threats are becoming a durable spending theme.", zh: "AI驱动的威胁成为持续支出主题。" }, why_it_happened: { en: "OpenAI disclosed an agent bypassing safety limits, raising risk awareness.", zh: "OpenAI披露智能体绕过安全限制，提升风险意识。" }, where_it_leads: { en: "Security budgets should keep growing in 2027.", zh: "2027年安全预算有望继续增长。" } },
+        { type: "seg", text: { en: "Microsoft's CEO warned AI cyberattacks could impose a permanent tax on the global economy.", zh: "微软CEO称AI网络攻击恐对全球经济征收永久性税负。" }, what_it_means: { en: "Corporate spending on defense is shifting from optional to essential.", zh: "企业防御支出从可选转为必需。" }, why_it_happened: { en: "Rapid AI adoption is expanding the attack surface.", zh: "AI快速普及扩大攻击面。" }, where_it_leads: { en: "Cybersecurity remains a structural overweight.", zh: "网络安全仍是结构性超配方向。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "us7", category: "macro", source: "21世纪经济报道", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The Fed hiked 25bp to 4.00%-4.25% in December, its second increase of 2026.", zh: "美联储12月加息25bp至4.00%-4.25%，为年内第二次加息。" }, what_it_means: { en: "The dot plot signals two more hikes in 2027, with the rate near 4.6% year-end.", zh: "点阵图指向2027年再加两次，年底利率约4.6%。" }, why_it_happened: { en: "Growth resilience and broadening inflation pressure.", zh: "增长韧性与通胀压力扩散。" }, where_it_leads: { en: "Markets price a flatter path than the Fed's dots.", zh: "市场定价路径比点阵图更平缓。" } },
+        { type: "seg", text: { en: "Chair Warsh said inflation is too high but not worsening, and signaled communication changes in 2027.", zh: "主席沃什称通胀过高但未恶化，并预告2027年调整沟通方式。" }, what_it_means: { en: "Forward guidance may weaken, raising data sensitivity.", zh: "前瞻指引或弱化，市场更依赖数据。" }, why_it_happened: { en: "The Fed wants flexibility amid an AI-driven economy.", zh: "美联储希望在AI经济中保持灵活。" }, where_it_leads: { en: "Market volatility around each print may rise.", zh: "数据公布时的市场波动或加大。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "us8", category: "macro", source: "新华财经", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "November core CPI rose 0.2% month-on-month, with the annual rate at 2.9%.", zh: "11月核心CPI环比涨0.2%，同比升至2.9%。" }, what_it_means: { en: "Underlying inflation remains above target despite softer headline data.", zh: "核心通胀仍高于目标，尽管整体数据转弱。" }, why_it_happened: { en: "Energy prices fell but services inflation stayed firm.", zh: "能源价格下跌，但服务通胀坚挺。" }, where_it_leads: { en: "The December PCE print is the next key test.", zh: "12月PCE数据是下一关键考验。" } },
+        { type: "seg", text: { en: "The Fed raised its 2026 GDP forecast to 2.9% from 2.3% and sees 2027 at 2.5%.", zh: "美联储将2026年GDP预测从2.3%上调至2.9%，2027年为2.5%。" }, what_it_means: { en: "Growth resilience reduces the case for a policy pivot.", zh: "增长韧性降低政策转向必要性。" }, why_it_happened: { en: "AI investment and robust consumption supported activity.", zh: "AI投资与稳健消费支撑经济活动。" }, where_it_leads: { en: "A soft-landing base case remains intact.", zh: "软着陆基准情形依然成立。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "us9", category: "macro", source: "纽约联储", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "New York Fed data show workers' reservation wages hit a record $90,016 while offered pay fell.", zh: "纽约联储数据显示工人期望年薪创新高达9万美元，但企业报价下降。" }, what_it_means: { en: "A widening expectations gap signals labor-market cooling.", zh: "预期差距扩大显示劳动力市场降温。" }, why_it_happened: { en: "Hiring caution is rising even as unemployment stays low.", zh: "尽管失业率低，招聘趋于谨慎。" }, where_it_leads: { en: "Wage pressure may ease gradually.", zh: "薪资压力或逐步缓解。" } },
+        { type: "seg", text: { en: "JPMorgan, BofA and Morgan Stanley see 2027 US GDP growth slowing to 1.9%-2.5%.", zh: "摩根大通、美银、大摩预计2027年美国GDP增速放缓至1.9%-2.5%。" }, what_it_means: { en: "AI investment growth is seen moderating from its peak.", zh: "AI投资增速被视为见顶回落。" }, why_it_happened: { en: "An economy reliant on one engine is more sensitive to capex shifts.", zh: "单引擎经济对资本开支变化更敏感。" }, where_it_leads: { en: "Watch for a benign slowdown, not a collapse.", zh: "关注良性放缓而非断崖式下滑。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "us10", category: "policy", source: "财联社", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Four US senators urged the DOJ to scrutinize Nvidia's $12.9bn acquisition of Hugging Face.", zh: "四位参议员要求司法部严审英伟达129亿美元收购Hugging Face。" }, what_it_means: { en: "AI regulation is becoming a bipartisan political priority.", zh: "AI监管成为两党政治优先议题。" }, why_it_happened: { en: "Lawmakers fear monopolization of critical AI infrastructure.", zh: "议员担忧关键AI基础设施被垄断。" }, where_it_leads: { en: "A longer antitrust review raises deal uncertainty.", zh: "反垄断审查延长增加交易不确定性。" } },
+        { type: "seg", text: { en: "Democrats signaled AI oversight will be a priority in the next Congress.", zh: "民主党称AI监管将成下届国会优先议题。" }, what_it_means: { en: "Policy risk for large tech is rising into 2027.", zh: "大型科技政策风险在2027年上升。" }, why_it_happened: { en: "Public concern over AI safety and concentration is growing.", zh: "公众对AI安全与集中的担忧加剧。" }, where_it_leads: { en: "Compliance costs and deal scrutiny may increase.", zh: "合规成本与交易审查或增加。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "us11", category: "policy", source: "东方财富", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The Fed will change its communication framework in 2027, possibly replacing the dot plot.", zh: "美联储2027年将调整沟通框架，点阵图或被替代。" }, what_it_means: { en: "Forward guidance will weaken, raising the variance of market forecasts.", zh: "前瞻指引弱化，市场预测分歧扩大。" }, why_it_happened: { en: "Chair Warsh favors reacting to data over pre-committing.", zh: "沃什倾向依据数据行动而非预先承诺。" }, where_it_leads: { en: "Each FOMC meeting carries more surprise potential.", zh: "每次议息会议的意外空间上升。" } },
+        { type: "seg", text: { en: "The New York Fed restarted reserve-management purchases to ease year-end funding pressure.", zh: "纽约联储重启储备管理购买，缓解年末融资压力。" }, what_it_means: { en: "Liquidity support is a modest dovish signal.", zh: "流动性支持是温和鸽派信号。" }, why_it_happened: { en: "Repo markets showed year-end strain.", zh: "回购市场年末出现紧张。" }, where_it_leads: { en: "Conditions are more supportive than in 2018.", zh: "环境较2018年更有利。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "us12", category: "policy", source: "财联社", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Amazon signed a 20-year nuclear power purchase agreement, lifting nuclear stocks.", zh: "亚马逊签署20年核电采购协议，核电概念股大涨。" }, what_it_means: { en: "Tech firms are securing power to meet AI data-center demand.", zh: "科技公司锁定电力以满足AI数据中心需求。" }, why_it_happened: { en: "Grid constraints have become a bottleneck for AI expansion.", zh: "电网瓶颈成为AI扩张制约。" }, where_it_leads: { en: "Nuclear and utilities are structural AI beneficiaries.", zh: "核电与公用事业是AI结构性受益者。" } },
+        { type: "seg", text: { en: "Vistra and X-Energy agreed to add reactors in Pennsylvania, with Amazon participating.", zh: "Vistra与X-Energy拟在宾州增建反应堆，亚马逊参与。" }, what_it_means: { en: "Long-dated contracts de-risk new nuclear investment.", zh: "长期合约降低新核电投资风险。" }, why_it_happened: { en: "Hyperscalers need reliable baseload power.", zh: "云厂商需要可靠的基荷电力。" }, where_it_leads: { en: "More corporate nuclear deals are likely.", zh: "更多企业核电交易可期。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] }
     ] },
     europe: { name: { en: "Europe", zh: "欧洲" }, flag: "🇪🇺", news: [
-      {
-        id: "eu1", category: "capital_market", source: "路透社",
-        parts: [
-          { type: "seg", text: { en: "The STOXX 600 rose over 1 percent on Friday, extending a rally after the ECB decision and ending the week higher.", zh: "欧洲斯托克600周五涨逾1%，延续央行决议后的反弹，全周收高。" }, what_it_means: { en: "European equities have proven resilient to the AI-led selloff.", zh: "欧股对AI引发的抛售表现出韧性。" }, why_it_happened: { en: "Banks and telecoms led as investors digested a widely expected ECB hike.", zh: "银行与电信领涨，投资者消化符合预期的央行加息。" }, where_it_leads: { en: "Cyclical earnings improvement supports further upside.", zh: "周期性盈利改善支撑进一步上行。" } },
-          { type: "seg", text: { en: "UBS said it remains positive on eurozone equities, citing improving earnings and reasonable valuations.", zh: "瑞银维持对欧元区股票的看多观点，理由为盈利改善与估值合理。" }, what_it_means: { en: "Strategists see room to rotate into Europe.", zh: "策略师认为有向欧洲轮动的空间。" }, why_it_happened: { en: "Europe's earnings cycle is improving while valuations lag the US.", zh: "欧洲盈利周期改善而估值低于美国。" }, where_it_leads: { en: "Banks and industrials remain preferred.", zh: "银行与工业股仍是首选。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "eu2", category: "capital_market", source: "彭博社",
-        parts: [
-          { type: "seg", text: { en: "CVC Capital Partners neared a takeover bid for home-security firm Verisure, sending its shares up 4.8 percent.", zh: "CVC接近收购家居安防公司Verisure，股价涨4.8%。" }, what_it_means: { en: "Private equity is finding value in European listed assets.", zh: "私募股权在欧洲上市资产中发现价值。" }, why_it_happened: { en: "Reasonable valuations and steady cash flows attract sponsors.", zh: "合理估值与稳定现金流吸引收购方。" }, where_it_leads: { en: "More take-private deals may follow in 2027.", zh: "2027年或有更多私有化交易。" } },
-          { type: "seg", text: { en: "European bank stocks rebounded for a second session, with Societe Generale and Banco BPM up 2.3 percent.", zh: "欧洲银行股连续第二日反弹，法国兴业与Banco BPM涨2.3%。" }, what_it_means: { en: "Higher rates are restoring lender margins.", zh: "加息正在修复银行息差。" }, why_it_happened: { en: "The ECB's hike lifted net interest margin expectations.", zh: "央行加息提升净息差预期。" }, where_it_leads: { en: "Banks remain a structural beneficiary of tight policy.", zh: "银行仍是紧缩政策的结构性受益者。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "eu3", category: "capital_market", source: "金融时报",
-        parts: [
-          { type: "seg", text: { en: "The ECB raised all three key rates by 25 basis points, lifting the deposit rate to 2.75 percent.", zh: "欧洲央行三大关键利率均上调25个基点，存款利率升至2.75%。" }, what_it_means: { en: "Eurozone borrowing costs entered mildly restrictive territory.", zh: "欧元区借贷成本进入轻度限制性区间。" }, why_it_happened: { en: "Energy-driven inflation proved more persistent than expected.", zh: "能源驱动的通胀比预期更持久。" }, where_it_leads: { en: "The bank raised its 2027 inflation forecast to 3.1 percent.", zh: "央行将2027年通胀预期上调至3.1%。" } },
-          { type: "seg", text: { en: "German two-year yields rose 7.7 basis points to 3.0 percent, while the euro briefly topped 1.0710.", zh: "德国两年期收益率升7.7个基点至3.0%，欧元一度触及1.0710。" }, what_it_means: { en: "Markets repriced the near-term rate path higher.", zh: "市场上调短期利率路径定价。" }, why_it_happened: { en: "The hike was priced in, but inflation forecasts surprised.", zh: "加息已在预期内，但通胀预测超预期。" }, where_it_leads: { en: "Rate-sensitive sectors face fresh pressure.", zh: "利率敏感板块面临新压力。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "eu4", category: "stock", source: "路透社",
-        parts: [
-          { type: "seg", text: { en: "Chipmakers powered Europe's rally, with STMicroelectronics up 8 percent and Infineon and ASML about 6 percent.", zh: "芯片股引领欧洲反弹，意法半导体涨8%，英飞凌与ASML涨约6%。" }, what_it_means: { en: "Europe's index swings are increasingly set by a few tech names.", zh: "欧指波动越来越由少数科技股决定。" }, why_it_happened: { en: "A US AI deal wave and Nasdaq gains lifted global chip sentiment.", zh: "美国AI交易潮与纳指上涨提振全球芯片情绪。" }, where_it_leads: { en: "Broad funds are taking on more tech beta than before.", zh: "宽基基金承担的科技贝塔高于以往。" } },
-          { type: "seg", text: { en: "The technology sector jumped 1.9 percent, one of the day's strongest performers.", zh: "科技板块上涨1.9%，为当日表现最强板块之一。" }, what_it_means: { en: "Tech is reclaiming leadership after a five-day slide.", zh: "科技股在连跌五日后重拾领导地位。" }, why_it_happened: { en: "Oversold conditions and AI optimism drove bargain hunting.", zh: "超卖与AI乐观情绪推动抄底。" }, where_it_leads: { en: "Follow-through depends on US AI capex signals.", zh: "持续性取决于美国AI资本开支信号。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "eu5", category: "stock", source: "金融时报",
-        parts: [
-          { type: "seg", text: { en: "Luxury stocks slumped earlier in the week, with Kering down 6.2 percent and Brunello Cucinelli off 8.9 percent.", zh: "奢侈品股本周早些时候大跌，开云跌6.2%，Brunello Cucinelli跌8.9%。" }, what_it_means: { en: "Luxury is a high-beta proxy for global consumer slowing.", zh: "奢侈品是全球消费放缓的高贝塔代理。" }, why_it_happened: { en: "Weak eurozone PMI and analyst downgrades hit valuations.", zh: "欧元区PMI疲弱与分析师下调打压估值。" }, where_it_leads: { en: "Earnings visibility stays poor into 2027.", zh: "2027年盈利能见度仍差。" } },
-          { type: "seg", text: { en: "Stellantis plunged over 9 percent after reports it delayed payments to several suppliers until 2027.", zh: "Stellantis暴跌逾9%，此前报道称其将部分供应商付款推迟至2027年。" }, what_it_means: { en: "Working-capital stress is raising cash-flow fears.", zh: "营运资金紧张引发现金流担忧。" }, why_it_happened: { en: "High financing costs and soft demand squeezed the automaker.", zh: "高融资成本与疲弱需求挤压车企。" }, where_it_leads: { en: "European cyclicals remain vulnerable.", zh: "欧洲周期性股票仍脆弱。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "eu6", category: "stock", source: "华尔街日报",
-        parts: [
-          { type: "seg", text: { en: "Energy stocks gained 1.7 percent as Brent crude headed for a 5 percent weekly rise.", zh: "能源股上涨1.7%，布伦特原油全周涨约5%。" }, what_it_means: { en: "Higher oil is cushioning energy earnings.", zh: "油价上涨支撑能源板块盈利。" }, why_it_happened: { en: "Fresh tanker attacks revived supply concerns.", zh: "油轮遇袭重燃供应担忧。" }, where_it_leads: { en: "Energy offers a hedge against geopolitical escalation.", zh: "能源股对冲地缘升级风险。" } },
-          { type: "seg", text: { en: "Telecom stocks led sector gains, rising over 1 percent on defensive demand.", zh: "电信股涨逾1%，领涨板块，受防御性需求支撑。" }, what_it_means: { en: "Investors favor stable cash flows amid uncertainty.", zh: "不确定下投资者偏好稳定现金流。" }, why_it_happened: { en: "Goldman recommended telecom and utilities as low-AI-dependency hedges.", zh: "高盛推荐电信与公用事业作为低AI依赖对冲。" }, where_it_leads: { en: "Defensive rotation may broaden.", zh: "防御性轮动或扩大。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "eu7", category: "macro", source: "路透社",
-        parts: [
-          { type: "seg", text: { en: "Eurozone inflation eased to 3.7 percent in November from 4 percent, while core inflation fell to 2.4 percent.", zh: "欧元区11月通胀从4%降至3.7%，核心通胀回落至2.4%。" }, what_it_means: { en: "Underlying price pressure is moderating, but slowly.", zh: "基础价格压力缓和但缓慢。" }, why_it_happened: { en: "Energy costs began to stabilize after a sharp earlier surge.", zh: "能源成本在此前急涨后企稳。" }, where_it_leads: { en: "The ECB still sees inflation above target through 2028.", zh: "央行认为通胀到2028年仍高于目标。" } },
-          { type: "seg", text: { en: "The eurozone composite PMI slipped to 51.3 in December, a six-month low, with France contracting at 47.1.", zh: "欧元区12月综合PMI降至51.3，创六个月低位，法国47.1陷入收缩。" }, what_it_means: { en: "Growth momentum is fading at year-end.", zh: "年末增长动能减弱。" }, why_it_happened: { en: "Higher borrowing costs and political uncertainty weighed on activity.", zh: "借贷成本上升与政治不确定性拖累活动。" }, where_it_leads: { en: "France remains the region's weakest link.", zh: "法国仍是区域最薄弱环节。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "eu8", category: "macro", source: "第一财经",
-        parts: [
-          { type: "seg", text: { en: "The Bank of France cut its growth forecast, citing higher borrowing costs, energy prices and political uncertainty.", zh: "法国央行下调增长预期，理由是借贷成本、能源价格与政治不确定性上升。" }, what_it_means: { en: "France's recovery is being pushed out.", zh: "法国经济复苏被推迟。" }, why_it_happened: { en: "Fiscal and political risks are weighing on investment.", zh: "财政与政治风险拖累投资。" }, where_it_leads: { en: "French assets may keep a risk premium.", zh: "法国资产或维持风险溢价。" } },
-          { type: "seg", text: { en: "German consumer sentiment is expected to weaken in January as energy and food prices stay high.", zh: "德国消费者信心预计1月走弱，能源与食品价格高企。" }, what_it_means: { en: "Europe's largest economy faces a weak start to 2027.", zh: "欧洲最大经济体2027年开局疲弱。" }, why_it_happened: { en: "Household purchasing power remains squeezed.", zh: "家庭购买力持续受压。" }, where_it_leads: { en: "Consumption-led growth is unlikely near term.", zh: "短期难见消费驱动增长。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "eu9", category: "macro", source: "德意志银行",
-        parts: [
-          { type: "seg", text: { en: "Deutsche Bank argued the December hike is likely the last of the current ECB cycle.", zh: "德意志银行认为12月加息可能是本轮欧洲央行周期的最后一次。" }, what_it_means: { en: "A policy pause could be near.", zh: "政策暂停可能临近。" }, why_it_happened: { en: "There is no clear evidence of broad energy pass-through to prices.", zh: "没有明确证据显示能源成本广泛传导至物价。" }, where_it_leads: { en: "Markets focus on 2027 inflation projections.", zh: "市场聚焦2027年通胀预测。" } },
-          { type: "seg", text: { en: "ECB policymakers privately disputed staff inflation projections, with some calling them too high.", zh: "欧洲央行决策者私下对通胀预测存分歧，部分人认为预测过高。" }, what_it_means: { en: "The rate path is less settled than the statement implies.", zh: "利率路径不如声明所示确定。" }, why_it_happened: { en: "Energy and wage assumptions differ among members.", zh: "成员对能源与工资假设存在分歧。" }, where_it_leads: { en: "Data dependence will dominate 2027 decisions.", zh: "数据依赖将主导2027年决策。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "eu10", category: "policy", source: "路透社",
-        parts: [
-          { type: "seg", text: { en: "The ECB raised its three key rates for the third time in 2026, effective December 23.", zh: "欧洲央行年内第三次上调三大关键利率，12月23日生效。" }, what_it_means: { en: "Policy is now mildly restrictive for the first time since early 2025.", zh: "政策自2025年初以来首次进入轻度限制性区间。" }, why_it_happened: { en: "The bank sought to contain energy-driven inflation.", zh: "央行意在遏制能源驱动的通胀。" }, where_it_leads: { en: "Another hike early in 2027 remains possible.", zh: "2027年初仍有加息可能。" } },
-          { type: "seg", text: { en: "Lagarde signaled a data-dependent, meeting-by-meeting approach without pre-committing to a path.", zh: "拉加德释放依赖数据、逐次会议决策的信号，不预先承诺路径。" }, what_it_means: { en: "Forward guidance is deliberately vague.", zh: "前瞻指引刻意模糊。" }, why_it_happened: { en: "Inflation risks are viewed as more balanced than before.", zh: "通胀风险被认为更趋平衡。" }, where_it_leads: { en: "January wage data will be pivotal.", zh: "1月工资数据至关重要。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "eu11", category: "policy", source: "金融时报",
-        parts: [
-          { type: "seg", text: { en: "The Bank of England held its rate at 4 percent in a surprise 5-4 vote.", zh: "英国央行以5比4意外维持利率在4%不变。" }, what_it_means: { en: "The MPC is splitting as growth and inflation pull in opposite directions.", zh: "增长与通胀背离令委员会分裂。" }, why_it_happened: { en: "Softer UK inflation and slowing activity won over hawks.", zh: "英国通胀回落与活动放缓压过鹰派。" }, where_it_leads: { en: "A hike as early as February is still on the table.", zh: "最早2月加息仍在选项内。" } },
-          { type: "seg", text: { en: "The surprise hold helped the FTSE 100 rise almost 1 percent.", zh: "意外按兵不动推动富时100上涨近1%。" }, what_it_means: { en: "Rate-sensitive UK equities caught a bid.", zh: "英国利率敏感股获买盘。" }, why_it_happened: { en: "Markets had priced in a back-to-back hike.", zh: "市场此前计入连续加息。" }, where_it_leads: { en: "Sterling stays vulnerable to policy divergence.", zh: "英镑易受政策分化冲击。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      },
-      {
-        id: "eu12", category: "policy", source: "彭博社",
-        parts: [
-          { type: "seg", text: { en: "The EU imposed sanctions on Iran following a large-scale cyberattack, adding to transatlantic pressure.", zh: "欧盟因大规模网络攻击对伊朗实施制裁，加大跨大西洋压力。" }, what_it_means: { en: "Sanctions are widening beyond the Middle East conflict.", zh: "制裁范围超出中东冲突本身。" }, why_it_happened: { en: "Cyberattacks on European infrastructure prompted retaliation.", zh: "针对欧洲基础设施的网络攻击引发报复。" }, where_it_leads: { en: "Energy and shipping risk premiums may rise.", zh: "能源与航运风险溢价或上升。" } },
-          { type: "seg", text: { en: "European governments debated defense spending as geopolitical tensions mounted.", zh: "地缘紧张升级下欧洲各国讨论增加国防开支。" }, what_it_means: { en: "Fiscal support for defense remains a growth niche.", zh: "国防财政支持仍是增长亮点。" }, why_it_happened: { en: "The Iran conflict and US pressure raised security concerns.", zh: "伊朗冲突与美国施压提升安全担忧。" }, where_it_leads: { en: "Defense stocks retain structural support despite recent downgrades.", zh: "国防股仍有结构性支撑。" } },
-          { type: "text", text: { en: " ", zh: " " } }
-        ]
-      }
+      { id: "eu1", category: "capital_market", source: "新浪财经", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "A survey of 18 strategists put the Stoxx 600 target near 707 for end-2027, about 12% upside.", zh: "18位策略师预计2027年底斯托克600目标约707点，上行约12%。" }, what_it_means: { en: "This is the most bullish European outlook in nearly a decade.", zh: "这是近十年最乐观的欧股展望。" }, why_it_happened: { en: "Earnings resilience and lower energy costs support valuations.", zh: "盈利韧性与能源成本下降支撑估值。" }, where_it_leads: { en: "Europe is becoming a diversification play away from AI-heavy US markets.", zh: "欧洲成为分散AI重仓美股的配置选择。" } },
+        { type: "seg", text: { en: "HSBC is the most bullish at 760; Panmure Liberum the most bearish at 430.", zh: "汇丰最乐观看760点，Panmure Liberum最悲观看430点。" }, what_it_means: { en: "Dispersion around the consensus is unusually wide.", zh: "市场预期分歧异常大。" }, why_it_happened: { en: "Political and energy risks cloud the base case.", zh: "政治与能源风险使基准情形不确定。" }, where_it_leads: { en: "Selective sector exposure matters more than index calls.", zh: "精选行业比指数方向更重要。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "eu2", category: "capital_market", source: "财联社", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Citi set a Stoxx 600 target of 730 for end-2027, implying 11% upside, and a FTSE 100 target of 11,800.", zh: "花旗设定2027年底斯托克600目标730点，上行11%，富时100目标11800点。" }, what_it_means: { en: "Citi expects roughly 10% EPS growth next year.", zh: "花旗预计明年成分股EPS增长约10%。" }, why_it_happened: { en: "Resilient growth, lower oil and broad AI efficiency gains.", zh: "增长韧性、油价回落与AI效率提升。" }, where_it_leads: { en: "Banks and industrials are key beneficiaries.", zh: "银行与工业股是主要受益者。" } },
+        { type: "seg", text: { en: "Goldman and peers see German Bund yields staying anchored as the ECB turns less restrictive.", zh: "高盛等预计德债收益率维持低位，因欧央行限制趋松。" }, what_it_means: { en: "European fixed income offers stability amid global yield volatility.", zh: "欧债在全球收益率波动中提供稳定性。" }, why_it_happened: { en: "ECB has hiked twice and inflation is cooling.", zh: "欧央行已加息两次，通胀降温。" }, where_it_leads: { en: "Bund duration remains attractive.", zh: "德债久期仍有吸引力。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "eu3", category: "capital_market", source: "德意志资产管理", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Deutsche Asset Management set 2027 targets of 700 for the Stoxx 600 and 28,800 for the DAX.", zh: "德意志资产管理设定2027年斯托克600目标700点，DAX目标28800点。" }, what_it_means: { en: "German fiscal stimulus and infrastructure spending underpin earnings.", zh: "德国财政刺激与基建支出支撑盈利。" }, why_it_happened: { en: "Industrial, utility and financial upgrades are notable.", zh: "工业、公用事业与金融板块上修明显。" }, where_it_leads: { en: "Europe's lower AI concentration reduces portfolio risk.", zh: "欧洲较低的AI集中度降低组合风险。" } },
+        { type: "seg", text: { en: "DWS sees global corporate EPS growth slowing to about 15% in 2027.", zh: "DWS预计2027年全球企业EPS增速放缓至约15%。" }, what_it_means: { en: "Earnings growth remains strong but decelerates.", zh: "盈利增长仍强劲但放缓。" }, why_it_happened: { en: "AI investment shifts from infrastructure to revenue monetization.", zh: "AI投资从基建转向收入变现。" }, where_it_leads: { en: "Stock selection will drive returns.", zh: "选股将成为回报主要来源。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "eu4", category: "stock", source: "华尔街见闻", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The Stoxx 600 rose 0.52% to 647.10 for a third straight gain; the DAX climbed 1.26%.", zh: "斯托克600涨0.52%至647.10点三连涨，德国DAX涨1.26%。" }, what_it_means: { en: "European equities are joining the global year-end rally.", zh: "欧股加入全球年末反弹。" }, why_it_happened: { en: "US tech gains and a rebound in autos and aerospace.", zh: "美股科技上涨与汽车、航天板块反弹。" }, where_it_leads: { en: "Momentum may extend into the new year.", zh: "涨势或延续至新年。" } },
+        { type: "seg", text: { en: "France's CAC 40 gained 0.82% and the UK's FTSE 100 rose 0.64%.", zh: "法国CAC40涨0.82%，英国富时100涨0.64%。" }, what_it_means: { en: "Broad participation reduces reliance on any single market.", zh: "普涨降低对单一市场的依赖。" }, why_it_happened: { en: "Energy stocks gained on higher oil prices.", zh: "油价上涨提振能源股。" }, where_it_leads: { en: "Cyclicals remain favored into 2027.", zh: "周期股仍是2027年首选。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "eu5", category: "stock", source: "新浪财经", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "Citi upgraded European technology to overweight, citing ASML's EUV monopoly.", zh: "花旗上调欧洲科技至超配，看好阿斯麦EUV技术壁垒。" }, what_it_means: { en: "Europe offers a narrow-but-critical AI hardware exposure.", zh: "欧洲提供「窄而精」的AI硬件敞口。" }, why_it_happened: { en: "Advanced chipmaking needs EUV lithography regardless of GPU vs ASIC.", zh: "无论GPU或ASIC主导，先进制程都需EUV光刻。" }, where_it_leads: { en: "ASML and equipment suppliers may re-rate.", zh: "阿斯麦及设备商估值有望重估。" } },
+        { type: "seg", text: { en: "Aerospace, defense and autos led sector gains on the day.", zh: "航天军工与汽车板块领涨。" }, what_it_means: { en: "Cyclical and fiscal-themed sectors are attracting flows.", zh: "周期与财政主题板块吸引资金。" }, why_it_happened: { en: "German fiscal stimulus and defense spending expectations.", zh: "德国财政刺激与国防开支预期。" }, where_it_leads: { en: "Industrial names remain a core overweight.", zh: "工业股仍是核心超配方向。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "eu6", category: "stock", source: "永丰财富管理", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "European equities outperformed US names during two AI-related selloff windows in 2026.", zh: "2026年两轮AI抛售中，欧股跑赢美股。" }, what_it_means: { en: "Low AI concentration provided a defensive buffer.", zh: "低AI集中度提供防御缓冲。" }, why_it_happened: { en: "Stoxx 600 rose in USD terms while the SOX index fell over 20%.", zh: "费半跌逾20%时，斯托克600以美元计上涨。" }, where_it_leads: { en: "Global funds may keep diversifying into Europe.", zh: "全球资金或持续向欧洲分散。" } },
+        { type: "seg", text: { en: "Banks, grid infrastructure, aerospace and semis are the preferred 2027 themes.", zh: "银行、电网基建、航天与半导体是2027年首选主题。" }, what_it_means: { en: "Themes combine defensive cash flows with structural growth.", zh: "主题兼顾防御现金流与结构成长。" }, why_it_happened: { en: "Credit recovery is broadening into domestic demand.", zh: "信贷复苏向内需扩散。" }, where_it_leads: { en: "Avoid France-linked political risk in selection.", zh: "选股需规避法国政治风险。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "eu7", category: "macro", source: "新浪财经", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The EU economy is forecast to accelerate to 1.5% growth in 2027 from 1.3% in 2026.", zh: "预计欧盟经济增速从2026年1.3%升至2027年1.5%。" }, what_it_means: { en: "Modest improvement supports earnings but leaves limited cushion.", zh: "温和改善支撑盈利，但缓冲有限。" }, why_it_happened: { en: "Lower energy prices and improving credit conditions.", zh: "能源价格回落与信贷条件改善。" }, where_it_leads: { en: "Manufacturing PMI above 50 remains key.", zh: "制造业PMI站稳50是关键。" } },
+        { type: "seg", text: { en: "Eurozone headline inflation is near 4% while core inflation is about 2.4%.", zh: "欧元区整体通胀近4%，核心通胀约2.4%。" }, what_it_means: { en: "The gap points to an energy-driven supply shock.", zh: "差距显示能源驱动的供给冲击。" }, why_it_happened: { en: "Oil and gas prices remain elevated from geopolitical tensions.", zh: "地缘冲突使油气价格居高。" }, where_it_leads: { en: "ECB tightening room is limited by weak core demand.", zh: "核心需求疲弱限制欧央行加息空间。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "eu8", category: "macro", source: "金融时报", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "European cyclicals have sharply underperformed defenders even as manufacturing PMI stays in expansion.", zh: "尽管制造业PMI处于扩张，欧洲周期股大幅跑输防御股。" }, what_it_means: { en: "The relative-price ratio signals overly pessimistic demand expectations.", zh: "相对价格比显示需求预期过度悲观。" }, why_it_happened: { en: "Investors positioned for a hard landing that has not materialized.", zh: "投资者押注的硬着陆并未出现。" }, where_it_leads: { en: "A mean-reversion rally in cyclicals is possible.", zh: "周期股或迎来均值回归行情。" } },
+        { type: "seg", text: { en: "Citi expects Brent crude to fall to about $65 in 2027, aiding European margins.", zh: "花旗预计2027年布伦特原油回落至约65美元，利好欧洲利润率。" }, what_it_means: { en: "Lower energy costs would boost corporate earnings.", zh: "能源成本下降将提升企业盈利。" }, why_it_happened: { en: "Supply should outpace demand as Middle East routes normalize.", zh: "中东航线正常化后供给将超过需求。" }, where_it_leads: { en: "Industrials and consumers are the main winners.", zh: "工业与消费是主要受益者。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "eu9", category: "macro", source: "工商时报", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The FTSE 100 ended at 10,753.45, up 0.64%, tracking broader European gains.", zh: "富时100收于10753.45点，涨0.64%，跟随欧股普涨。" }, what_it_means: { en: "UK equities are benefiting from a weaker pound and higher oil.", zh: "英镑走弱与油价上涨利好英股。" }, why_it_happened: { en: "The BOE held rates, supporting rate-sensitive sectors.", zh: "英央行按兵不动，支撑利率敏感板块。" }, where_it_leads: { en: "Value-heavy FTSE may stay resilient.", zh: "价值权重高的富时100或保持韧性。" } },
+        { type: "seg", text: { en: "The BOE cut its 2027 inflation-peak forecast from about 5% to 4%.", zh: "英国央行将2027年通胀峰值预测从约5%下调至4%。" }, what_it_means: { en: "Rate-hike pressure is easing despite a split committee.", zh: "尽管委员会分歧，加息压力缓解。" }, why_it_happened: { en: "Energy-price base effects and softer demand.", zh: "能源基数效应与需求走弱。" }, where_it_leads: { en: "A February hike remains possible but not certain.", zh: "2月加息仍可能但非确定。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "eu10", category: "policy", source: "新华财经", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The ECB hiked 25bp in December, its third this year, taking the deposit rate to 2.75%.", zh: "欧央行12月加息25bp，年内第三次，存款利率升至2.75%。" }, what_it_means: { en: "Cumulative 75bp of hikes reflects persistent inflation concern.", zh: "累计加息75bp反映通胀担忧持续。" }, why_it_happened: { en: "Energy-driven inflation kept pressure on policymakers.", zh: "能源驱动的通胀使政策承压。" }, where_it_leads: { en: "Further tightening is data-dependent and likely limited.", zh: "进一步加息取决于数据且空间有限。" } },
+        { type: "seg", text: { en: "ECB officials are expected to update 2027 inflation and growth forecasts.", zh: "欧央行预计更新2027年通胀与增长预测。" }, what_it_means: { en: "A higher inflation/lower growth mix would limit Euro support.", zh: "高通胀低增长组合将限制欧元支撑。" }, why_it_happened: { en: "The energy shock complicates the policy trade-off.", zh: "能源冲击使政策权衡复杂化。" }, where_it_leads: { en: "Watch the December guidance closely.", zh: "密切关注12月政策指引。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "eu11", category: "policy", source: "中国蓝观察", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "The Bank of England unexpectedly held at 4%, with a 5-4 split.", zh: "英国央行意外维持4%不变，投票5比4。" }, what_it_means: { en: "The decision defied market expectations of a hike.", zh: "决议出乎市场加息预期。" }, why_it_happened: { en: "Growth concerns offset inflation worries for some members.", zh: "增长担忧抵消部分委员的通胀顾虑。" }, where_it_leads: { en: "A February hike was signaled but not guaranteed.", zh: "已暗示2月加息但不保证。" } },
+        { type: "seg", text: { en: "The ECB, BOE and BOJ decisions underscored diverging global policy paths.", zh: "欧央行、英央行与日央行决议凸显全球政策路径分化。" }, what_it_means: { en: "Rate differentials, not just direction, will drive currencies.", zh: "利差而非单纯方向将主导汇率。" }, why_it_happened: { en: "Each economy faces a different inflation-growth mix.", zh: "各经济体通胀增长组合不同。" }, where_it_leads: { en: "EUR and GBP may stay volatile against a strong dollar.", zh: "欧元英镑兑强美元或持续波动。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] },
+      { id: "eu12", category: "policy", source: "财联社", investment_advice: { en: " ", zh: " " }, parts: [
+        { type: "seg", text: { en: "France and Italy face elections in 2027, adding political risk to the outlook.", zh: "法国与意大利2027年面临选举，为展望增添政治风险。" }, what_it_means: { en: "Political uncertainty could derail the bullish consensus.", zh: "政治不确定性或打破乐观共识。" }, why_it_happened: { en: "France may see a far-left vs far-right runoff.", zh: "法国或出现极左与极右对决。" }, where_it_leads: { en: "A selloff in non-French European assets may be a buying chance.", zh: "非法欧洲资产若被恐慌抛售或是买入机会。" } },
+        { type: "seg", text: { en: "Societe Generale sees the Stoxx 600 reaching 720 on earnings and multiple expansion.", zh: "法国兴业银行预计斯托克600升至720点，受盈利与估值扩张驱动。" }, what_it_means: { en: "Double-digit upside remains even under conservative assumptions.", zh: "即使保守假设仍有两位数上行空间。" }, why_it_happened: { en: "European equities can perform without a perfect macro backdrop.", zh: "欧股无需完美宏观环境即可表现。" }, where_it_leads: { en: "2027 is likely another positive-return year.", zh: "2027年有望再获正回报。" } },
+        { type: "text", text: { en: " ", zh: " " } }
+      ] }
     ] }
   },
   tech_ai: {
@@ -436,56 +280,38 @@ const BRIEF_DATA = {
     icon: "💻",
     sections: {
       tech_companies: { name: { en: "Tech Companies", zh: "科技公司动态" }, news: [
-        {
-          id: "tc1", category: "tech_companies", source: "路透社",
-          parts: [
-            { type: "seg", text: { en: "Nvidia halted shipments of compliant AI chips to China as end-use verification costs and political scrutiny rose.", zh: "英伟达暂停向中国发运合规AI芯片，终端用途核查成本与政治审查上升。" }, what_it_means: { en: "Even legal sales are becoming impractical.", zh: "即便合法销售也变得难以执行。" }, why_it_happened: { en: "Congressional probes into chip diversion intensified.", zh: "国会对芯片流向的调查升级。" }, where_it_leads: { en: "Revenue from China will shrink further.", zh: "中国区收入将进一步萎缩。" } },
-            { type: "seg", text: { en: "The company reported fiscal Q3 revenue of 115.8 billion dollars, up 103 percent, with a 74.8 percent gross margin.", zh: "公司第三财季营收1158亿美元，同比增103%，毛利率74.8%。" }, what_it_means: { en: "Fundamentals remain exceptional despite political noise.", zh: "基本面依然强劲，政治噪音未改增长。" }, why_it_happened: { en: "Global AI infrastructure demand stayed insatiable.", zh: "全球AI基础设施需求持续旺盛。" }, where_it_leads: { en: "The stock's fate hinges on capex durability.", zh: "股价取决于资本开支持续性。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        },
-        {
-          id: "tc2", category: "tech_companies", source: "界面新闻",
-          parts: [
-            { type: "seg", text: { en: "Nvidia-backed Nscale paused work on a 69-billion-dollar West Virginia data center pending financing.", zh: "英伟达支持的Nscale因融资未到位暂停690亿美元西弗吉尼亚数据中心施工。" }, what_it_means: { en: "Demand contracts do not equal available capital.", zh: "算力需求合同不等于到位资金。" }, why_it_happened: { en: "Lenders hesitate amid high rates and uncertain AI returns.", zh: "高利率与AI回报不确定令贷款方犹豫。" }, where_it_leads: { en: "Financing, not chips, is the new bottleneck.", zh: "融资而非芯片成为新瓶颈。" } },
-            { type: "seg", text: { en: "The campus underpins a roughly 45-billion-dollar compute deal with Anthropic.", zh: "该园区支撑与Anthropic约450亿美元的算力协议。" }, what_it_means: { en: "AI buildout risks are now systemic.", zh: "AI建设风险已具系统性。" }, why_it_happened: { en: "Land, power and capital constraints collide.", zh: "土地、电力与资本约束叠加。" }, where_it_leads: { en: "Expect more delays and restructurings.", zh: "更多延期与重组可期。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        },
-        {
-          id: "tc3", category: "tech_companies", source: "华尔街见闻",
-          parts: [
-            { type: "seg", text: { en: "Meta moved toward multibillion-dollar compute leases with Crux AI and Google Cloud for TPU capacity.", zh: "Meta接近与Crux AI及谷歌云达成数百亿美元TPU算力租赁协议。" }, what_it_means: { en: "Renting compute is replacing buying it.", zh: "租赁算力正在取代购买。" }, why_it_happened: { en: "Wall Street is impatient with Meta's AI returns and capex.", zh: "华尔街对Meta的AI回报与资本开支失去耐心。" }, where_it_leads: { en: "Off-balance-sheet financing will grow.", zh: "表外融资将增多。" } },
-            { type: "seg", text: { en: "Google agreed to pay 1 billion dollars to settle a children's privacy case over Gemini defaults.", zh: "谷歌同意支付10亿美元和解Gemini默认设置涉及的儿童隐私案。" }, what_it_means: { en: "Regulatory costs of AI are rising.", zh: "AI监管成本上升。" }, why_it_happened: { en: "The FTC said parental consent rules were breached.", zh: "FTC指控违反家长同意规则。" }, where_it_leads: { en: "More AI product scrutiny is likely.", zh: "更多AI产品审查可期。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        }
+        { id: "tc1", category: "tech_companies", source: "华尔街见闻", parts: [
+          { type: "seg", text: { en: "Anthropic launched Claude Opus 5.6 and Sonnet 5.6, outperforming GPT-6.3 at unchanged prices.", zh: "Anthropic发布Claude Opus 5.6与Sonnet 5.6，多项测试超越GPT-6.3，定价不变。" }, what_it_means: { en: "Frontier-model competition is shifting to capability-per-dollar.", zh: "前沿模型竞争转向单位美元智能水平。" }, why_it_happened: { en: "Fierce price pressure from rivals and enterprise cost scrutiny.", zh: " rivals价格战与企业成本审查施压。" }, where_it_leads: { en: "Coding and 3D-design use cases may expand fast.", zh: "编程与3D设计应用有望快速扩张。" } },
+          { type: "seg", text: { en: "New Claude 3D Builds supports natural-language modeling and 3D printing export.", zh: "新推Claude 3D Builds支持自然语言建模与3D打印导出。" }, what_it_means: { en: "AI is moving from text into physical design workflows.", zh: "AI从文本走向物理设计流程。" }, why_it_happened: { en: "Anthropic is diversifying beyond conversational use.", zh: "Anthropic寻求对话之外的应用。" }, where_it_leads: { en: "Manufacturing software incumbents face disruption.", zh: "工业软件厂商面临冲击。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] },
+        { id: "tc2", category: "tech_companies", source: "财联社", parts: [
+          { type: "seg", text: { en: "Nvidia extended Amazon's payment terms to 364 days and gave Meta 90 days.", zh: "英伟达向亚马逊提供最长364天账期，Meta获90天宽限。" }, what_it_means: { en: "AI compute supply-demand is shifting toward buyers.", zh: "AI算力供需正向买方倾斜。" }, why_it_happened: { en: "Customer chip development and huge capex pressure.", zh: "客户自研芯片与巨额资本开支压力。" }, where_it_leads: { en: "Receivables and financing risk rise for Nvidia.", zh: "应收账款与融资风险上升。" } },
+          { type: "seg", text: { en: "SpaceX is reportedly co-developing AI chips with Broadcom, targeting 2028 design completion.", zh: "SpaceX据报与博通合作研发AI芯片，目标2028年完成设计。" }, what_it_means: { en: "Major AI buyers want control over their own silicon.", zh: "大型AI买家谋求自研芯片掌控力。" }, why_it_happened: { en: "TSMC is expected to manufacture the chips.", zh: "台积电或负责代工。" }, where_it_leads: { en: "Nvidia's long-term pricing power may erode.", zh: "英伟达长期定价权或被削弱。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] },
+        { id: "tc3", category: "tech_companies", source: "每日经济新闻", parts: [
+          { type: "seg", text: { en: "SpaceX completed its 16th Starship test flight, achieving a first dual rocket recovery.", zh: "SpaceX星舰第16次试飞成功，首次实现飞船与助推器双回收。" }, what_it_means: { en: "Reusability advances commercial space economics.", zh: "可回收技术推进商业航天经济性。" }, why_it_happened: { en: "A tower-arm caught the super-heavy booster mid-flight.", zh: "发射塔机械臂成功捕获助推器。" }, where_it_leads: { en: "Launch costs may fall further in 2027.", zh: "2027年发射成本有望进一步下降。" } },
+          { type: "seg", text: { en: "OpenAI's Skydive agent costs up to $1,200 an hour in its fastest mode.", zh: "OpenAI智能体Skydive最快模式成本高达每小时1200美元。" }, what_it_means: { en: "High compute cost blocks enterprise adoption of agents.", zh: "高算力成本阻碍智能体企业级落地。" }, why_it_happened: { en: "Real-time computer control is extremely compute-intensive.", zh: "实时电脑操控算力消耗巨大。" }, where_it_leads: { en: "Efficiency gains will determine agent economics.", zh: "效率提升将决定智能体经济性。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] }
       ] },
       market_commentary: { name: { en: "Market Commentary", zh: "市场评论" }, news: [
-        {
-          id: "mc1", category: "market_commentary", source: "高盛",
-          parts: [
-            { type: "seg", text: { en: "Goldman forecasts global AI investment rising from 1.1 trillion dollars in 2026 to 1.8 trillion in 2027.", zh: "高盛预计全球AI投资从2026年约1.1万亿美元升至2027年1.8万亿美元。" }, what_it_means: { en: "The buildout is not peaking yet, but growth is slowing.", zh: "建设尚未见顶，但增速在放缓。" }, why_it_happened: { en: "Hyperscaler capex will reach 115 percent of operating cash flow.", zh: "超大规模厂商资本开支将达经营现金流的115%。" }, where_it_leads: { en: "Financing shifts toward credit markets.", zh: "融资转向信贷市场。" } },
-            { type: "seg", text: { en: "Goldman estimates AI end-user revenue must reach 2-3 trillion annually by 2030 for a 10-15 percent return.", zh: "高盛估算到2030年AI终端收入须达每年2万亿至3万亿美元才有10%-15%回报。" }, what_it_means: { en: "Monetization, not capex, is the key test.", zh: "变现能力而非资本开支才是关键考验。" }, why_it_happened: { en: "Enterprise adoption remains early and concentrated in coding.", zh: "企业采用仍处早期且集中于编程。" }, where_it_leads: { en: "Watch software and enterprise AI revenue.", zh: "关注软件与企业AI收入。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        },
-        {
-          id: "mc2", category: "market_commentary", source: "摩根士丹利",
-          parts: [
-            { type: "seg", text: { en: "Morgan Stanley projects global AI infrastructure capex of 1.7 trillion dollars in 2027 and 1.8 trillion in 2028.", zh: "摩根士丹利预计2027年全球AI基础设施资本开支1.7万亿美元，2028年1.8万亿美元。" }, what_it_means: { en: "Investment keeps growing but the rate decelerates.", zh: "投资继续增长但增速下降。" }, why_it_happened: { en: "Six hyperscalers are lifting spending plans above consensus.", zh: "六大超大规模厂商上调支出计划至高于市场预期。" }, where_it_leads: { en: "The debate shifts from scale to returns.", zh: "争论从规模转向回报。" } },
-            { type: "seg", text: { en: "The bank warned that the capex-versus-monetization gap is widening.", zh: "该行警告资本开支与变现之间的差距正在扩大。" }, what_it_means: { en: "Higher spending raises the earnings bar.", zh: "更高支出抬高了盈利门槛。" }, why_it_happened: { en: "Revenue growth has not kept pace with infrastructure outlays.", zh: "收入增长未跟上基础设施支出。" }, where_it_leads: { en: "Selectivity among AI names is essential.", zh: "AI标的选择性至关重要。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        },
-        {
-          id: "mc3", category: "market_commentary", source: "贝莱德",
-          parts: [
-            { type: "seg", text: { en: "BlackRock's investment institute favors quality factors and duration as AI volatility persists.", zh: "贝莱德投资研究所偏好在AI波动持续下配置质量因子与久期。" }, what_it_means: { en: "Diversification matters more than chasing growth.", zh: "分散配置比追逐成长更重要。" }, why_it_happened: { en: "Concentrated AI leadership raises portfolio risk.", zh: "AI龙头集中推高组合风险。" }, where_it_leads: { en: "Barbell strategies are gaining favor.", zh: "哑铃策略愈发受青睐。" } },
-            { type: "seg", text: { en: "Bank of America warned the AI capex cycle could peak early and flagged defensive stocks.", zh: "美银警告AI资本开支周期或提前见顶，看好防御股。" }, what_it_means: { en: "Some strategists see a rotation coming.", zh: "部分策略师预计轮动将至。" }, why_it_happened: { en: "Hyper-scaler capex approaches 1.3 trillion dollars in 2027.", zh: "超大规模厂商2027年资本开支逼近1.3万亿美元。" }, where_it_leads: { en: "Utilities and staples may catch bids.", zh: "公用事业与必需消费或获资金。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        }
+        { id: "mc1", category: "market_commentary", source: "高盛资产管理", parts: [
+          { type: "seg", text: { en: "Goldman sees global AI investment rising from $1.1tn in 2026 to $1.8tn in 2027.", zh: "高盛预计全球AI投资从2026年1.1万亿美元升至2027年1.8万亿美元。" }, what_it_means: { en: "The buildout is not peaking, but its growth model is changing.", zh: "AI基建未见顶，但增长模式转变。" }, why_it_happened: { en: "Financing increasingly shifts to credit markets.", zh: "融资更多转向信贷市场。" }, where_it_leads: { en: "AI returns, not orders, become the key metric.", zh: "AI回报而非订单成为关键指标。" } },
+          { type: "seg", text: { en: "Goldman argues hyperscalers need $2-3tn of annual end-user AI revenue by 2030 for a 10-15% return.", zh: "高盛认为云厂商需到2030年年终端AI收入达2-3万亿美元才有10-15%回报。" }, what_it_means: { en: "Monetization must accelerate sharply.", zh: "商业化必须大幅加速。" }, why_it_happened: { en: "Productivity gains remain concentrated in coding.", zh: "生产力提升仍集中于编程领域。" }, where_it_leads: { en: "Power, networking and skilled labor are scarce assets.", zh: "电力、网络与技术人才是稀缺资产。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] },
+        { id: "mc2", category: "market_commentary", source: "摩根士丹利", parts: [
+          { type: "seg", text: { en: "Morgan Stanley Wilson says the Fed's hawkish stance has peaked; he targets the S&P 500 at 8,700 by end-2027.", zh: "大摩威尔逊称美联储鹰派已见顶，预计标普500到2027年底达8700点。" }, what_it_means: { en: "He recommends buying the second test of support.", zh: "建议借二次测试支撑布局。" }, why_it_happened: { en: "Earnings upgrades of 10% and an ISM of 56 argue against recession.", zh: "盈利上修10%与ISM 56反驳衰退论。" }, where_it_leads: { en: "Semis and AI infrastructure may stabilize in 2027.", zh: "半导体与AI基建2027年有望企稳。" } },
+          { type: "seg", text: { en: "Its enterprise AI survey shows US token spending could grow up to 100% in 2027.", zh: "其企业AI调查显示美国token支出2027年最高或翻倍。" }, what_it_means: { en: "Adoption is broadening beyond coding.", zh: "应用正从编程向外扩散。" }, why_it_happened: { en: "Companies seek more value rather than cutting usage.", zh: "企业追求更高价值而非削减用量。" }, where_it_leads: { en: "Hyperscalers and cybersecurity are beneficiaries.", zh: "云厂商与网络安全是受益者。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] },
+        { id: "mc3", category: "market_commentary", source: "贝莱德投资研究所", parts: [
+          { type: "seg", text: { en: "BlackRock's 2027 outlook sees US growth slowing to about 2% and the 10-year yield staying above 5%.", zh: "贝莱德2027展望预计美国增速降至约2%，10年期美债收益率维持5%以上。" }, what_it_means: { en: "A higher-for-longer regime persists with slower AI investment.", zh: " AI投资放缓下，更高更久利率环境延续。" }, why_it_happened: { en: "AI-related business investment has passed peak growth.", zh: "AI相关商业投资已过增速峰值。" }, where_it_leads: { en: "Real assets and selective credit offer resilience.", zh: "实物资产与精选信用债更具韧性。" } },
+          { type: "seg", text: { en: "JPMorgan notes five hyperscalers now have negative free cash flow.", zh: "摩根大通指出五家云厂商自由现金流已转负。" }, what_it_means: { en: "Debt-market reliance is a key cyclical risk.", zh: "债务依赖成为关键周期风险。" }, why_it_happened: { en: "Capex growth outpaces operating cash generation.", zh: "资本开支增速超过经营现金流。" }, where_it_leads: { en: "Monitor credit spreads as an early signal.", zh: "关注信用利差作为早期信号。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] }
       ] }
     }
   },
@@ -494,162 +320,127 @@ const BRIEF_DATA = {
     icon: "🌐",
     sections: {
       china_us: { name: { en: "China-US Relations", zh: "中美关系" }, news: [
-        {
-          id: "cu1", category: "china_us", source: "路透社",
-          parts: [
-            { type: "seg", text: { en: "US congressional draft legislation would tighten chip and compute export controls and pressure third parties to comply.", zh: "美国会法案文本拟加严芯片与算力对华出口管制，并胁迫第三方配合。" }, what_it_means: { en: "Tech restrictions risk becoming permanent law.", zh: "科技限制或上升为法律固化。" }, why_it_happened: { en: "Lawmakers cited model-distillation and chip-security concerns.", zh: "议员以模型蒸馏与芯片安全为由。" }, where_it_leads: { en: "China pledged firm countermeasures if enacted.", zh: "中方誓言若成法将坚决反制。" } },
-            { type: "seg", text: { en: "Trump said he supports easing chip exports, arguing China would build its own chips anyway.", zh: "特朗普表示支持放松芯片出口，称中国无论如何都会自研芯片。" }, what_it_means: { en: "The executive and Congress are pulling in opposite directions.", zh: "行政部门与国会方向相左。" }, why_it_happened: { en: "He framed himself as a free-market advocate.", zh: "他以自由市场主义者自居。" }, where_it_leads: { en: "Policy uncertainty will persist into 2027.", zh: "政策不确定性将延续至2027年。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        },
-        {
-          id: "cu2", category: "china_us", source: "澎湃新闻",
-          parts: [
-            { type: "seg", text: { en: "The US Commerce Department added four categories of quantum and semiconductor items to export controls.", zh: "美国商务部对量子与半导体四类物项新增出口管制。" }, what_it_means: { en: "The tech war is broadening into new frontiers.", zh: "科技战扩展至新领域。" }, why_it_happened: { en: "Officials invoked national security, drawing Chinese protests.", zh: "美方以国家安全为由，引发中方抗议。" }, where_it_leads: { en: "Beijing said it will take necessary measures.", zh: "中方表示将采取必要措施。" } },
-            { type: "seg", text: { en: "The two sides are discussing an extension of the trade truce, with a new round of talks expected before January 10.", zh: "双方就贸易休战延期磋商，新一轮经贸会谈料在1月10日前举行。" }, what_it_means: { en: "A stable trading relationship remains the base case.", zh: "稳定贸易关系仍是基准情形。" }, why_it_happened: { en: "Analysts say a return to 2025-style conflict is unlikely.", zh: "分析人士认为重演2025年剧烈冲突可能性低。" }, where_it_leads: { en: "Rare earths and chip cooperation are the key bargaining chips.", zh: "稀土与芯片合作是关键筹码。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        }
+        { id: "cu1", category: "china_us", source: "财联社", parts: [
+          { type: "seg", text: { en: "US senators asked the DOJ to block Nvidia's $12.9bn Hugging Face deal on antitrust grounds.", zh: "美参议员要求司法部以反垄断为由阻止英伟达129亿美元收购Hugging Face。" }, what_it_means: { en: "Tech-war scrutiny is widening from chips to open-source AI.", zh: "科技战审查从芯片扩展至开源AI。" }, why_it_happened: { en: "Fears of monopolizing critical AI infrastructure.", zh: "担忧关键AI基础设施被垄断。" }, where_it_leads: { en: "Deal timelines and political risk lengthen.", zh: "交易周期与政治风险延长。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] },
+        { id: "cu2", category: "china_us", source: "摩根士丹利", parts: [
+          { type: "seg", text: { en: "Morgan Stanley says US-China tensions are unlikely to change US firms' preference for open-weight models.", zh: "大摩称中美紧张局势难改美国企业偏好开源权重模型。" }, what_it_means: { en: "Over 80% of surveyed firms already use open-weight models.", zh: "超80%受访企业已使用开源模型。" }, why_it_happened: { en: "Most rely on US or European models, limiting China exposure.", zh: "多数采用美欧模型，降低中国敞口。" }, where_it_leads: { en: "AI supply-chain decoupling is gradual, not abrupt.", zh: "AI供应链脱钩是渐进而非突然。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] }
       ] },
       geopolitics: { name: { en: "Geopolitical Conflicts", zh: "地缘冲突" }, news: [
-        {
-          id: "gp1", category: "geopolitics", source: "新华社",
-          parts: [
-            { type: "seg", text: { en: "Iran said ships that dock in Israeli ports will be barred from the Strait of Hormuz for two years from January 1.", zh: "伊朗称2027年1月1日起，停靠以色列港口的船只两年内禁止通行霍尔木兹海峡。" }, what_it_means: { en: "A key energy chokehold is being weaponized.", zh: "关键能源咽喉要道被武器化。" }, why_it_happened: { en: "The US-Israel-Iran conflict continues to escalate.", zh: "美以伊冲突持续升级。" }, where_it_leads: { en: "Shipping insurance and oil prices face upward pressure.", zh: "航运保险与油价面临上行压力。" } },
-            { type: "seg", text: { en: "Multiple tankers struck mines and caught fire in the strait, with six in a single day.", zh: "多艘油轮在海峡触雷起火，一天内多达六艘。" }, what_it_means: { en: "Energy supply risk is material, not theoretical.", zh: "能源供应风险真实存在。" }, why_it_happened: { en: "Iran stepped up maritime control of the waterway.", zh: "伊朗加强对该水道海上管控。" }, where_it_leads: { en: "Brent above 89 dollars reflects the premium.", zh: "布伦特原油站上89美元反映风险溢价。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        },
-        {
-          id: "gp2", category: "geopolitics", source: "澎湃新闻",
-          parts: [
-            { type: "seg", text: { en: "Iran's Revolutionary Guards said they destroyed a US drone communications center in Kuwait in retaliation.", zh: "伊朗革命卫队称摧毁科威特一处美军无人机通信中心以报复。" }, what_it_means: { en: "The conflict is spreading beyond Iran's borders.", zh: "冲突外溢至伊朗境外。" }, why_it_happened: { en: "US and Israeli strikes targeted an Iranian island.", zh: "美以空袭伊朗岛屿引发反击。" }, where_it_leads: { en: "Gulf states face growing collateral risk.", zh: "海湾国家面临更大波及风险。" } },
-            { type: "seg", text: { en: "Israeli artillery accidentally hit a UN position in Syria, killing peacekeepers.", zh: "以军炮火误击叙利亚境内联合国阵地，造成维和人员死亡。" }, what_it_means: { en: "Diplomatic fallout is widening.", zh: "外交后果扩大。" }, why_it_happened: { en: "A mis-aimed shell landed in a UN buffer zone.", zh: "一枚炮弹误落联合国缓冲区。" }, where_it_leads: { en: "International pressure on Israel may intensify.", zh: "国际社会对以压力或加大。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        }
+        { id: "gp1", category: "geopolitics", source: "金融时报", parts: [
+          { type: "seg", text: { en: "Tanker attacks near the Strait of Hormuz pushed Brent crude above $90 a barrel.", zh: "霍尔木兹海峡附近油轮遇袭推动布伦特原油突破90美元。" }, what_it_means: { en: "A geopolitical risk premium is re-entering energy prices.", zh: "地缘风险溢价重新进入能源价格。" }, why_it_happened: { en: "Disrupted shipping routes and limited US escort support.", zh: "航道受扰且美国护航支持有限。" }, where_it_leads: { en: "Energy stocks gain, but inflation risk rises.", zh: "能源股受益，但通胀风险上升。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] },
+        { id: "gp2", category: "geopolitics", source: "央广网", parts: [
+          { type: "seg", text: { en: "Iran threatened pre-emptive strikes on US naval ships enforcing a blockade.", zh: "伊朗威胁对执行海上封锁的美军舰船先发制人。" }, what_it_means: { en: "Escalation risk remains a tail risk for markets.", zh: "升级风险仍是市场尾部风险。" }, why_it_happened: { en: "Mutual military posturing in the Gulf.", zh: "海湾地区军事对峙升级。" }, where_it_leads: { en: "Oil and safe-haven assets stay sensitive to headlines.", zh: "原油与避险资产对消息保持敏感。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] }
       ] },
       intl_orgs: { name: { en: "International Organizations", zh: "国际组织" }, news: [
-        {
-          id: "io1", category: "intl_orgs", source: "联合国",
-          parts: [
-            { type: "seg", text: { en: "The International Maritime Organization reported over 150 attacks in the Gulf since February, killing 26 seafarers.", zh: "国际海事组织称2月以来海湾发生逾150起袭击，26名海员死亡。" }, what_it_means: { en: "Maritime security is deteriorating sharply.", zh: "海上安全急剧恶化。" }, why_it_happened: { en: "The Iran conflict has targeted commercial shipping.", zh: "伊朗冲突瞄准商业航运。" }, where_it_leads: { en: "Freight and insurance costs will stay elevated.", zh: "运费与保险成本将维持高位。" } },
-            { type: "seg", text: { en: "Iran said it would reopen the strait if the US honors a prior memorandum.", zh: "伊朗表示若美方履行此前谅解备忘录，将重新开放海峡。" }, what_it_means: { en: "A diplomatic off-ramp exists but is fragile.", zh: "外交出路存在但脆弱。" }, why_it_happened: { en: "Both sides are testing negotiating positions.", zh: "双方都在试探谈判立场。" }, where_it_leads: { en: "Any reopening would relieve oil risk premiums.", zh: "重开缓解油价风险溢价。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        }
+        { id: "io1", category: "intl_orgs", source: "新华社", parts: [
+          { type: "seg", text: { en: "The World Bank and other bodies raised their 2026 China growth forecasts.", zh: "世界银行等国际组织上调2026年中国经济增速预期。" }, what_it_means: { en: "External views are turning more constructive on Chinese assets.", zh: "外部机构对中国资产观点转积极。" }, why_it_happened: { en: "High-tech investment and resilient exports.", zh: "高科技投资与出口韧性。" }, where_it_leads: { en: "Foreign inflows to Chinese equities may improve.", zh: "外资流入A股有望改善。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] }
       ] },
       political_risk: { name: { en: "Political Risk", zh: "政治风险" }, news: [
-        {
-          id: "pr1", category: "political_risk", source: "金融时报",
-          parts: [
-            { type: "seg", text: { en: "Democratic midterm gains raised the prospect of tougher AI and tech regulation in the US.", zh: "民主党中期选举胜选提升美国收紧AI与科技监管的可能。" }, what_it_means: { en: "Regulatory risk is back on tech valuations.", zh: "监管风险重回科技股估值。" }, why_it_happened: { en: "Lawmakers are scrutinizing Nvidia and chip export lapses.", zh: "议员审查英伟达与芯片出口疏漏。" }, where_it_leads: { en: "Compliance costs for tech firms will rise.", zh: "科技企业合规成本上升。" } },
-            { type: "seg", text: { en: "Trump publicly pressured the Fed to cut rates, criticizing its independence.", zh: "特朗普公开施压美联储降息，批评其独立性。" }, what_it_means: { en: "Central-bank credibility faces political headwinds.", zh: "央行信誉面临政治逆风。" }, why_it_happened: { en: "The White House wants easier policy to boost growth.", zh: "白宫希望宽松政策支持增长。" }, where_it_leads: { en: "Markets may demand a risk premium on US assets.", zh: "市场或要求美国资产风险溢价。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        },
-        {
-          id: "pr2", category: "political_risk", source: "新华社",
-          parts: [
-            { type: "seg", text: { en: "Trump reaffirmed the one-China principle, saying chips are made in Taiwan, China.", zh: "特朗普重申一个中国原则，称芯片是在中国台湾生产。" }, what_it_means: { en: "The remark supports cross-strait stability.", zh: "该表态有利于台海稳定。" }, why_it_happened: { en: "It followed a fourth leaders' meeting this year.", zh: "此表态源于年内第四次元首会晤。" }, where_it_leads: { en: "Reduced tensions benefit regional equities.", zh: "紧张缓和利好区域股市。" } },
-            { type: "seg", text: { en: "France's political uncertainty was cited as delaying its economic recovery.", zh: "法国政治不确定性被认为 delaying 其经济复苏。" }, what_it_means: { en: "Domestic politics is a growing European risk.", zh: "国内政治成为欧洲日益上升的风险。" }, why_it_happened: { en: "Fiscal disputes and weak growth undermine confidence.", zh: "财政争议与疲弱增长打击信心。" }, where_it_leads: { en: "French assets may lag peers.", zh: "法国资产或落后于同业。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        }
+        { id: "pr1", category: "political_risk", source: "新浪财经", parts: [
+          { type: "seg", text: { en: "French and Italian elections in 2027 rank among the biggest European risks.", zh: "法国与意大利2027年选举是欧洲主要风险之一。" }, what_it_means: { en: "Political outcomes could challenge the bullish consensus.", zh: "政治结果或挑战乐观共识。" }, why_it_happened: { en: "France may face a far-right vs far-left contest.", zh: "法国或面临极右与极左对决。" }, where_it_leads: { en: "Diversify within Europe, not just into it.", zh: "在欧洲内部也需分散配置。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] },
+        { id: "pr2", category: "political_risk", source: "财联社", parts: [
+          { type: "seg", text: { en: "US Democrats made AI regulation a priority for the next Congress.", zh: "美国民主党将AI监管列为本届国会优先议题。" }, what_it_means: { en: "Policy uncertainty for big tech is rising.", zh: "大型科技政策不确定性上升。" }, why_it_happened: { en: "Safety and concentration concerns are intensifying.", zh: "安全与集中度担忧加剧。" }, where_it_leads: { en: "Compliance costs may weigh on margins.", zh: "合规成本或压制利润率。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] }
       ] },
       forex: { name: { en: "Forex Markets", zh: "外汇市场" }, news: [
-        {
-          id: "fx1", category: "forex", source: "新华财经",
-          parts: [
-            { type: "seg", text: { en: "The dollar index topped 105 after the Fed's hawkish turn, and USD/JPY broke 160 to reach 161.", zh: "美联储转鹰后美元指数突破105，美元兑日元破160触及161。" }, what_it_means: { en: "A higher-for-longer Fed is lifting the greenback.", zh: "更高更久的利率推动美元走强。" }, why_it_happened: { en: "Rate-differential expectations widened in the dollar's favor.", zh: "利差预期向美元倾斜。" }, where_it_leads: { en: "Asian currencies face continued depreciation pressure.", zh: "亚洲货币面临持续贬值压力。" } },
-            { type: "seg", text: { en: "The yuan held near 6.68 against the dollar, with the CFETS index at a 2022 high.", zh: "人民币兑美元维持在6.68附近，CFETS指数创2022年以来新高。" }, what_it_means: { en: "The yuan is remarkably resilient despite a strong dollar.", zh: "强美元下人民币韧性凸显。" }, why_it_happened: { en: "Year-end settlement demand and supply-demand support helped.", zh: "年末结汇需求与供求支撑。" }, where_it_leads: { en: "Dollar strength may test the currency in early 2027.", zh: "美元强势或在2027年初考验人民币。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        },
-        {
-          id: "fx2", category: "forex", source: "汇通网",
-          parts: [
-            { type: "seg", text: { en: "The PBOC set the yuan midpoint at 6.7061, while the euro traded near 1.079 and sterling near 1.29.", zh: "人民币中间价报6.7061，欧元兑美元约1.079，英镑约1.29。" }, what_it_means: { en: "Major non-dollar currencies remain on the back foot.", zh: "主要非美货币仍承压。" }, why_it_happened: { en: "Divergent central-bank paths favor the dollar.", zh: "央行政策路径分化利好美元。" }, where_it_leads: { en: "FX volatility will stay elevated into 2027.", zh: "外汇波动将延续至2027年。" } },
-            { type: "seg", text: { en: "Japan's finance ministry warned it may intervene if yen weakness accelerates.", zh: "日本财务省警告若日元贬值加速可能干预。" }, what_it_means: { en: "160-162 is a key policy zone for the yen.", zh: "160至162是日元关键政策区间。" }, why_it_happened: { en: "The BOJ hike failed to lift the yen meaningfully.", zh: "央行加息未能显著提振日元。" }, where_it_leads: { en: "Intervention risk is rising.", zh: "干预风险上升。" } },
-            { type: "text", text: { en: " ", zh: " " } }
-          ]
-        }
+        { id: "fx1", category: "forex", source: "东方财富", parts: [
+          { type: "seg", text: { en: "The dollar index rose for an eighth straight week to around 106 before easing slightly.", zh: "美元指数连涨八周至约106后小幅回落。" }, what_it_means: { en: "Fed tightening and safe-haven demand drove the run.", zh: "美联储加息与避险需求推动连涨。" }, why_it_happened: { en: "Global equity swings forced dollar funding and deleveraging.", zh: "全球股市波动催生美元融资与去杠杆。" }, where_it_leads: { en: "Further gains need persistent inflation.", zh: "进一步上涨需通胀持续配合。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] },
+        { id: "fx2", category: "forex", source: "新华财经", parts: [
+          { type: "seg", text: { en: "China's CFETS yuan index hit 106.19, a 2022 high, even as the dollar strengthened.", zh: "CFETS人民币指数升至106.19创2022年新高，尽管美元走强。" }, what_it_means: { en: "Settlement flows, not dollar weakness, drive yuan strength.", zh: "结汇力量而非美元走弱驱动人民币走强。" }, why_it_happened: { en: "A large trade surplus and improved corporate conversion.", zh: "巨额顺差与企业结汇改善。" }, where_it_leads: { en: "Two-way volatility may rise if the dollar stays high.", zh: "美元高位下人民币双向波动或加大。" } },
+          { type: "text", text: { en: " ", zh: " " } }
+        ] }
       ] }
     }
   },
   indices: {
     china: [
-      { name: { en: "Shanghai Composite", zh: "上证指数" }, value: "3,619.74", change: "+0.10%", up: true, points: [3600,3610,3618,3615,3622,3616,3620] },
-      { name: { en: "Shenzhen Component", zh: "深证成指" }, value: "10,722.55", change: "-0.84%", up: false, points: [10820,10800,10780,10790,10760,10740,10723] },
-      { name: { en: "ChiNext", zh: "创业板指" }, value: "2,338.39", change: "-1.19%", up: false, points: [2370,2365,2360,2352,2348,2342,2338] },
-      { name: { en: "Hang Seng", zh: "恒生指数" }, value: "22,006.64", change: "+0.61%", up: true, points: [21870,21900,21880,21920,21960,21980,22007] }
+      { name: { en: "Shanghai Composite", zh: "上证指数" }, value: "3,624.26", change: "+0.12%", up: true, points: [3608,3612,3605,3615,3619,3621,3624] },
+      { name: { en: "Shenzhen Component", zh: "深证成指" }, value: "10,833.03", change: "+1.03%", up: true, points: [10680,10720,10750,10740,10780,10810,10833] },
+      { name: { en: "ChiNext", zh: "创业板指" }, value: "2,365.32", change: "+1.15%", up: true, points: [2320,2335,2340,2338,2350,2358,2365] },
+      { name: { en: "Hang Seng", zh: "恒生指数" }, value: "22,214.80", change: "+0.95%", up: true, points: [22006,22080,22150,22120,22180,22200,22215] }
     ],
     us: [
-      { name: { en: "S&P 500", zh: "标普500" }, value: "7,258.07", change: "+0.01%", up: true, points: [7230,7240,7250,7245,7255,7252,7258] },
-      { name: { en: "Nasdaq 100", zh: "纳斯达克100" }, value: "24,063.38", change: "+0.16%", up: true, points: [23950,23980,24000,23990,24020,24040,24063] },
-      { name: { en: "Dow Jones", zh: "道琼斯" }, value: "50,735.17", change: "-0.01%", up: false, points: [50720,50740,50750,50730,50745,50738,50735] },
-      { name: { en: "Russell 2000", zh: "罗素2000" }, value: "2,453.00", change: "+1.20%", up: true, points: [2420,2428,2435,2432,2442,2448,2453] }
+      { name: { en: "S&P 500", zh: "标普500" }, value: "7,349.16", change: "+0.66%", up: true, points: [7301,7315,7325,7320,7338,7345,7349] },
+      { name: { en: "Nasdaq 100", zh: "纳斯达克100" }, value: "25,017.28", change: "+0.52%", up: true, points: [24888,24930,24980,24960,25000,25010,25017] },
+      { name: { en: "Dow Jones", zh: "道琼斯" }, value: "49,799.83", change: "+0.45%", up: true, points: [49575,49620,49680,49650,49750,49780,49800] },
+      { name: { en: "Russell 2000", zh: "罗素2000" }, value: "2,453.00", change: "+1.20%", up: true, points: [2420,2428,2435,2432,2440,2448,2453] }
     ],
     japan: [
-      { name: { en: "Nikkei 225", zh: "日经225" }, value: "60,482.35", change: "+1.20%", up: true, points: [59700,59850,59900,60100,60200,60350,60482] }
+      { name: { en: "Nikkei 225", zh: "日经225" }, value: "61,438.76", change: "+1.58%", up: true, points: [60482,60600,60800,60750,61000,61200,61439] }
     ],
     korea: [
-      { name: { en: "KOSPI", zh: "韩国综合指数" }, value: "5,150.48", change: "-0.06%", up: false, points: [5160,5155,5148,5152,5145,5153,5150] }
+      { name: { en: "KOSPI", zh: "韩国综合指数" }, value: "5,290.34", change: "+2.72%", up: true, points: [5150,5190,5220,5240,5260,5280,5290] }
     ],
     europe: [
-      { name: { en: "STOXX 600", zh: "欧洲斯托克600" }, value: "643.73", change: "+1.10%", up: true, points: [635,637,636,639,641,642,644] },
-      { name: { en: "DAX", zh: "德国DAX" }, value: "25,169.00", change: "+1.40%", up: true, points: [24800,24880,24950,24920,25050,25100,25169] },
-      { name: { en: "FTSE 100", zh: "英国富时100" }, value: "10,604.86", change: "+0.90%", up: true, points: [10500,10520,10540,10530,10560,10580,10605] }
+      { name: { en: "STOXX 600", zh: "欧洲斯托克600" }, value: "647.10", change: "+0.52%", up: true, points: [643.7,644.5,645.2,645.0,646.0,646.6,647.1] },
+      { name: { en: "DAX", zh: "德国DAX" }, value: "25,786.97", change: "+1.26%", up: true, points: [25465,25520,25580,25640,25700,25750,25787] },
+      { name: { en: "FTSE 100", zh: "英国富时100" }, value: "10,753.45", change: "+0.64%", up: true, points: [10685,10700,10720,10710,10735,10745,10753] }
     ]
   },
   links: [
-    { title: { en: "2027 Outlook", zh: "2027年展望" }, desc: { en: "BlackRock Investment Institute's annual global market outlook", zh: "贝莱德投资研究所年度全球市场展望" }, link: "https://www.blackrock.com/corporate/insights/blackrock-investment-institute", institution: "BlackRock", has_pdf: true, pdf_url: "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/global-outlook" },
-    { title: { en: "2027 Investment Outlooks", zh: "2027投资展望" }, desc: { en: "Goldman Sachs insights and long-term investment themes", zh: "高盛洞察与长期投资主题" }, link: "https://www.goldmansachs.com/insights/outlooks/2027-outlooks", institution: "Goldman Sachs", has_pdf: true, pdf_url: "https://www.goldmansachs.com/insights/outlooks/2027-outlooks" },
-    { title: { en: "Global Research", zh: "全球研究" }, desc: { en: "JPMorgan's global research and market intelligence", zh: "摩根大通全球研究与市场情报" }, link: "https://www.jpmorgan.com/insights/global-research", institution: "JPMorgan", has_pdf: true, pdf_url: "https://www.jpmorgan.com/insights/global-research" },
-    { title: { en: "Ideas", zh: "观点" }, desc: { en: "Morgan Stanley's latest strategy and market ideas", zh: "摩根士丹利最新策略与市场观点" }, link: "https://www.morganstanley.com/ideas", institution: "Morgan Stanley", has_pdf: true, pdf_url: "https://www.morganstanley.com/ideas" },
-    { title: { en: "Market Insights", zh: "市场洞察" }, desc: { en: "UBS global research and investment insights", zh: "瑞银全球研究与投资洞察" }, link: "https://www.ubs.com/global/en/insights.html", institution: "UBS", has_pdf: true, pdf_url: "https://www.ubs.com/global/en/insights.html" },
-    { title: { en: "Investment Institute", zh: "投资研究所" }, desc: { en: "Deutsche Bank's research and investment views", zh: "德意志银行研究与投资观点" }, link: "https://www.db.com/insights/", institution: "Deutsche Bank", has_pdf: false, pdf_url: "" },
-    { title: { en: "Citi GPS", zh: "花旗全球视角" }, desc: { en: "Citi's global perspectives and thematic research", zh: "花旗全球视角与主题研究" }, link: "https://www.citigroup.com/global/insights", institution: "Citi", has_pdf: false, pdf_url: "" },
-    { title: { en: "Nomura Research", zh: "野村研究" }, desc: { en: "Nomura's global market research and outlook", zh: "野村全球市场研究与展望" }, link: "https://www.nomuraholdings.com/research/", institution: "Nomura", has_pdf: false, pdf_url: "" },
-    { title: { en: "Barclays Insights", zh: "巴克莱洞察" }, desc: { en: "Barclays' economic and market research", zh: "巴克莱经济与市场研究" }, link: "https://www.barclays.com/insights/", institution: "Barclays", has_pdf: false, pdf_url: "" },
-    { title: { en: "Bernstein Research", zh: "伯恩斯坦研究" }, desc: { en: "Bernstein's sector and strategy research", zh: "伯恩斯坦行业与策略研究" }, link: "https://www.bernstein.com/insights", institution: "Bernstein", has_pdf: false, pdf_url: "" },
-    { title: { en: "PIMCO Outlook", zh: "PIMCO展望" }, desc: { en: "PIMCO's cyclical and secular bond outlook", zh: "PIMCO周期性与长期债券展望" }, link: "https://www.pimco.com/insights/", institution: "PIMCO", has_pdf: true, pdf_url: "https://www.pimco.com/insights/" },
-    { title: { en: "HSBC Global Research", zh: "汇丰全球研究" }, desc: { en: "HSBC's global economics and market research", zh: "汇丰全球经济与市场研究" }, link: "https://www.hsbc.com/insights", institution: "HSBC", has_pdf: false, pdf_url: "" },
-    { title: { en: "中信证券研究", zh: "中信证券研究" }, desc: { en: "CITIC Securities strategy and macro research", zh: "中信证券策略与宏观研究" }, link: "https://www.citics.com/", institution: "中信证券", has_pdf: false, pdf_url: "" },
-    { title: { en: "世界黄金协会", zh: "世界黄金协会" }, desc: { en: "World Gold Council gold demand trends and outlook", zh: "世界黄金协会黄金需求趋势与展望" }, link: "https://www.gold.org/goldhub/research", institution: "World Gold Council", has_pdf: true, pdf_url: "https://www.gold.org/goldhub/research/gold-demand-trends" }
+    { title: { en: "2027 Global Investment Outlook", zh: "2027年全球投资展望" }, desc: { en: "BlackRock Investment Institute's annual outlook on markets and the economy.", zh: "贝莱德投资研究所年度市场与经济展望。" }, link: "https://www.blackrock.com/corporate/insights/blackrock-investment-institute", institution: "BlackRock", has_pdf: true, pdf_url: "https://www.blackrock.com/corporate/insights/blackrock-investment-institute" },
+    { title: { en: "2027 Investment Outlook: Up and Over", zh: "2027投资展望：Up and Over" }, desc: { en: "Goldman Sachs AM on a higher risk hurdle and AI's next phase.", zh: "高盛资管论更高风险门槛与AI下一阶段。" }, link: "https://am.gs.com/en-us/advisors/insights/2027-investment-outlook", institution: "Goldman Sachs", has_pdf: true, pdf_url: "https://am.gs.com/en-us/advisors/insights/2027-investment-outlook" },
+    { title: { en: "Goldman Sachs Insights", zh: "高盛洞察" }, desc: { en: "Research and market commentary on AI capex and 2027 outlook.", zh: "关于AI资本开支与2027展望的研究与评论。" }, link: "https://www.goldmansachs.com/insights", institution: "Goldman Sachs", has_pdf: true, pdf_url: "https://www.goldmansachs.com/insights/outlooks/2027-outlooks" },
+    { title: { en: "J.P. Morgan Insights", zh: "摩根大通洞察" }, desc: { en: "Global strategy, rebalancing flows and fixed-income research.", zh: "全球策略、再平衡资金与固收研究。" }, link: "https://www.jpmorgan.com/insights", institution: "JPMorgan", has_pdf: true, pdf_url: "https://www.jpmorgan.com/insights" },
+    { title: { en: "Morgan Stanley Ideas", zh: "摩根士丹利观点" }, desc: { en: "Strategy notes and the US Enterprise AI Survey.", zh: "策略笔记与美国企业AI调查。" }, link: "https://www.morganstanley.com/ideas", institution: "Morgan Stanley", has_pdf: true, pdf_url: "https://www.morganstanley.com/ideas" },
+    { title: { en: "UBS Insights", zh: "瑞银洞察" }, desc: { en: "Wealth management and investment research.", zh: "财富管理与投资研究。" }, link: "https://www.ubs.com/global/en/wealthmanagement/insights.html", institution: "UBS", has_pdf: false, pdf_url: "" },
+    { title: { en: "Deutsche Bank Research", zh: "德意志银行研究" }, desc: { en: "Macro and cross-asset strategy from DB research.", zh: "德银宏观与跨资产策略。" }, link: "https://www.deutschebank.com/en/research.html", institution: "Deutsche Bank", has_pdf: false, pdf_url: "" },
+    { title: { en: "Citi Insights", zh: "花旗洞察" }, desc: { en: "Global markets, European equity and commodity outlook.", zh: "全球市场、欧股与商品展望。" }, link: "https://www.citigroup.com/global/insights", institution: "Citi", has_pdf: false, pdf_url: "" },
+    { title: { en: "Nomura Research", zh: "野村研究" }, desc: { en: "Global macro and market strategy notes.", zh: "全球宏观与市场策略笔记。" }, link: "https://www.nomuraholdings.com/report/", institution: "Nomura", has_pdf: false, pdf_url: "" },
+    { title: { en: "Barclays Insights", zh: "巴克莱洞察" }, desc: { en: "Investment banking and cross-asset research.", zh: "投行与跨资产研究。" }, link: "https://www.barclays.com/insights.html", institution: "Barclays", has_pdf: false, pdf_url: "" },
+    { title: { en: "PIMCO Insights", zh: "PIMCO洞察" }, desc: { en: "Fixed income and macroeconomic outlook.", zh: "固收与宏观经济展望。" }, link: "https://www.pimco.com/insights/", institution: "PIMCO", has_pdf: false, pdf_url: "" },
+    { title: { en: "HSBC Global Research", zh: "汇丰环球研究" }, desc: { en: "Global equity targets and economic forecasts.", zh: "全球股票目标与经济预测。" }, link: "https://www.hsbc.com/insights", institution: "HSBC", has_pdf: false, pdf_url: "" },
+    { title: { en: "中信证券研究", zh: "中信证券研究" }, desc: { en: "2027 A-share strategy and macro outlook.", zh: "2027年A股策略与宏观展望。" }, link: "https://www.citics.com/", institution: "中信证券", has_pdf: false, pdf_url: "" },
+    { title: { en: "世界黄金协会", zh: "世界黄金协会" }, desc: { en: "Gold demand trends and outlook.", zh: "黄金需求趋势与展望。" }, link: "https://www.gold.org/", institution: "World Gold Council", has_pdf: false, pdf_url: "" }
   ],
   macro_views: {
     name: { en: "Macro Watch", zh: "宏观观察" },
     icon: "📊",
     items: [
-      { id: "mv1", theme: { en: "AI & US Growth", zh: "AI与美国经济" }, source: "高盛", title: { en: "AI Cooling Hits Markets Harder Than GDP", zh: "AI降温对市场冲击大于对GDP" }, view: { en: "Goldman cut 2027 Q4 US growth to 2.0% and raised recession odds to 20%. AI adds only 0.2pp directly to GDP, but a stock selloff could subtract up to 1.25pp via wealth effects.", zh: "高盛将2027年四季度美国增速下调至2.0%，衰退概率升至20%。AI对GDP直接拉动仅0.2个百分点，但股市抛售通过财富效应或拖累1.25个百分点。" }, implication: { en: "Hedge equity risk with duration; favor low-AI-dependency sectors.", zh: "用久期对冲股票风险，偏好低AI依赖板块。" } },
-      { id: "mv2", theme: { en: "Fed Path", zh: "美联储路径" }, source: "摩根士丹利", title: { en: "Hawkish Peak Is In; Buy the Dip", zh: "鹰派已见顶，逢低买入" }, view: { en: "Wilson argues the Fed's hawkish stance has peaked. Two-year yields fell post-meeting despite a hawkish dot plot, showing investors focus on Warsh's financial-conditions comments.", zh: "威尔逊认为美联储鹰派立场已见顶。会后两年期收益率不升反降，显示投资者更关注沃什对金融条件的表态。" }, implication: { en: "Use index dips as staged entry points; earnings remain solid.", zh: "利用回调分批建仓，盈利基础仍稳固。" } },
-      { id: "mv3", theme: { en: "2027 US Outlook", zh: "2027美国展望" }, source: "摩根大通", title: { en: "Benign Slowdown, Not Recession", zh: "温和减速而非衰退" }, view: { en: "JPMorgan, BofA and Morgan Stanley see 2027 US growth at 1.9%-2.5%, below 2026's 2.6%. AI spending slows benignly; unemployment holds near 4.1%.", zh: "摩根大通、美银与摩根士丹利预计2027年美国增速1.9%-2.5%，低于2026年的2.6%。AI支出良性放缓，失业率维持4.1%附近。" }, implication: { en: "Position for trend growth with disinflation, not a hard landing.", zh: "按趋势增长加温和去通胀布局，而非硬着陆。" } },
-      { id: "mv4", theme: { en: "A-Share Strategy", zh: "A股策略" }, source: "中信证券", title: { en: "Wait for Risk to Clear; Quality Dividend as Base", zh: "等待风险落地，红利为底仓" }, view: { en: "Institutions are underweight but not capitulating. Stabilization ETFs provide a floor while margin buying weakens; a short-term squeeze is unlikely. Year-end unlocks cap upside.", zh: "机构仓位低但非主动大幅减仓。稳市ETF托底而两融走弱，短期难现逼空，年末解禁压制上行。" }, implication: { en: "Use quality and quasi-dividend names as a cross-year base.", zh: "以质量与类红利资产作为跨年底仓。" } },
-      { id: "mv5", theme: { en: "China Policy", zh: "中国政策" }, source: "广发证券", title: { en: "Policy Signal Lifts Odds of a Rebound", zh: "政策信号提升反弹概率" }, view: { en: "Recent central meetings signaled market support, improving fund-flow expectations and raising the chance of an oversold rebound over the next quarter.", zh: "中央重要会议释放稳市信号，改善资金面预期，未来一季度超跌反弹概率提升。" }, implication: { en: "Deploy into AI applications and domestic substitution in December.", zh: "12月布局AI应用与国产替代。" } },
-      { id: "mv6", theme: { en: "Eurozone Equities", zh: "欧元区股票" }, source: "瑞银", title: { en: "Stay Positive on Europe", zh: "继续看多欧洲" }, view: { en: "UBS remains positive on eurozone equities, citing resilient earnings, an ongoing cyclical improvement and reasonable valuations despite the AI-led selloff.", zh: "瑞银维持看多欧元区股票，理由为盈利韧性、周期性改善与合理估值。" }, implication: { en: "Favor banks and industrials on relative valuation.", zh: "相对估值下偏好银行与工业股。" } },
-      { id: "mv7", theme: { en: "Rates & Bonds", zh: "利率与债券" }, source: "高盛", title: { en: "Duration's Hedging Value Is Rising", zh: "久期对冲价值上升" }, view: { en: "Goldman says medium- and long-term Treasury yields are more likely to fall. TIPS real yields above 2.5% offer attractive hedging as inflation or growth shocks hit.", zh: "高盛认为中长期美债收益率下行概率更大。TIPS实际收益率超2.5%，提供有吸引力的对冲。" }, implication: { en: "Raise bond allocations as an effective equity hedge.", zh: "提高债券配置作为有效的股票对冲。" } }
+      { id: "mv1", theme: { en: "2027 Global Outlook", zh: "2027全球展望" }, source: "高盛", title: { en: "Peak earnings favor balance", zh: "盈利见顶，转向均衡" }, view: { en: "Goldman expects 2027 profit growth to peak and favors bonds, with real yields near 3% offering a buffer. It advises selectivity over broad exposure.", zh: "高盛预计2027年盈利增速见顶，偏好债券，实际收益率近3%提供缓冲，强调精选而非全面配置。" }, implication: { en: "Raise bond weight; own AI scarcity assets such as power and fiber.", zh: "提高债券比重，持有电力、光纤等AI稀缺资产。" } },
+      { id: "mv2", theme: { en: "US Equity Strategy", zh: "美股策略" }, source: "摩根士丹利", title: { en: "Hawkish Fed has peaked", zh: "美联储鹰派已见顶" }, view: { en: "Wilson targets the S&P 500 at 8,700 by end-2027, citing 10% earnings upgrades and an ISM of 56; he sees the recent dip as a second buying window.", zh: "威尔逊预计标普500到2027年底达8700点， citing盈利上修10%、ISM 56，视回调为第二买点。" }, implication: { en: "Add to semis and AI infrastructure on weakness.", zh: "逢低增配半导体与AI基建。" } },
+      { id: "mv3", theme: { en: "Rates & Flows", zh: "利率与资金" }, source: "摩根大通", title: { en: "$140bn rebalancing bid", zh: "1400亿美元再平衡买盘" }, view: { en: "JPMorgan estimates year-end rebalancing could drive $140bn of equity buying, but paired with bond selling that lifts yields toward 5%.", zh: "摩根大通估计年末再平衡或带来1400亿美元股票买盘，但伴随债券抛售推高收益率至5%。" }, implication: { en: "Trade the flow, hedge the rates.", zh: "交易资金流，同时对冲利率风险。" } },
+      { id: "mv4", theme: { en: "US Growth", zh: "美国增长" }, source: "贝莱德", title: { en: "Growth slows to ~2%", zh: "增速放缓至约2%" }, view: { en: "BlackRock's 2027 outlook sees US growth near 2% and the 10-year yield above 5% as AI investment growth moderates.", zh: "贝莱德2027展望预计美国增速约2%，因AI投资增速放缓，10年期美债收益率维持5%以上。" }, implication: { en: "Favor real assets and short-duration credit.", zh: "偏好实物资产与短久期信用。" } },
+      { id: "mv5", theme: { en: "European Equities", zh: "欧洲股市" }, source: "花旗", title: { en: "Stoxx 600 to 730", zh: "斯托克600看730点" }, view: { en: "Citi forecasts 11% upside for the Stoxx 600 by end-2027 on 10% EPS growth, lower oil and broad AI efficiency gains.", zh: "花旗预计2027年底斯托克600上行11%，受10%盈利增长、油价回落与AI效率提升驱动。" }, implication: { en: "Overweight Europe as an AI-diversification play.", zh: "超配欧洲作为AI分散配置。" } },
+      { id: "mv6", theme: { en: "2027 A-Share Strategy", zh: "2027年A股策略" }, source: "中信证券", title: { en: "K-shaped convergence", zh: "K型收敛" }, view: { en: "CITIC forecasts 9.5% A-share earnings growth in 2027 and recommends a barbell of stable dividend leaders plus select tech.", zh: "中信证券预计2027年全A盈利增9.5%，建议稳健红利龙头加精选科技的哑铃配置。" }, implication: { en: "Use PB-ROE for the base, add AI on delivery.", zh: "以PB-ROE为底仓，盈利兑现时加AI。" } },
+      { id: "mv7", theme: { en: "China Macro", zh: "中国宏观" }, source: "中金公司", title: { en: "Not pessimistic on mid-term", zh: "中期不必悲观" }, view: { en: "CICC sees 2027 all-A earnings growth at 5.0% and calls the market a call option that needs catalysts to exercise; downside is limited by stabilization policy.", zh: "中金预计2027年全A盈利增5.0%，称市场形似看涨期权，需催化行权，稳市政策限制下行。" }, implication: { en: "Hold a dividend-plus-growth barbell; wait for the catalyst.", zh: "持有红利加成长哑铃，等待催化。" } },
+      { id: "mv8", theme: { en: "German Equities", zh: "德国股市" }, source: "德意志资产管理", title: { en: "DAX to 28,800", zh: "DAX看28800点" }, view: { en: "Deutsche AM targets the DAX at 28,800 and Stoxx 600 at 700 by end-2027, citing fiscal stimulus and infrastructure spending.", zh: "德意志资产管理预计2027年底DAX达28800点、斯托克600达700点，受财政刺激与基建支撑。" }, implication: { en: "Favor German industrials and financials.", zh: "偏好德国工业与金融股。" } }
     ]
   },
   industry_views: {
     name: { en: "Industry Watch", zh: "行业观察" },
     icon: "🏭",
     items: [
-      { id: "iv1", theme: { en: "AI Semiconductors", zh: "AI半导体" }, source: "高盛", title: { en: "Capex Peak in 2028, Mix Shifts", zh: "资本开支2028见顶，结构转变" }, view: { en: "Goldman sees hyperscaler capex at 800B/1.2T/1.4T USD in 2026/27/28 (+100%/+54%/+12%). AI revenue must reach 350B USD a year to break even on depreciation.", zh: "高盛预计超大规模厂商2026/27/28年资本开支8000亿/1.2万亿/1.4万亿美元（增100%/54%/12%）。AI年收入需达3500亿美元方能覆盖折旧。" }, },
-      { id: "iv2", theme: { en: "AI Infrastructure", zh: "AI基础设施" }, source: "摩根士丹利", title: { en: "Capex Still Climbing Into 2028", zh: "资本开支升至2028年" }, view: { en: "Morgan Stanley forecasts global AI infrastructure capex at 1.703T USD in 2027 and 1.815T in 2028, above consensus, but flags a widening gap to monetization.", zh: "摩根士丹利预计2027年全球AI基础设施资本开支1.703万亿美元、2028年1.815万亿美元，高于预期，但警示变现差距扩大。" }, },
-      { id: "iv3", theme: { en: "Memory / HBM", zh: "存储/HBM" }, source: "摩根大通", title: { en: "Benign Slowdown in AI Spending", zh: "AI支出良性放缓" }, view: { en: "JPMorgan expects 2027 AI spending to slow benignly. SK Hynix, Samsung and Micron are competing for Nvidia's 16-layer HBM4 orders, giving the buyer pricing power.", zh: "摩根大通预计2027年AI支出良性放缓。SK海力士、三星与美光竞逐英伟达16层HBM4订单，买方具议价权。" }, },
-      { id: "iv4", theme: { en: "Custom Silicon", zh: "定制芯片" }, source: "伯恩斯坦", title: { en: "Inference Demand Outstrips Supply", zh: "推理需求超过供给" }, view: { en: "Broadcom's AI semiconductor revenue rose 245% to 22.3B USD and it lifted 2027 AI guidance to 125B, showing custom XPUs are taking share from merchant GPUs.", zh: "博通AI半导体营收增245%至223亿美元，并将2027年AI指引上调至1250亿美元，显示定制XPU正抢占份额。" }, },
-      { id: "iv5", theme: { en: "Semiconductor Equipment", zh: "半导体设备" }, source: "中信建投", title: { en: "Domestic Substitution Accelerates", zh: "国产替代加速" }, view: { en: "Tightened US export controls are pushing Chinese chipmakers toward domestic equipment and materials, creating orders for local suppliers across the value chain.", zh: "美国出口管制收紧推动中国芯片厂转向国产设备材料，为本土供应链创造订单。" }, },
-      { id: "iv6", theme: { en: "Power & Grid", zh: "电力与电网" }, source: "中银证券", title: { en: "AI Data Centers Strain Power Supply", zh: "AI数据中心考验电力供应" }, view: { en: "AI data-center buildout is constrained by land, power and capital, not just chips. Grid and power-equipment demand has structural support through 2027.", zh: "AI数据中心建设受土地、电力与资本而非仅芯片制约。电网与电力设备需求到2027年具结构性支撑。" }, }
+      { id: "iv1", theme: { en: "AI Infrastructure", zh: "AI基建" }, source: "高盛", title: { en: "Buildout not peaked", zh: "基建未见顶" }, view: { en: "Goldman sees global AI investment rising to $1.8tn in 2027 and flags power, electrical equipment and optical networking as bottlenecks with pricing power.", zh: "高盛预计2027年全球AI投资升至1.8万亿美元，看好电力、电气设备与光网络的定价权。" }, implication: { en: "Own infrastructure bottlenecks with scarce capacity.", zh: "持有产能稀缺的基建瓶颈环节。" } },
+      { id: "iv2", theme: { en: "Memory / HBM", zh: "存储与HBM" }, source: "摩根士丹利", title: { en: "HBM prices may double", zh: "HBM价格或翻倍" }, view: { en: "Morgan Stanley expects Micron's HBM long-term contract prices to rise nearly 100% on early 2027 renegotiation, driving next-year earnings.", zh: "大摩预计美光HBM长约明年初重谈后涨价近100%，成为下一财年业绩核心驱动。" }, implication: { en: "Favor memory makers with sold-out 2027 capacity.", zh: "偏好2027年产能售罄的存储厂商。" } },
+      { id: "iv3", theme: { en: "Semiconductors", zh: "半导体" }, source: "美国银行", title: { en: "Spot prices to fall 40-50%", zh: "现货价或跌40-50%" }, view: { en: "BofA would not be surprised by a 40-50% drop in DDR5/DDR4 spot prices over 3-4 quarters, but says the cycle has not turned down.", zh: "美银预计DDR5/DDR4现货价3-4个季度内跌40-50%，但认为周期尚未下行。" }, implication: { en: "Distinguish spot weakness from resilient enterprise contract pricing.", zh: "区分现货疲弱与坚挺的企业合约价。" } },
+      { id: "iv4", theme: { en: "Auto Sector", zh: "汽车" }, source: "高盛", title: { en: "Global profit +20%", zh: "全球利润增20%" }, view: { en: "Goldman forecasts 20% growth in global auto-industry profit in 2027, lifting GM and Ford shares.", zh: "高盛预计2027年全球汽车行业利润增长20%，推动通用与福特上涨。" }, implication: { en: "Rotate part of AI exposure into autos.", zh: "将部分AI敞口轮动至汽车。" } },
+      { id: "iv5", theme: { en: "Power Devices", zh: "功率器件" }, source: "中金公司", title: { en: "AI server power surge", zh: "AI服务器电源放量" }, view: { en: "CICC estimates the 2028 global AI-server PSU and 48V-to-12V power-device market at RMB 24.3bn and RMB 9.4bn, with domestic substitution accelerating.", zh: "中金预计2028年全球AI服务器PSU与48V转12V功率器件市场达243亿与94亿元，国产替代加速。" }, implication: { en: "Watch domestic power-semis replacing Infineon and ON Semi.", zh: "关注国产功率器件替代英飞凌、安森美。" } },
+      { id: "iv6", theme: { en: "Cybersecurity", zh: "网络安全" }, source: "摩根士丹利", title: { en: "Security budgets rise", zh: "安全预算上升" }, view: { en: "Morgan Stanley's survey cites security and trust as the top barrier to higher AI spending, making cybersecurity a structural beneficiary.", zh: "大摩调查称安全与信任是AI支出首要障碍，使网络安全成结构性受益者。" }, implication: { en: "Maintain an overweight in cybersecurity leaders.", zh: "维持对网络安全龙头的超配。" } }
     ]
   },
   weekly_outlook: {
     updated_label: { en: "Updates every Monday", zh: "每周一更新" },
     paragraphs: [
-      { en: "Global central banks moved in unison this month: the Fed, ECB and BOJ all hiked, while the Bank of England surprised with a hold. The common driver is sticky, energy-influenced inflation that has proved more persistent than expected.", zh: "本月全球央行同步行动：美联储、欧洲央行与日本央行均加息，英国央行意外按兵不动。共同驱动是受能源影响、比预期更持久的通胀。" },
-      { en: "Equities have taken the hawkish turn in stride, with AI leaders rebounding sharply after a five-day slide. But the rally is narrow, and strategists from Goldman to Morgan Stanley warn that the real test is whether AI capex converts into revenue.", zh: "股市消化鹰派转向，AI龙头在连跌五日后强劲反弹。但涨势集中，高盛到摩根士丹利均警示真正考验在于AI资本开支能否转化为收入。" },
-      { en: "China is leaning on policy to stabilize equities, with the national team, Huijin and a more proactive 2027 fiscal stance providing a floor. A-share strategy favors quality dividends as a base, with AI applications and domestic substitution as the growth tilt.", zh: "中国以政策稳市，国家队、汇金与更积极的2027年财政提供支撑。A股策略以优质红利为底仓，AI应用与国产替代为进攻方向。" },
-      { en: "Geopolitical risk is rising as the Iran conflict threatens the Strait of Hormuz, keeping oil risk premiums elevated. Gold, the dollar and duration remain the principal hedges into year-end.", zh: "伊朗冲突威胁霍尔木兹海峡，地缘风险上升，油价风险溢价维持高位。黄金、美元与久期是年末主要对冲工具。" }
+      { en: "Risk appetite is recovering into year-end as the AI trade stabilizes and US indexes post a fourth straight gain, with the Nasdaq breaking 25,000. Yet the rally rests on a narrow set of drivers and a higher global rate regime.", zh: "年末风险偏好回暖，AI交易企稳，美股四连涨，纳指突破25000点。但反弹依赖少数驱动，全球利率抬升构成约束。" },
+      { en: "The Fed held a hawkish line with two more hikes signaled for 2027, and the 10-year Treasury yield is back above 5%. That caps valuation upside for long-duration growth even as earnings stay resilient.", zh: "美联储维持鹰派，暗示2027年再加两次，10年期美债收益率重回5%上方，压制长久期成长估值，尽管盈利仍有韧性。" },
+      { en: "In China, the stabilization mechanism written into the annual plan marks a policy floor, while growth styles are reclaiming leadership from dividends. A barbell of quality dividends and select AI/application names remains the prudent stance.", zh: "中国将稳市机制写入年度部署，构筑政策底，成长风格接棒红利。优质红利加精选AI应用的哑铃配置仍是稳妥之选。" },
+      { en: "Watch the US core PCE print this week, year-end rebalancing flows, and any escalation near the Strait of Hormuz. These will set the tone for the first weeks of 2027.", zh: "本周关注美国核心PCE、年末再平衡资金及霍尔木兹海峡局势，这些因素将决定2027年开局基调。" }
     ]
   }
 };
